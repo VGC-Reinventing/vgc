@@ -882,6 +882,13 @@ xano workspace push --dry-run -i "api/path/to/file.xs"
 xano workspace push --force --transaction -i "api/path/to/file.xs"
 ```
 
+**Name every file, never a folder.** `-i api/leases/sub_uses/` (a folder, as
+`git status` prints for a new directory) silently skips the files inside it —
+the dry-run simply doesn't list them, and the endpoint never deploys (2026-12-18:
+`sub-uses/{id}/confirm` was missing for a day this way). Expand new folders to
+their files (`git status -uall`) and check the dry-run lists every new
+`CREATE query` you expect.
+
 ### Known comparator false-positives — do not push these to silence the preview.
 
 An unscoped `push --dry-run` reports updates for files that were exported from
