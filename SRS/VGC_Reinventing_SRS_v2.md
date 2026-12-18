@@ -141,6 +141,7 @@
 | 2.199 | 2026-12-18 | §Marketplace **"Where and how" for services; warnings in the listing form** (owner, from Wolfpack's note on Vishal's "Std 5th": "Is it online or offline … where is the link or address?"; a pre-purchase chat was considered and **rejected by the owner**). (1) Service listings (in person or online live; a service shop's items) now carry **Where and how it happens**: *In person* — the area or address (required) — or *Online* — the platform (required) and when the link is shared (when I accept / before each session / in the order note) — plus optional timings. Asked in the proposal form (Name and describe step), the shop item editor and, for single service listings, Manage listing; required by the server for new service items and proposals (`where_how_clean`); shown on the item page ("Where & when") and in the subscribe, pay-per-use and agreement boxes. Existing items without it keep working; their seller is asked for it on the next edit. (2) **Warnings** (allowed, but probably not meant) in the subscription part of both forms: a batch start date of today ("from tomorrow nobody can sign up") or already passed; daily (or every 2–3 days) billing with the monthly total ("Subscribers pay 5 every day — about 150 a month. Is that what you mean?"). The shop editor no longer saves "Ask the buyer's code for each use" on a time-based subscription (it has no effect there). |
 | 2.200 | 2026-12-18 | §Marketplace **How to join; one code instead of two** (owner, from Wolfpack's "Std 6th" subscription: the seller had nowhere to give the class link; the buyer gave a start code and then a different use code for class 1). (1) **How to join**: every subscription, pay-per-use plan, service agreement and pack order has a private box the seller fills with the link, address or instructions; only that buyer and the seller see it; the seller can change it any time (e.g. a new link before each class) and the buyer is notified; a link shows an "Open the link" button. For online listings, until it is filled the seller sees "Share the class link with the buyer" (highlighted) and the buyer "Waiting for the seller to share the link". Stored on the start record (`start_marks.join_info`). (2) **One code**: when the seller asks for the buyer's code at each use, that code is also the start code — the buyer sees one code ("read it to the seller at the start and at each use; it changes after every use"); recording the first use with it starts it (or the seller can enter it under Start); recording is no longer blocked before the start in that case. Without per-use codes, the separate start code is unchanged. Server: the use-code check runs before the start gate and marks the start on the first correct use. Tested on throwaway pay-per-use plans: the buyer's start code equals the use code; logging without a code refused; with it, logged, confirmed by the buyer and started; the start via "Confirm the start" accepts the use code; only the seller can set How to join; wiped. Vishal's "Std 5th" / "Std 6th" still need Online + platform added and a later start date (both batches started 18 Dec). |
 | 2.201 | 2026-12-18 | §Marketplace **Group subscriptions: sessions run once for everyone** (owner: "100 students → 100 codes and the same teacher/topic typed 100 times would be chaotic"). A subscription is now *One-to-one* (as before) or *A group (batch)* — chosen in the proposal form and the shop item editor. For a group the seller **schedules a session once** (when, how to join for everyone, their own columns — teacher, topic, homework — and a note; every enrolled student is notified) from Sessions (Manage shop item row, a single listing's manage page, or the subscription page). The session shows **one 4-digit session code**; each student enters it on their subscription page to check in (open 15 minutes before to 3 hours after the start); the seller sees the register live ("3 of 5 present") and can mark a student present by hand (e.g. watching the stream but forgot the code), **excuse** a student with a reason (told in advance — ill, a wedding), or undo. **Charging (owner's rules)**: finishing a session charges **every enrolled student one session, present or not, except those excused**; a student whose block is unpaid isn't charged ("payment due"); a **cancelled** session charges nobody and everyone is told with the seller's reason; time-based subscriptions only record attendance. A session left open finishes by itself 6 hours after its start. Students see the next session (details, Open the link, check-in), the ones after, and their record per past session (Attended / Missed — charged / Excused — not charged / Cancelled). In a group the first session held is the start (no start codes); the per-use code option doesn't apply. **Money waits for delivery (new subscriptions)**: a block is paid to the seller only once it is used up, a time period only once it has ended — each then gets the buyer's 3-day window. **Seller ends now**: "End now and refund what wasn't delivered" returns the undelivered part of the current payment (unused sessions' share, or the days not yet reached; all of it if not started), drops unpaid periods, and pays the seller the delivered part after 3 days. Tested on a throwaway "every 3 classes" group with three subscriptions: missing required column refused; wrong code and out-of-window check-in refused; check-in, excuse; finish charged the checked-in one (2 of 3 left), not the excused one, and noted "payment due" for the unpaid one; cancel charged nobody; End now refunded 4 of 6 for two undelivered classes and left 2 to the seller after 3 days; wiped (test refund reversed). |
+| 2.202 | 2026-12-18 | §6.0 **The four ways to sell — founding rule** (owner, a design discussion; document only, nothing built). One principle: the money is secured before anything is handed over. Sorting test: owned at the end → One-time; either side can walk away any day → Subscription (the seller comes on schedule) or Pay per use (the buyer comes when they want); bound by a signed paper for a term → Agreement (held items and contracted services such as an AMC). Pay per use = bill or hold first, use, settle. Subscription = with a deposit (billed after delivery, paid from the deposit if unpaid) or without (pay first); zero deposit allowed; a deposit must cover one cycle; covered / not-covered before each delivery. Agreement = deposit required, billing by time only, a missed payment ends it after a grace period (daily none, weekly 1 day, fortnightly 2, monthly 7), the seller takes only what is owed plus damage. §6.0.6 lists where the app still differs. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -1070,6 +1071,81 @@ Members can transfer VGC Points directly to other members. Transfers are instant
 ## 6. VGC Marketplace
 
 **Intent —** A unified storefront for the entire ecosystem. Any member can propose items, VGC Admin curates and lists everything, and a same-vendor cart allows efficient checkout.
+
+### 6.0 The Four Ways to Sell — Founding Rule (owner, 2026-12-18)
+
+Every listing is sold in exactly one of four ways. This section is the rule every listing, screen and future change is checked against; where the app still differs, the gap is listed at the end and is to be closed.
+
+**One principle for all four: the money is secured before anything is handed over** — paid in full, or held as a deposit. The seller never chases a bill; the buyer never pays for what they did not get.
+
+#### 6.0.1 Sorting a listing
+
+1. **Does the buyer own it at the end?** Yes → **One-time**.
+2. **Can either side walk away any day?**
+   - Yes, and the **seller comes on a schedule** → **Subscription**.
+   - Yes, and the **buyer comes when they want** → **Pay per use**.
+   - No — **a signed paper binds both for a term** → **Agreement**. This covers holding something one does not own (a shop on an 11-month rent, a car, a game account — it goes back at the end) and contracted services (an annual maintenance contract, a coaching contract, a retainer — the seller can be held to perform).
+
+| Way | In one line | Who starts each use | Deposit | Billing |
+| --- | --- | --- | --- | --- |
+| One-time | Give and take, once | — | — | Paid before; released to the seller on delivery |
+| Pay per use | Secure the money, use, settle | The buyer | Optional | Per use, by what was measured |
+| Subscription | The seller comes on schedule; every visit covered | The seller | Optional | By time or by session |
+| Agreement | Bound for a fixed term; pay on the clock | — (the buyer holds it / the seller performs) | **Required** | By time only |
+
+#### 6.0.2 One-time — give and take
+
+The seller describes it; the buyer pays and gives delivery details; the seller delivers; the buyer marks it received (or it settles by itself after the dispute window). Payment sits in escrow until delivery. Communication is one-way (the seller's note, proof of delivery); chat opens only in a dispute. Physical, digital and service items differ only in how they are delivered.
+
+#### 6.0.3 Pay per use — secure the money, use, settle
+
+A standing account with one seller: the rate card and the buyer's details are settled once at sign-up, so each use is just *bill, pay, use* — no new order, no questions, no waiting for confirmation. The tab is never allowed to run into the red.
+
+- **Amount known before the use** (two hours on PC #3, five litres of petrol, a haircut): the bill is made first, the buyer pays, then gets access (the supermarket counter).
+- **Amount known only after the use** (a car by the kilometre, a meter, an open-ended sitting): the buyer first secures a **hold** large enough for a fair estimate; after the use the reading settles the bill from the hold and the rest returns to the buyer.
+- An overrun is taken from the hold or paid before the next use — never left as a debt.
+- The start code is the counter's exit gate: the buyer receives it only once the use is paid or held, and the seller gives access only against it.
+
+#### 6.0.4 Subscription — the seller comes on schedule, every visit covered
+
+Milk at 6 a.m., a tiffin, a daily car wash, a class, an online service, remote work — physical, in person, online and remote all follow the same rule. Either side may stop at any time; the deposit is all that is at stake. The buyer chooses at sign-up:
+
+| | With a deposit | Without a deposit |
+| --- | --- | --- |
+| Before the first delivery | Deposit goes into escrow | Nothing |
+| Each cycle | Delivered first, then billed; the buyer pays | The buyer pays first, then it is delivered |
+| If the buyer does not pay | The seller is paid from the deposit | It simply does not come |
+| At the end | The deposit returns, less anything unpaid | Nothing to return |
+
+- Zero deposit is always allowed, so that a buyer without a lump sum is not shut out.
+- A deposit must cover at least one cycle's bill; a smaller one counts as no deposit.
+- Before each delivery the seller sees the buyer as **covered** (deposit intact, or the last bill paid) or **not covered**. When a bill is taken from the deposit the buyer becomes not covered and deliveries pause until the deposit is topped up.
+- Cycles may be by time (day, week, month) or by sessions or units (a block of classes, bags of milk).
+
+#### 6.0.5 Agreement — bound for a term, pay on the clock
+
+- **A deposit is required**; zero is not allowed.
+- **Billing is by time only** (daily, weekly, fortnightly, monthly …) — never by sessions or uses; the buyer pays at each agreed interval.
+- **A missed payment ends it** once the grace period has passed: access closes and a held item goes back (a service simply stops). The seller takes from the deposit **only what is owed plus any damage**, and the rest returns to the buyer.
+- The signed paper is what protects each side beyond the deposit — including the buyer's right to hold a service seller to perform.
+
+Grace period, by payment cycle (never more than 7 days):
+
+| Payment cycle | Grace |
+| --- | --- |
+| Daily (shorter than a week) | None |
+| Weekly (up to 13 days) | 1 day |
+| Fortnightly (14 days up to a month) | 2 days |
+| Monthly or longer | 7 days |
+
+A cycle in between takes the grace of the nearest shorter cycle (every 10 days → 1 day; every 3 weeks → 2 days).
+
+#### 6.0.6 Gaps between this rule and the app (as of 2026-12-18; to be closed)
+
+1. Pay per use bills after the use (an optional deposit and "no new use while a bill is overdue" protect the seller); the rule needs bill-or-hold before the use, with the start/use code released only after payment or hold.
+2. Subscriptions with a deposit still ask the buyer to pay each period ahead; with a deposit covering at least one cycle they should be billed after delivery, with the covered / not-covered flag and a pause when the deposit is drawn on.
+3. Agreements allow a zero deposit and billing by uses; both must go. The grace periods above and the owed-plus-damage settlement on a missed payment are to be built.
+4. Fixed-term services are listed as agreements only when a signed paper binds both sides; open-ended services belong under subscription or pay per use.
 
 ### 6.1 Overview
 
