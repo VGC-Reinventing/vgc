@@ -67,6 +67,19 @@ Two consequences:
    `FrontEnd/` deploys the committed tree — that is the exception to the rule
    above, not a contradiction of it. Verify by fetching something from the new
    build off `baroda.app`, not by reading the CLI's output.
+
+   **Grep for a string only the new build can contain.** On 2026-12-18 a check
+   for "How it works" matched the *previous* bundle (the phrase already existed
+   elsewhere) and reported the deploy live before it was. Pick a phrase you just
+   wrote ("avoids that wait"), and confirm the bundle name changed:
+
+   ```bash
+   f=$(curl -s https://baroda.app/ | grep -o 'assets/index-[^"]*\.js' | head -1)
+   curl -s "https://baroda.app/$f" | grep -c "<phrase only this commit adds>"
+   ```
+
+   The main chunk is `assets/index-*.js`; lazily loaded screens live in other
+   chunks, so a miss there is not proof the deploy failed — check `vercel ls`.
 2. **There is deliberately no GitHub Actions CI.** It would be redundant with
    Vercel's push build, and it was removed rather than left parked. One gap is
    accepted as a consequence: Vercel runs `npm run build` but **not** `npm test`,
