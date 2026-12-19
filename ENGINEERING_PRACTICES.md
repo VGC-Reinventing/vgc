@@ -916,6 +916,10 @@ So: push new functions first and alone, then a few files at a time, and finish
 with `grep -rl 'function.run ""'` on a fresh pull. Check that the pull really
 downloaded the files — an empty folder also shows no blank links.
 
+**Xano refuses a fixed path beside `/{id}` in the same API group.** `GET sales`
+next to `GET {id}` fails the real push with "both answer the same requests" —
+and the dry run passes it (2026-12-19). Use a two-part path, such as `me/sales`.
+
 ### Known comparator false-positives — do not push these to silence the preview.
 
 An unscoped `push --dry-run` reports updates for files that were exported from
