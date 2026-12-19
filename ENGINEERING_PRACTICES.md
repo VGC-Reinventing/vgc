@@ -872,6 +872,26 @@ every valid value. Keep the delimiting slashes. Also avoid putting it inside a
 compound `$x == "" || (...)` test; gate it with `conditional { if ($x != "") { precondition (...) } }`
 instead. Found on `profile_PATCH.xs`'s UPI check (2026-09-29).
 
+### A bare `0` inside an object built with expressions loses fields.
+
+When any value in a multi-line object is an expression (`~`, `??`, `? :`), Xano
+evaluates the whole object as one expression, and a line that is only
+`points: 0` came back `null` **and the next field was missing**. It pushed and
+dry-ran clean, then failed at run time with `Unable to locate var: out.refunded`
+(2026-12-19, `function/buyer_invoice.xs`). Put the zero in a variable first
+(`var $none { value = 0 }`) and use that.
+
+### `ledger.ref_id` is a number in the database, whatever the table file says.
+
+`table/ledger.xs` declares `text ref_id`, but the live column is `bigint`.
+`$db.ledger.ref_id == ($order.id|to_text)` fails with `operator does not exist:
+bigint = text`. Compare it with the plain id. The same line had already gone
+live in the single order page (2026-12-19).
+
+**For both:** a dry run proves the syntax only. Run each new function on a real
+record of **every** kind it handles, and put a new query from an endpoint (which
+needs a login) into a function run first.
+
 ---
 
 ## 3. Xano sync discipline
