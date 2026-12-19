@@ -902,6 +902,20 @@ the dry-run simply doesn't list them, and the endpoint never deploys (2026-12-18
 their files (`git status -uall`) and check the dry-run lists every new
 `CREATE query` you expect.
 
+**A push that ends `fetch failed` may still land.** The CLI gives up after about
+300 s, but Xano can finish the work minutes later. Never resend on that error:
+wait until a fresh `workspace pull` succeeds, compare it, and only then decide.
+
+> **Incident (2026-12-19):** a 53-file push timed out and was resent in parts
+> while the first was still running. The new function `market_price_check` was
+> created twice, and nine live payment endpoints came back with a blank
+> `function.run ""`. Fixed by giving the function a new unique name
+> (`market_points_due`) and pushing the endpoints one at a time.
+
+So: push new functions first and alone, then a few files at a time, and finish
+with `grep -rl 'function.run ""'` on a fresh pull. Check that the pull really
+downloaded the files — an empty folder also shows no blank links.
+
 ### Known comparator false-positives — do not push these to silence the preview.
 
 An unscoped `push --dry-run` reports updates for files that were exported from
