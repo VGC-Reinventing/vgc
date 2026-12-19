@@ -1205,6 +1205,17 @@ through 2400×1800, plus 1600×600 and 600×1600) rather than hotlinked
 placeholders, and verify rendered `<img>` elements for distortion, overflow and
 broken loads.
 
+### An endpoint that needs a login can be run as a temporary function.
+
+To run an endpoint as a test member without their password, copy its file into a
+`zz_` function: replace the `query … verb=` header with `function zz_…`, add an
+`auth_id` input, change `$auth.id` to `$input.auth_id`, and give it a new guid.
+Push it, run it as the test members, refusals included, then delete the rows and
+every `zz_` function and check both are gone. This runs the logic only: check
+separately that the real endpoint answers 401 without a login.
+
+---
+
 ## 6. Form inputs
 
 ### `inputMode` is a promise about the character set. Check it against the format.

@@ -152,6 +152,7 @@
 | 2.210 | 2026-12-19 | §3.4/§6 **VGC buys from the seller and sells to the buyer: bills, invoices and the seller MOU** (owner: "Sellers will give their bill or invoice to vgc and not to actual buyer"; "for every sale through vgc, seller need to give a bill then only he gets his order is marked as complete"). **Seller MOU**: ten short clauses, agreed to once per version, with the words kept as agreed; an under-18 member also confirms that a parent or guardian agrees. Without it a member cannot propose an item, open a shop or add to it, accept an order, subscription, pay-per-use plan or service agreement, submit a delivery, or ask for INR. Listings already up stay up. VGC Admin sells as VGC and needs none. **Seller's bill**: a delivery is not accepted without a bill made out to VGC — the app makes it in the seller's name, or the seller uploads their own (photo or PDF, with an optional number). Sales that complete by themselves (tickets, classes, packs, subscription, usage and agreement payments) get an app-made bill, as the MOU allows. Every bill is listed under Sell → My bills. **Buyer's invoice**: VGC's own, for each paid order and each subscription, usage or service agreement payment, less anything refunded; shown in points (tokens for purchases before 2.208), with no INR value. **INR request** (amends 2.209): the paper is now a **Payment request** listing the bills, so a sale is not billed twice; requests made earlier keep the heading Invoice. "Sold to" reads "Delivered to". **Not covered**: rent on a shop or home is between owner and tenant, so it has no bill or invoice, though its tokens can still be surrendered for INR; blog-rights sales have a seller's bill but no buyer's invoice yet. The wording of the MOU and papers is VGC's own draft until the owner's lawyer and CA have reviewed it; none calls itself a tax invoice. Stored: seller_mous; item_title and seller_bill_* on orders. New: `GET/POST marketplace/seller-mou`, `GET marketplace/bills`, `GET marketplace/papers/{kind}/{id}`. Bill and order invoice checked on a real order; not yet tested by a real seller agreeing and delivering, nor with a real subscription, usage or agreement payment. |
 | 2.211 | 2026-12-19 | §3.3/§3.4 **Buying tokens: what they are for, and a bill from VGC** (owner: like a games arcade, where money at the counter buys coins for the machines, "what VGC is actually selling the tokens for is for the community"). **Terms**: seven short clauses, agreed to once per version before the payment page, with the words kept as agreed — tokens are for use on VGC only; not a deposit or an investment and earn no interest; bought tokens can't be turned back into INR; pay for your own account only. If a payment was a mistake or the tokens can't be given, and VGC Admin is told before they reach the wallet, VGC Admin returns the money by hand. An under-18 member also confirms that a parent or guardian agrees. Without it a Token Purchase declaration is refused; donations, grants, sponsorships and investments are unaffected. **Bill**: every verified token purchase, past ones included, has a numbered bill from VGC (VGC/T/year/declaration number) with the ₹ paid, tokens given, price per token and UPI reference, opened from My declarations or by VGC Admin. The price (₹10 a token) and VGC Admin's check are unchanged. **Rent** (amends 2.209 and 2.210): tokens received as rent on a shop or home can be spent on VGC but not surrendered for INR, since no sale goes through VGC there — until a lawyer has looked. Service agreements still count as sales. **Known and left as is**: tokens share one wallet, so a seller who spends the tokens from a sale and later buys more can still claim INR for that sale, once. The terms are VGC's own draft until the owner's lawyer and CA have reviewed them, and whether GST falls when tokens are sold or spent is a question for the CA. Stored: token_terms. New: `GET/POST token-terms/mine`, `GET declarations/{id}/bill`. Bills checked on two real purchases; not yet tested by a member agreeing and buying, nor with a real rent payment. Also fixed, both from 2.210: VGC's invoice for a pay-per-use or service agreement payment failed to open, and the order page's lookup of the seller's bill. |
 | 2.212 | 2026-12-19 | §3.4/§6 **Rentals the way Turo does it: an owner is a seller like any other** (owner: "run shops and homes the way Turo does … why we dont do what turo does?"; amends 2.143–2.146, 2.209–2.211). The special rule for rent is gone, since the same shop could already be sold as a marketplace agreement. **Rent is a sale**: each rent paid gives the owner a bill to VGC and the tenant VGC's invoice (VGC/A, "Rent, month n"), and the tokens can be surrendered for INR like any other sale. The tenant still pays rent in VGC Tokens, not points. **Seller MOU**, version 2: now covers shops and homes — rent is paid through VGC and billed to it, while owner and tenant sign their own rent agreement and stay responsible for the place and for that agreement. Everyone agrees again. An owner needs it to list a property, to draft a lease as its owner, and to accept a request. **Signing** is always arranged by the two sides; the option to have VGC Admin arrange it for a quoted fee (2.143, 2.144) is no longer offered. They are told to write in the agreement that rent and deposit are paid through VGC. **Photos of the place**: owner and tenant each add photos at move-in (from when both accept until it ends) and move-out (from when it is active until the deposit is settled), up to 60 each, showing who added them and when; they can't be removed, and VGC Admin looks at them when a deposit claim is disputed. VGC Admin approves nothing, and is needed only for such a dispute. VGC's share of rent is unchanged (minimum set by VGC Admin, 0% to start). A version with VGC as authorised property manager was considered the same day and not released. **Open**: whether owners and sellers can both be paid INR this way is a question for the owner's lawyer. Stored: leases.movein_photos, leases.moveout_photos. New: `POST leases/{id}/condition-photos`. Live, but not yet tested with a real rental: the rent bill and invoice, the photos, and INR for rent. |
+| 2.213 | 2026-12-20 | §20 (new) **Payments made directly between members, starting with the student fee book** (owner: "I am good to continue. You can start"; then "you can add a separate section"). A new section for features where the money goes straight from one person to the other and VGC only keeps the record. **Nothing earlier is removed or changed**; §§1–19 still describe the rest of the platform. First feature, live: a teacher keeps a fee book for each batch; the app bills each student every month, reminds the parent, and gives a receipt once the teacher says the money has reached them. The parent pays the teacher's own UPI ID, or cash. No VGC Tokens, VGC Points or VGC Admin wallet is involved, so the PTS rate is untouched. A parent with a VGC account agrees first; a child's record is only a name, batch and fees. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -2957,7 +2958,72 @@ By default every member receives notifications via both in-app alerts and email.
 | Surrender Request | Request by a member to be paid INR, at the current surrender rate, for the VGC Tokens earned from sales they tag; lists the seller's bill for each (2.209, 2.210). |
 | Seller MOU | The understanding a member agrees to once before selling: they sell to VGC, and VGC sells to the buyer (2.210). Covers shops and homes since version 2 (2.212). |
 | Seller's Bill | The seller's bill to VGC for one sale, made by the app in their name or uploaded by them (2.210). |
+| Fee Book | A teacher's record of the monthly fees for a batch. Parents pay the teacher directly; VGC keeps the record and never holds the money (§20). |
 | Standard Activity Table | Version-controlled document maintained by VGC Admin defining VGC Points awarded for each platform activity. See Appendix A. Current version publicly visible to all logged-in members. Changes apply only to activities completed after the revision date. |
+
+---
+
+## 20. Payments Made Directly Between Members
+
+*Added 2026-12-20 (2.213).*
+
+### 20.1 What Belongs Here
+
+This section is for features where **the money goes straight from the person paying to the person being paid**. It is separate from the rest of this document and adds to it: nothing in §§1–19 is removed or changed by it.
+
+A feature belongs here only if all of these are true:
+
+1. VGC never receives, holds or passes on the money.
+2. No VGC Tokens or VGC Points are bought, sold or given for it, and no VGC Admin wallet or INR ledger entry is made. It is therefore outside the PTS rate (§4).
+3. VGC keeps the record only: what is owed, what the two people say was paid, and the receipt.
+4. The person who receives the money is the one who confirms it arrived.
+
+This describes how the features work. It is not legal advice, and the arrangement has not yet been looked at by a lawyer or CA.
+
+### 20.2 Student Fee Book
+
+*Live 2026-12-20. Community Classroom → Student fees (`/fees`).*
+
+A teacher keeps a fee book for each batch. Each month the app writes the bill, reminds the parent and, once the teacher confirms, gives the receipt.
+
+**Batch.** Name, the day fees are due (1 to 28), and optionally the teacher's UPI ID and the name on it. Without a UPI ID, parents pay in cash. A teacher under 18 cannot keep a fee book; a parent or guardian must. Closing a batch stops new bills; unpaid bills stay.
+
+**Student.** Name, monthly fee (₹1 to ₹1,00,000), and whether billing starts this month or next. A changed fee applies from the next bill. A student marked as left gets no new bills; if they come back, the months away are not billed.
+
+**Parent.**
+
+| Parent | What happens |
+| --- | --- |
+| Has a VGC account | The teacher names the account and the parent is asked. Only after they say yes do they see the child's fees and the teacher's UPI ID, and the time they agreed is kept. If they say no, they are taken off. The account must be an adult's. |
+| Has no VGC account | The teacher confirms that the parent agreed to the record, and sends reminders and receipts from their own WhatsApp. |
+
+### 20.3 A Month's Fee
+
+| State | Meaning | Who moves it |
+| --- | --- | --- |
+| To pay | Billed; shown as Late after its due day | The app |
+| Being checked | The parent says it is paid, by UPI (reference optional) or cash | Parent |
+| Paid | The money reached the teacher; the receipt is written | Teacher |
+| No fee | The teacher let the month go | Teacher |
+
+- The teacher can also mark a fee paid without waiting for the parent, change the amount of an unpaid month, say a payment has not arrived (it goes back to *To pay*), or undo a mistaken *Paid* or *No fee*. An undone receipt no longer counts. An agreed parent is told each time.
+- A month is billed once per student. A bill made after its due day has passed, such as for a student who joins mid-month, gives five days to pay.
+- The parent pays with a button that opens their UPI app with the amount filled in, a QR code, or the copied UPI ID.
+- The receipt is numbered (series F) and kept as it stood when it was written: teacher, city, student, batch, month and amount. It is the teacher's receipt, not VGC's bill, and can be printed or saved as a PDF.
+
+### 20.4 Reminders
+
+An agreed parent is told once when a fee is billed and once more if it is late. Bills and reminders are made on read (§1.4.1): when someone opens the fee pages, or when the app's other reminders run.
+
+### 20.5 Who Can See What
+
+- A batch is open only to its teacher. A month's fee is open only to the teacher and the agreed parent.
+- About a child, only the name, batch and fees are kept. The account is the parent's.
+
+### 20.6 Not Done Yet
+
+- A real UPI payment from a phone has not been tried. Some UPI apps may refuse a payment link to a personal UPI ID; the QR code and the copied UPI ID are the other ways to pay.
+- Using VGC Points as a discount on fees, and any VGC charge to teachers, are ideas only and are not part of this section until the owner decides them.
 
 ---
 
