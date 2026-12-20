@@ -1611,6 +1611,25 @@ Two separate switches; change each in **both** repos, and only on the owner's wo
 
 ---
 
+## Version 1 in rupees (since 2026-12-20, off)
+
+One code base builds two VGCs. The default build is **version 2**, the one live on `baroda.app`. Version 1 (SRS §21) needs both switches, on the owner's word only:
+
+1. Front end: build with `VITE_VGC_VERSION=1` (`src/lib/edition.ts`). Locally `npm run dev:v1` or `npm run build:v1` (goes to `dist-v1`).
+2. Server: `$on` in `XANO/function/vgc_rupees.xs`.
+
+Sign-in (`platformClosed.ts`, `platform_gate.xs`) and the closed parts (`openParts.ts`, `parts_gate.xs`) are separate switches.
+
+- **Stored prices stay in tokens** (1 = ₹10). Convert only at the edge: `tokenText`/`tkText` to show, `<Field money>`/`MoneyInput` to type, `serverText` for sentences the server wrote.
+- **Never write "tokens", "points", "pts", "wallet" or "escrow" in a shared screen** without a `RUPEES` wording beside it.
+- **Hidden parts** are listed once in `lib/hiddenParts.ts`; their endpoints call `curtain_gate` instead of `parts_gate`.
+- **Shares** come from `rupee_split.xs` on the server and `lib/rupeeShares.ts` in the app (every answer is read with 10% or 5% in place of the old share). Don't read a stored percentage.
+- **A new call that takes money** goes into `TAKES_MONEY` in `lib/payGuard.ts`. On the server `mutate_wallet` refuses every debit when rupees are on.
+- **30 days to deliver** (2026-12-21): the number is `max_delivery_days` in `vgc_rupees.xs` and `MAX_DELIVERY_DAYS` in `lib/deliveryLimit.ts`; change both. Any endpoint that sets a delivery time calls `delivery_limit_check`.
+- **A month at a time** (2026-12-21): the numbers are in `vgc_rupees.xs` (`month_days`, `max_run_days`, `start_within_days`) and `lib/deliveryLimit.ts`; change both. Listing calls `month_limit_check`; every way to buy calls `sale_span_check`. A pack's end is `orders.pass_valid_until`, empty in version 2.
+- **For the payments part:** orders made from the basket get no `delivery_deadline_at` (only `orders_POST` sets it), so a buyer could not report a late delivery. Set it when checkout is rewritten.
+- `lib/edition.test.ts` reads the same files as both versions. Add to it when a screen differs.
+
 ## Starting a session
 
 Read **`.local-archive/SESSION_START.md`** first. It is the single entry point

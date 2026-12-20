@@ -156,6 +156,11 @@
 | 2.214 | 2026-12-20 | §13.2 **Investment closed to members** (owner: investment from members is "not needed now", then "You can hide"). Taking money from members for a fixed return is not something an individual may offer in India: the Banning of Unregulated Deposit Schemes Act 2019 bans asking for such money as well as accepting it. So the option is gone from the app: no Invest shortcut on the Wallet, no Investment among the purposes of a payment to VGC, no invitation on the Financial screen, and the old "new investment" link opens Financial. The server refuses a new investment and an Investment payment declaration with "VGC is not taking investments." A member who already has an investment still sees it on Financial, and VGC Admin's investment screens are unchanged. §13.2 and §4.7 stay written down for the record; they are not on offer. |
 | 2.215 | 2026-12-20 | §20.7 (new) **The smaller VGC, for now** (owner: "remove all the objectionable things for now till we figure out and redesign things", then "Yes, build the smaller app now"). When sign-in opens, members get five tabs: **Home, Fees, Classes, Library and Profile**, plus Groups. Lessons and blogs are **free**. Everything that uses tokens, points, cash-out or money held by VGC is **closed, on the server as well as on screen**. Member sign-in itself is still closed until the owner says so. Nothing is removed from this document or from the data: the other sections describe parts that are closed for now, not dropped. |
 | 2.216 | 2026-12-20 | §20.8 (new) **Paying a class fee online, in practice only** (owner: "Yes, build the Pay button in practice mode"). VGC Admin can try the whole payment on Cashfree's test server with a made-up fee: press Pay, pay on Cashfree's page, come back, see a practice receipt. No real money moves, no member sees it and no real fee changes. Real online payment is **not** decided: 20.1 to 20.7 stand, and parents still pay the teacher directly. |
+| 2.217 | 2026-12-20 | §21 (new) **Version 1 in rupees: the first part** (owner: "INR everywhere"; "Yes, start building the first part"). The main VGC as a rupee business: prices in ₹, VGC's share 10% of a sale and 5% of rent, VGC holds no deposits, the seller bills the buyer and VGC bills the seller only for its share, blogs publish at once, tests give marks. Tokens, points and the parts built on them, contracts, gaming, donations, grants, investment and loans are hidden, not removed. Built and tested on its own branch, behind a switch that is off. **Not live**: members and VGC Admin still see the smaller VGC (20.7). Payments are the second part and wait for the payment company. Everything before this section stays as the record of how VGC worked until then. |
+| 2.218 | 2026-12-21 | §21.10 (new) **Delivery within 30 days, in version 1** (owner: "Yes, add the 30-day delivery limit"). The payment company holds a seller's part for 45 days at most, so nothing may take more than 30 days from payment to delivery. Built behind the version 1 switch; **not live**. Version 2 keeps its 90 days. |
+| 2.219 | 2026-12-21 | §21.11 (new) **One month at a time, in version 1** (owner: "Yes, sell them one month at a time"). Passes, packs of uses and subscriptions run for a month at most and start within 7 days of paying. Long courses were already sold session by session (2.93, 2.99); a session or a test can now be paid for from 30 days before. Built behind the version 1 switch; **not live**. Version 2 is unchanged. |
+| 2.220 | 2026-12-21 | §21.12 (new) **Unused uses, in version 1** (owner: "Yes, seller keeps it, tell the buyer before paying"). When a pack or a block ends with uses left, the seller is paid in full. The buyer is told on every page where they can pay. Built behind the version 1 switch; **not live**. Version 2 is unchanged. |
+| 2.221 | 2026-12-21 | §21.13 (new) **The last token wording in version 1**, found when the owner asked for a check: links shared outside the app, notices that gave a price in points, test marks on a member's page, and the app's install description. Built behind the version 1 switch; **not live**. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3068,6 +3073,140 @@ Rules:
 - Practice payments are kept in their own table and never touch the fee book or its receipts.
 
 **Not decided, and needed before real payments:** whose classes may be paid this way (a fee collected in VGC's account is VGC's to handle, which 20.1 avoids for other teachers), who bears Cashfree's charge, and how refunds work.
+
+---
+
+## 21. Version 1 in Rupees
+
+*Added 2026-12-20 (2.217).* The owner's decisions for the main VGC, and what is built of them. It is **not live**. Nothing in sections 1 to 20 is withdrawn; where this section differs, it applies only once version 1 is switched on.
+
+### 21.1 Three Versions
+
+- **Version 1** is the main VGC. This section is its rupee form.
+- **Version 2** is the smaller VGC (20.7), live now.
+- **Version 3** is the time-based idea, set aside.
+
+### 21.2 Hidden, Not Removed
+
+In version 1 these open for nobody, VGC Admin included, and have no links, numbers or notices: VGC Tokens, VGC Points, the PTS and conversion, the wallet, buying and giving back tokens, sending points, points for likes and dislikes, activity rewards, blog review, contracts (until the owner redesigns them), all of gaming, donations, grants, the supporters' page, investment, loans and expenses. Their records and screens are kept. An address of one opens Home, or the admin console for VGC Admin.
+
+### 21.3 Prices
+
+- Everything is shown and typed in rupees. A stored price of 1 token is ₹10, so nothing stored is converted.
+- Blogs, volumes, classes, tests, goods, services, subscriptions, pay per use, agreements, rent, Log Sheets (₹100 for a fee of 10 tokens) and coloured titles are all priced in ₹.
+- A test gives **marks**. It holds no points and pays none.
+- A blog goes on at once when its author publishes it. Members can still report one, and VGC Admin can still take it down.
+
+### 21.4 Who Gets What
+
+| Payment | The seller | VGC |
+| --- | --- | --- |
+| Goods, services, classes, tests, blogs, subscriptions, pay per use, agreements | 90% | 10% |
+| Rent of a shop or home | 95% | 5% |
+| Log Sheets, coloured titles, sponsorship | – | 100% |
+
+- The payment company's charge comes out of VGC's part, so the seller is told one plain number: "You get 90%."
+- The share is the same for everyone. Older shares kept on an item, shop, course or lease no longer apply.
+
+### 21.5 When the Seller Is Paid
+
+- Goods and services: when the buyer confirms, or 3 days after delivery.
+- Classes and tests: after they are held.
+- Blogs and rent: at once.
+
+### 21.6 Cancelling
+
+VGC bears no charge for a cancelled order, and the buyer is told all of this before paying.
+
+| Who cancels | The buyer gets | The payment charge is borne by |
+| --- | --- | --- |
+| The buyer, at any time after ordering | The money back, less the payment charge | The buyer |
+| The seller, or the seller does not deliver | All of it back | The seller, from what they are paid next |
+| A dispute | As VGC Admin decides | Whoever is at fault |
+
+### 21.7 VGC Holds No Deposits
+
+- **Pay per use:** each use is paid just before it starts. No money is added in advance.
+- **Subscription:** each period is paid ahead, with no deposit.
+- **Agreement and rent:** the deposit goes straight from the buyer or tenant to the seller or owner, who returns it. VGC does not hold it and cannot settle a quarrel over it; the signed paper should cover it. The signed paper no longer waits for a deposit through VGC.
+
+### 21.8 Bills
+
+*Differs from 2.210, where the seller billed VGC and VGC invoiced the buyer.*
+
+- The **seller bills the buyer** for the full price. The seller may upload their own bill; otherwise the app makes it in the seller's name.
+- **VGC bills the seller only for its share.**
+- The buyer sees the seller's bill. The seller sees both. What VGC charged is never shown to the buyer.
+- The **seller agreement** is rewritten (version 3), and every seller agrees again before selling: they sell to the buyer themselves, what they are paid and when, bills, cancelling, deposits, true name, PAN and bank account or UPI ID before the first sale, selling through a parent when under 18, and their own taxes.
+
+### 21.9 What Is Built, and What Waits
+
+**Built, tested on made-up data, and switched off:** 21.2, 21.3, the share and wording of 21.4, 21.7, and 21.8 except collecting the seller's PAN and bank details.
+
+**Waits for the payment company (the second part):** paying, splitting and refunds; the timing of 21.5; the charges of 21.6; PAN and bank details; the list of a seller's bills. Until then nothing that costs money can be bought in version 1: the button says that paying online is not switched on yet, and the server refuses too. Free things work.
+
+**To be checked by the owner's lawyer and CA:** 21.6 and the seller agreement.
+
+### 21.10 Delivery Within 30 Days
+
+*Added 2026-12-21 (2.218).* For version 1 this replaces the 90-day limit on a listing's delivery time.
+
+- **Why:** the payment company (Cashfree) holds a seller's part for at most 45 days from payment, and this cannot be extended. If nothing is done by then, the money goes to VGC, not to the seller. Thirty days to deliver and 3 days to confirm leave about 12 days to settle a dispute.
+- **Listings:** a seller states 1 to 30 days. This holds for items, shop items, edit requests, and when VGC Admin approves them.
+- **Orders:** the date a seller promises when confirming is within 30 days of the order. A session ticket's session, and the start of a pass, follow the same limit.
+- **Older items** with a longer delivery time cannot be bought until the seller shortens it. On 2026-12-21 there were none.
+- The seller agreement says so (21.8).
+
+**Still open:** things that run on after they start, such as a pass, a pack of uses, or a course with sessions over several months. Paid at once and held to the end, their money would pass the 45 days.
+
+*This was settled the same day, in 21.11.*
+
+### 21.11 One Month at a Time
+
+*Added 2026-12-21 (2.219).* In version 1, nothing that runs on after it starts is paid for more than a month at a time. A buyer never has more than about a month's money at risk, and the seller is paid before the 45 days are up.
+
+| What | The rule |
+| --- | --- |
+| **Pass** | Lasts 31 days at most and ends within 38 days of the order. For longer, the buyer buys the next one. |
+| **Pack of uses** | Used within 31 days of the seller confirming. The seller confirms within 7 days of the order; after that it can only be cancelled. The item page says so before paying, and the order shows "Use it by". |
+| **Subscription** | Paid at least once a month (up to 31 days, 4 weeks or 1 month). It starts within 7 days of paying; sign-up to a batch opens 7 days before it starts; the seller accepts within 7 days. A block of sessions or hours ends after a month, and then the next block falls due. |
+| **Course** | Has no price of its own. Each session is paid for separately, from 30 days before it. A free seat can be booked any time. |
+| **Test** | Can be paid for from 30 days before it closes. |
+
+When a month ends, the buyer has 3 days to raise a problem, and then the seller is paid.
+
+Items listed before this with a longer pass cannot be bought until the seller shortens them. Pay per use, agreements and rent were already paid a month at a time or less.
+
+**Still open (owner):** what happens to uses left in a pack or block when its month ends.
+
+*This was settled the same day, in 21.12.*
+
+### 21.12 Uses Left When the Month Ends
+
+*Added 2026-12-21 (2.220).* If a pack of uses, or a subscription's block of sessions or hours, ends with some left, they are lost and the seller is paid in full.
+
+**The buyer is told before paying,** in a yellow note: "Use all of them within 31 days of the seller confirming. Any uses left after that are lost, and the money for them is not returned." It shows on the item page, in the basket (for each pack in it), when subscribing to a block, and each time the next block is paid for.
+
+**The seller is told** when listing a pack, and in the seller agreement.
+
+**When the buyer still gets money back:**
+- The seller delivers only part of a pack, or ends a subscription early: the undelivered part is refunded, as before.
+- The seller could not provide the uses: the buyer raises a problem within 3 days of the month ending, and whoever is at fault bears it.
+
+When a pack ends, its order records how many uses were left.
+
+### 21.13 Shared Links and Other Text Outside the Screens
+
+*Added 2026-12-21 (2.221).* In version 1:
+
+- The preview of a shared link, on WhatsApp for example, and its public page give the price, rent and deposit in rupees. A test shows marks.
+- Links to gaming seasons and events answer "This is not available", like the rest of gaming.
+- Notices that gave a price in points give it in rupees.
+- A member's page shows test ranks in marks.
+- The app's install description and the standard text of a shared link no longer mention a wallet or tokens.
+  *This one point is live on baroda.app since 2026-12-21, as is dropping the wallet line from robots.txt.*
+
+**What stays, unseen by members:** prices are stored in tokens (1 = ₹10), and the closed parts and their records are kept (21.2).
 
 ---
 
