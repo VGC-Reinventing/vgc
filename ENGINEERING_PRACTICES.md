@@ -1589,6 +1589,21 @@ that function and confirm the flow lands in exactly one.
 
 ---
 
+## Closed parts (since 2026-12-20)
+
+Two separate switches; change each in **both** repos, and only on the owner's word.
+
+| What | Server | Front end |
+| --- | --- | --- |
+| Member sign-in | `$closed` in `function/platform_gate.xs` | `PLATFORM_CLOSED` in `src/lib/platformClosed.ts` |
+| Tokens, points, marketplace and the rest | `$off` in `function/parts_gate.xs` | `PARTS_CLOSED` in `src/lib/openParts.ts` |
+
+- A new member endpoint in a closed group must call `parts_gate` at the top of its stack. A new member screen that should be open must be added to `OPEN` in `openParts.ts`; everything else is closed by default.
+- An endpoint that gains `auth = "user"` needs the front end to send the token **first** (drop `public: true`, deploy), because a 401 signs the caller out.
+- XanoScript: `includes` works only in a `where` clause. In a conditional use the filter, `$text|icontains:$input.q`.
+
+---
+
 ## Starting a session
 
 Read **`.local-archive/SESSION_START.md`** first. It is the single entry point
