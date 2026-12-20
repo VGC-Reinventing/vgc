@@ -164,6 +164,7 @@
 | 2.222 | 2026-12-21 | §21.14 (new) **The public website of version 1, and sign-in by invitation** (owner: the pages the payment company reviews should describe what VGC actually is). Seven pages rewritten for the rupee marketplace; one invited reviewer can sign in while everyone else stays out. Built; **not live**. |
 | 2.223 | 2026-12-21 | §21.15 (new) **Version 1 goes live, and anyone may look without signing in** (owner: “anyone on internet should be able to see our site. Login is not mandatory”; gaming and test entries hidden “for now”). Sign-in stays closed; nothing can be bought yet. |
 | 2.224 | 2026-12-21 | §21.16 (new) **Sign-in and joining open to everyone** (owner: “Yes, open sign-in and joining for everyone”). Buying still waits for the payment company. |
+| 2.225 | 2026-12-21 | §21.17 (new) **Visitors browse first** (owner: “even visitors can browse through the main content without worrying much about the login screen… a separate login or sign up button, like standard websites”). baroda.app opens on Browse; Log in and Sign up buttons in the top bar; app links open the visitor page. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3257,6 +3258,16 @@ When a pack ends, its order records how many uses were left.
 - A member’s profile page can be seen by signed-in members only, not by visitors.
 - An old member’s tokens and points are still kept and still hidden (21.1).
 - The owner is to share VGC with people he knows first: the server answers only about ten requests in 20 seconds for all signed-in members together.
+
+### 21.17 Visitors Browse First
+
+*Added 2026-12-21 (2.225).* This adds to 21.15 and 21.16; the website pages’ “Sign in” and “Create an account” of 21.16 become the two buttons below.
+
+- **baroda.app opens on Browse**, the page of everything on sale, shops, classes, courses, tests, rentals and blogs. The page of words that used to open first is called **How it works**.
+- **One top bar** on every page a visitor sees, the website pages included: the VGC name (which goes to Browse), then Browse, How it works, Prices, About and Contact, then a **Log in** button and a **Sign up** button on the right. A signed-in member sees **Open my VGC** instead of the two buttons. On a phone the buttons sit beside the name and the links go on the line below.
+- **An app link opened by a visitor shows the visitor page, not the sign-in screen**: an item, shop, blog, volume, course, class, test or rental opens its public page; the home screen, the marketplace, the blog list, the courses list and the rentals list open Browse at that part. Pages that belong to an account (orders, profile, selling, writing) still ask to sign in.
+- The sign-in and sign-up screens have “Look around without an account”, back to Browse.
+- Devices that kept the closed site (“We’re building”) move on to this one by themselves, once; anyone with VGC open at that moment sees the page reload one time.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
