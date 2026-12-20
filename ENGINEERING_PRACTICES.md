@@ -1602,6 +1602,13 @@ Two separate switches; change each in **both** repos, and only on the owner's wo
 - An endpoint that gains `auth = "user"` needs the front end to send the token **first** (drop `public: true`, deploy), because a 401 signs the caller out.
 - XanoScript: `includes` works only in a `where` clause. In a conditional use the filter, `$text|icontains:$input.q`.
 
+## Cashfree, practice mode (since 2026-12-20)
+
+- Files: `table/online_payments.xs`, `function/cashfree_practice.xs` (the only place that calls Cashfree), `function/practice_payment_check.xs`, `api/admin/admin/practice_payments*`; front end `features/admin/PracticePayScreen.tsx`, `lib/cashfree.ts`.
+- Keys: `CASHFREE_TEST_APP_ID` and `CASHFREE_TEST_SECRET_KEY` in Xano's environment variables, entered by the owner. A missing `$env` value reads as empty, not an error.
+- Uses Cashfree's **payment links** (`POST /links`, `GET /links/{link_id}`), so the browser only opens a page: no Cashfree script, no CSP change. `link_id` is at most 50 characters, letters, numbers, `-` and `_`.
+- Going live is new work, not a setting: the sandbox address is fixed in the code, and nothing connects a payment to `fee_dues`. It will also need a webhook (signature checked on the raw body) or a re-check of open payments whenever the fee book is read, for parents who pay and never come back.
+
 ---
 
 ## Starting a session

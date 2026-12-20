@@ -155,6 +155,7 @@
 | 2.213 | 2026-12-20 | §20 (new) **Payments made directly between members, starting with the student fee book** (owner: "I am good to continue. You can start"; then "you can add a separate section"). A new section for features where the money goes straight from one person to the other and VGC only keeps the record. **Nothing earlier is removed or changed**; §§1–19 still describe the rest of the platform. First feature, live: a teacher keeps a fee book for each batch; the app bills each student every month, reminds the parent, and gives a receipt once the teacher says the money has reached them. The parent pays the teacher's own UPI ID, or cash. No VGC Tokens, VGC Points or VGC Admin wallet is involved, so the PTS rate is untouched. A parent with a VGC account agrees first; a child's record is only a name, batch and fees. |
 | 2.214 | 2026-12-20 | §13.2 **Investment closed to members** (owner: investment from members is "not needed now", then "You can hide"). Taking money from members for a fixed return is not something an individual may offer in India: the Banning of Unregulated Deposit Schemes Act 2019 bans asking for such money as well as accepting it. So the option is gone from the app: no Invest shortcut on the Wallet, no Investment among the purposes of a payment to VGC, no invitation on the Financial screen, and the old "new investment" link opens Financial. The server refuses a new investment and an Investment payment declaration with "VGC is not taking investments." A member who already has an investment still sees it on Financial, and VGC Admin's investment screens are unchanged. §13.2 and §4.7 stay written down for the record; they are not on offer. |
 | 2.215 | 2026-12-20 | §20.7 (new) **The smaller VGC, for now** (owner: "remove all the objectionable things for now till we figure out and redesign things", then "Yes, build the smaller app now"). When sign-in opens, members get five tabs: **Home, Fees, Classes, Library and Profile**, plus Groups. Lessons and blogs are **free**. Everything that uses tokens, points, cash-out or money held by VGC is **closed, on the server as well as on screen**. Member sign-in itself is still closed until the owner says so. Nothing is removed from this document or from the data: the other sections describe parts that are closed for now, not dropped. |
+| 2.216 | 2026-12-20 | §20.8 (new) **Paying a class fee online, in practice only** (owner: "Yes, build the Pay button in practice mode"). VGC Admin can try the whole payment on Cashfree's test server with a made-up fee: press Pay, pay on Cashfree's page, come back, see a practice receipt. No real money moves, no member sees it and no real fee changes. Real online payment is **not** decided: 20.1 to 20.7 stand, and parents still pay the teacher directly. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3049,6 +3050,24 @@ An agreed parent is told once when a fee is billed and once more if it is late. 
 - A seat in a free lesson is still stored as an order at price 0. It is the only order a member can place.
 - Older blogs and lessons with a price are kept but not shown.
 - A closed part comes back only when the owner says so.
+
+### 20.8 Paying a Fee Online (practice only)
+
+*Added 2026-12-20 (2.216).* A trial of Cashfree for class fees. Only VGC Admin can open it, from Admin, then Practice payment.
+
+1. The screen shows a made-up fee of ₹500 for "Practice Student". Pressing **Pay ₹500 online** asks Cashfree's test server for a payment page and opens it.
+2. Admin pays there with Cashfree's test UPI ID. Cashfree sends them back to VGC.
+3. VGC **asks Cashfree** whether it was paid. Coming back to the page proves nothing. It is paid only when Cashfree says so for that same payment, in rupees and in full.
+4. Paid shows a practice receipt marked "Not a real receipt". Not paid offers the payment page again.
+
+Rules:
+
+- The server can reach only Cashfree's test address. A live key put in by mistake is refused and not used.
+- The two test keys are entered by the owner in Xano. They are never in the app, the code or a chat.
+- No member's name, phone or email is sent to Cashfree. The payer is always "Practice Parent".
+- Practice payments are kept in their own table and never touch the fee book or its receipts.
+
+**Not decided, and needed before real payments:** whose classes may be paid this way (a fee collected in VGC's account is VGC's to handle, which 20.1 avoids for other teachers), who bears Cashfree's charge, and how refunds work.
 
 ---
 
