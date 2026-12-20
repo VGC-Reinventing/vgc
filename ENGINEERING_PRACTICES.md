@@ -1628,6 +1628,9 @@ Sign-in (`platformClosed.ts`, `platform_gate.xs`) and the closed parts (`openPar
 - **30 days to deliver** (2026-12-21): the number is `max_delivery_days` in `vgc_rupees.xs` and `MAX_DELIVERY_DAYS` in `lib/deliveryLimit.ts`; change both. Any endpoint that sets a delivery time calls `delivery_limit_check`.
 - **A month at a time** (2026-12-21): the numbers are in `vgc_rupees.xs` (`month_days`, `max_run_days`, `start_within_days`) and `lib/deliveryLimit.ts`; change both. Listing calls `month_limit_check`; every way to buy calls `sale_span_check`. A pack's end is `orders.pass_valid_until`, empty in version 2.
 - **For the payments part:** orders made from the basket get no `delivery_deadline_at` (only `orders_POST` sets it), so a buyer could not report a late delivery. Set it when checkout is rewritten.
+- **Version 1's website pages:** words in `FrontEnd/site/pages-v1.mjs`; run `node site/build.mjs --v1` and commit `site/v1/`. `site/place.mjs` puts them into the build only when `VITE_VGC_VERSION=1`.
+- **Inviting a reviewer** while the platform is closed: add the user id to `$guests` in `platform_gate.xs`; take it out after. The sign-in page opens only in version 1.
+- **The original VGC** (tokens, points, INR, loans, investment, all open) is tagged `original-vgc-2026-12-20` in all three repos. Never move or delete that tag. Database changes must stay add-only, or that version stops working.
 - `lib/edition.test.ts` reads the same files as both versions. Add to it when a screen differs.
 
 ## Starting a session

@@ -161,6 +161,7 @@
 | 2.219 | 2026-12-21 | §21.11 (new) **One month at a time, in version 1** (owner: "Yes, sell them one month at a time"). Passes, packs of uses and subscriptions run for a month at most and start within 7 days of paying. Long courses were already sold session by session (2.93, 2.99); a session or a test can now be paid for from 30 days before. Built behind the version 1 switch; **not live**. Version 2 is unchanged. |
 | 2.220 | 2026-12-21 | §21.12 (new) **Unused uses, in version 1** (owner: "Yes, seller keeps it, tell the buyer before paying"). When a pack or a block ends with uses left, the seller is paid in full. The buyer is told on every page where they can pay. Built behind the version 1 switch; **not live**. Version 2 is unchanged. |
 | 2.221 | 2026-12-21 | §21.13 (new) **The last token wording in version 1**, found when the owner asked for a check: links shared outside the app, notices that gave a price in points, test marks on a member's page, and the app's install description. Built behind the version 1 switch; **not live**. |
+| 2.222 | 2026-12-21 | §21.14 (new) **The public website of version 1, and sign-in by invitation** (owner: the pages the payment company reviews should describe what VGC actually is). Seven pages rewritten for the rupee marketplace; one invited reviewer can sign in while everyone else stays out. Built; **not live**. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3207,6 +3208,14 @@ When a pack ends, its order records how many uses were left.
   *This one point is live on baroda.app since 2026-12-21, as is dropping the wallet line from robots.txt.*
 
 **What stays, unseen by members:** prices are stored in tokens (1 = ₹10), and the closed parts and their records are kept (21.2).
+
+### 21.14 The Public Website, and Sign-in by Invitation
+
+*Added 2026-12-21 (2.222).*
+
+- The seven public pages (Home, About, What you can buy, Contact, Terms, Privacy, Refunds) describe the rupee marketplace, with the rules of this section, and the legal name, phone, email and address. They go live together with version 1, never before it; until then the pages of 20.7 stay.
+- **New promises on them, for the owner to confirm:** a refund is sent within 3 working days; a complaint is answered within 48 hours and settled within one month, with the owner as grievance officer; a list of what may not be sold.
+- **Sign-in by invitation:** while VGC is closed, a member named by VGC can sign in with the ordinary sign-in page. Everyone else is still refused, by the server. The invitation is taken back after the review.
 
 ---
 
