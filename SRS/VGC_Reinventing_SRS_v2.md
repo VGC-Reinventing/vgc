@@ -163,6 +163,7 @@
 | 2.221 | 2026-12-21 | §21.13 (new) **The last token wording in version 1**, found when the owner asked for a check: links shared outside the app, notices that gave a price in points, test marks on a member's page, and the app's install description. Built behind the version 1 switch; **not live**. |
 | 2.222 | 2026-12-21 | §21.14 (new) **The public website of version 1, and sign-in by invitation** (owner: the pages the payment company reviews should describe what VGC actually is). Seven pages rewritten for the rupee marketplace; one invited reviewer can sign in while everyone else stays out. Built; **not live**. |
 | 2.223 | 2026-12-21 | §21.15 (new) **Version 1 goes live, and anyone may look without signing in** (owner: “anyone on internet should be able to see our site. Login is not mandatory”; gaming and test entries hidden “for now”). Sign-in stays closed; nothing can be bought yet. |
+| 2.224 | 2026-12-21 | §21.16 (new) **Sign-in and joining open to everyone** (owner: “Yes, open sign-in and joining for everyone”). Buying still waits for the payment company. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3245,6 +3246,17 @@ When a pack ends, its order records how many uses were left.
 **Hidden for now, not deleted.** Gaming: 7 items (2, 34, 35, 122, 125, 129, 133), the tickets 109, 110 and 112, shops 7 and 8, courses 29 and 30, tests 21 and 22, topics 13 and 14, and blogs 117, 141, 142, 144, 215, 260, 262 to 270, 278, 279, 281 and 282. Not suitable or test entries: items 3 (its text and picture speak of tokens), 32 and 103, and blogs 157 and 290. Gaming examples were taken out of the Sell form and the topic list. One gaming group (7) is left as it is; groups are seen by members only.
 
 **Load.** The website keeps its own copy of what visitors read for five minutes, so visitors do not use up the server’s small allowance of requests. A change to an item can take five minutes to show.
+
+### 21.16 Sign-in and Joining Are Open
+
+*Added 2026-12-21 (2.224).* This replaces “sign-in stays closed” in 21.14 and 21.15.
+
+- Anyone aged 18 or over can make a free account and sign in. Someone younger joins through a parent or guardian, as before (2.1.2). Old members sign in with the same email and password.
+- Signed in, people can use what is free: blogs, classes, groups, the fee book, and listing things to sell. **Nothing that costs money can be bought** until the payment company is connected (21.9). The page of a paid thing says “opens soon”, asks people not to send money, and offers a free account. The page of a free thing offers the account only.
+- The website pages have “Sign in” and “Create an account”.
+- A member’s profile page can be seen by signed-in members only, not by visitors.
+- An old member’s tokens and points are still kept and still hidden (21.1).
+- The owner is to share VGC with people he knows first: the server answers only about ten requests in 20 seconds for all signed-in members together.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 

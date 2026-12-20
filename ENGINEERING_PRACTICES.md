@@ -1638,6 +1638,8 @@ Sign-in (`platformClosed.ts`, `platform_gate.xs`) and the closed parts (`openPar
 - Screens: `features/look/`. Server: `look` and `share/{type}/{id}` only. Never open a member endpoint to visitors; add what is needed to those two, with no private field, and take a person's name only from `share_owner` (`brief: true` for writers).
 - In production the browser asks `/api/look` (`FrontEnd/api/look.ts`), which Vercel keeps for five minutes. On a developer's machine it asks Xano directly.
 - `look` is open when `vgc_rupees.on` is true and `parts_gate` is open; `platform_gate` (sign-in) does not close it.
+- **Sign-in is open since 2026-12-21** (SRS 21.16). To close or open it, change both `$closed` in `platform_gate.xs` and `PLATFORM_CLOSED` in `platformClosed.ts`. Opening: server first, then the website. Buying is a separate switch, `CAN_PAY` in `edition.ts`.
+- To check the door without making an account: a wrong password must answer "Invalid email or password", and joining without consent must ask for consent. "We're building" means it is shut.
 - What was hidden on 2026-12-21, by id, is in SRS 21.15. To show one again: items `active`, shops `active`, blogs `published` (clear `takedown_reason`), courses `listed`, tests `listed: true`, topics `active`.
 - Comparing a Xano pull with the repo: ignore comments, spaces, commas, brackets, empty `input = {}` and `== true`; the rest should be equal. The CLI's "Unresolved References" warning for one file pushed alone is false when the thing is already on the server.
 
