@@ -1611,9 +1611,9 @@ Two separate switches; change each in **both** repos, and only on the owner's wo
 
 ---
 
-## Version 1 in rupees (since 2026-12-20, off)
+## Version 1 in rupees (live since 2026-12-21)
 
-One code base builds two VGCs. The default build is **version 2**, the one live on `baroda.app`. Version 1 (SRS §21) needs both switches, on the owner's word only:
+One code base builds two VGCs. **`npm run build` makes version 1**, the one live on `baroda.app`; `npm run build:v2` makes the smaller VGC; plain `npm run dev` is still version 2, `npm run dev:v1` version 1. Going back to version 2 means all three: `build` in `package.json`, `$on` false in `vgc_rupees.xs`, `$off` true in `parts_gate.xs`. The two switches:
 
 1. Front end: build with `VITE_VGC_VERSION=1` (`src/lib/edition.ts`). Locally `npm run dev:v1` or `npm run build:v1` (goes to `dist-v1`).
 2. Server: `$on` in `XANO/function/vgc_rupees.xs`.
@@ -1632,6 +1632,14 @@ Sign-in (`platformClosed.ts`, `platform_gate.xs`) and the closed parts (`openPar
 - **Inviting a reviewer** while the platform is closed: add the user id to `$guests` in `platform_gate.xs`; take it out after. The sign-in page opens only in version 1.
 - **The original VGC** (tokens, points, INR, loans, investment, all open) is tagged `original-vgc-2026-12-20` in all three repos. Never move or delete that tag. Database changes must stay add-only, or that version stops working.
 - `lib/edition.test.ts` reads the same files as both versions. Add to it when a screen differs.
+
+### Visitors (no sign-in)
+
+- Screens: `features/look/`. Server: `look` and `share/{type}/{id}` only. Never open a member endpoint to visitors; add what is needed to those two, with no private field, and take a person's name only from `share_owner` (`brief: true` for writers).
+- In production the browser asks `/api/look` (`FrontEnd/api/look.ts`), which Vercel keeps for five minutes. On a developer's machine it asks Xano directly.
+- `look` is open when `vgc_rupees.on` is true and `parts_gate` is open; `platform_gate` (sign-in) does not close it.
+- What was hidden on 2026-12-21, by id, is in SRS 21.15. To show one again: items `active`, shops `active`, blogs `published` (clear `takedown_reason`), courses `listed`, tests `listed: true`, topics `active`.
+- Comparing a Xano pull with the repo: ignore comments, spaces, commas, brackets, empty `input = {}` and `== true`; the rest should be equal. The CLI's "Unresolved References" warning for one file pushed alone is false when the thing is already on the server.
 
 ## Starting a session
 

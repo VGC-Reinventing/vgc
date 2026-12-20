@@ -162,6 +162,7 @@
 | 2.220 | 2026-12-21 | §21.12 (new) **Unused uses, in version 1** (owner: "Yes, seller keeps it, tell the buyer before paying"). When a pack or a block ends with uses left, the seller is paid in full. The buyer is told on every page where they can pay. Built behind the version 1 switch; **not live**. Version 2 is unchanged. |
 | 2.221 | 2026-12-21 | §21.13 (new) **The last token wording in version 1**, found when the owner asked for a check: links shared outside the app, notices that gave a price in points, test marks on a member's page, and the app's install description. Built behind the version 1 switch; **not live**. |
 | 2.222 | 2026-12-21 | §21.14 (new) **The public website of version 1, and sign-in by invitation** (owner: the pages the payment company reviews should describe what VGC actually is). Seven pages rewritten for the rupee marketplace; one invited reviewer can sign in while everyone else stays out. Built; **not live**. |
+| 2.223 | 2026-12-21 | §21.15 (new) **Version 1 goes live, and anyone may look without signing in** (owner: “anyone on internet should be able to see our site. Login is not mandatory”; gaming and test entries hidden “for now”). Sign-in stays closed; nothing can be bought yet. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3218,6 +3219,32 @@ When a pack ends, its order records how many uses were left.
 - **Sign-in by invitation:** while VGC is closed, a member named by VGC can sign in with the ordinary sign-in page. Everyone else is still refused, by the server. The invitation is taken back after the review.
 
 ---
+
+### 21.15 Live, and Open to Look At Without Signing In
+
+*Added 2026-12-21 (2.223).* Version 1 replaced version 2 on baroda.app on this day. Where 21.1 to 21.14 say “not live”, they describe the time before it. Version 2 (20.7) can be built again with `npm run build:v2`.
+
+**What is open and what is closed**
+
+- Anyone can open the seven website pages, the list of everything on VGC (`/browse`, “Look around”), and the page of each thing (`/s/{type}/{id}`). No account is needed, so a payment company needs no sign-in either.
+- Sign-in and joining stay closed until the owner says otherwise. Buying, booking and selling need an account, and online payment is not connected. Each page says so, and asks people not to send money.
+- An invited reviewer (21.14) is still possible, and no longer needed.
+
+**The list** shows items on sale, shops, coming classes, courses, tests, places to rent and blogs, with search. An empty part is left out. Tickets for blogs, tests and classes are not listed as items.
+
+**A thing’s page** shows its pictures, price in rupees, seller, shop and address, delivery time, full description, and a link to the refund rules. A free blog can be read in full. A paid one shows its title and price only.
+
+**Names**
+
+- A seller or teacher is named in full.
+- A blog writer is shown by first name, with no photo, since many writers are students.
+- A member under 18 is “A VGC member”. So is anyone whose name an under-18 account also carries, because a child may have a second account opened with a parent’s birth date.
+- Member profile pages are not open to visitors while sign-in is closed.
+- The older reading addresses on the server (library, volumes, classroom, courses, sessions, topics, ratings, member showcase, platform settings) now need sign-in.
+
+**Hidden for now, not deleted.** Gaming: 7 items (2, 34, 35, 122, 125, 129, 133), the tickets 109, 110 and 112, shops 7 and 8, courses 29 and 30, tests 21 and 22, topics 13 and 14, and blogs 117, 141, 142, 144, 215, 260, 262 to 270, 278, 279, 281 and 282. Not suitable or test entries: items 3 (its text and picture speak of tokens), 32 and 103, and blogs 157 and 290. Gaming examples were taken out of the Sell form and the topic list. One gaming group (7) is left as it is; groups are seen by members only.
+
+**Load.** The website keeps its own copy of what visitors read for five minutes, so visitors do not use up the server’s small allowance of requests. A change to an item can take five minutes to show.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
