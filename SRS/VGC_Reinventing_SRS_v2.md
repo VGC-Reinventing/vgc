@@ -169,6 +169,7 @@
 | 2.227 | 2026-12-24 | §21.19 (new) **Suggested shares: 8.5% of what is lent out and given back, 16% of the rest, and each can be changed** (owner: “it's a suggested rate… but they can be changed”). Refines 21.18. Published the same day. |
 | 2.228 | 2026-12-24 | §21.20 (new) **Points as a rupee discount, half and half** (owner: “Now you can proceed with this half and half. We'll have to see how it works”). VGC Admin's three wallets, the discount rule, the refuelling, and 2.6% as VGC's lowest share. Published the same day with points discounts switched off. |
 | 2.229 | 2026-12-24 | §21.21 (new) **A private site, built block by block** (owner: “I would like to make this block by block”; “For others, the site remains frozen as it is right now”). baroda.app stays as it is; new.baroda.app is only for the people the owner names. Block 1 is live there: signing in, a home page with three rooms, and the profile. |
+| 2.230 | 2026-12-24 | §21.22 (new) **Block 2: the fixed rules and communities** (owner: “build Block 2 with ₹40 shown as fair pay… for understanding only, not for committing”; Vishal is Admin of the Baroda community, Sneha may join it or start her own). Live on the private site only. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3336,6 +3337,19 @@ When a pack ends, its order records how many uses were left.
 - **It grows one block at a time.** The owner tries each block, and the next one starts only when he says it is right.
 - **The blocks, in the owner's order:** 1 Account, 2 VGC INR (the marketplace), 3 VGC Points, 4 VGC Vadodara, 5 Discount, 6 the rest one by one, 7 real payments, 8 the private site becomes baroda.app.
 - **Block 1:** signing in (members, and VGC Admin with the second step), a forgotten password, the profile with its photo, details, password and data deletion, and a home page with three rooms: VGC Vadodara, VGC Points and VGC INR. The rooms are empty until their own block. Nobody can join on the private site; new people join on baroda.app.
+
+### 21.22 Block 2: The Fixed Rules and Communities
+
+*Added 2026-12-24 (2.230). Live on the private site only. The order of blocks in 21.21 moves by one: the marketplace is now Block 3.*
+
+- **The main account** is VGC Admin. It looks after the whole site and neither starts nor joins a community. This is so for now (owner 2026-12-24).
+- **The fixed rules** are shown under VGC Points and are locked. They are written in the program, so no Admin and not even the main account can change them. The first is: one hour of honest work earns 12,000 points.
+- **A community has its own Admin,** the person who started it. Each person may start one. Before starting, they must accept the fixed rules.
+- **What an Admin chooses:** the name, the place, what it is for, the fair pay for an hour, and whether tax is on top of it or inside it, with the rate if known. Every later change is written down for everyone to see.
+- **Fair pay is for understanding only.** It is never a promise to pay, and it is never written as the price of points. In VGC Vadodara it is ₹40 for an hour of honest work, in hand, with any tax on top.
+- **Members** join a community without asking anyone, may join several, and may leave. An Admin may also be a member of another community.
+- **Another country:** this site follows Indian law and uses rupees. A person elsewhere can join a community here to try it, then take their own copy to their own web address, with their own currency and their own country's law. The copy is not built yet.
+- **Choosing which community reviews a work** (the owner's example: Wolfpack writes a blog and sends it to Vishal's community or to Sneha's) comes with the review block.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
