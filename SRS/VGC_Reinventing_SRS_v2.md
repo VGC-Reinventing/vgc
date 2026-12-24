@@ -168,6 +168,7 @@
 | 2.226 | 2026-12-24 | §21.18 (new) **VGC takes 16% of everything it helps a seller sell or rent out** (owner: “everything, regardless of rent, anything. If VGC helps the seller, VGC takes 16%”). Replaces the 10% and 5% of 21.4. Published the same day. |
 | 2.227 | 2026-12-24 | §21.19 (new) **Suggested shares: 8.5% of what is lent out and given back, 16% of the rest, and each can be changed** (owner: “it's a suggested rate… but they can be changed”). Refines 21.18. Published the same day. |
 | 2.228 | 2026-12-24 | §21.20 (new) **Points as a rupee discount, half and half** (owner: “Now you can proceed with this half and half. We'll have to see how it works”). VGC Admin's three wallets, the discount rule, the refuelling, and 2.6% as VGC's lowest share. Published the same day with points discounts switched off. |
+| 2.229 | 2026-12-24 | §21.21 (new) **A private site, built block by block** (owner: “I would like to make this block by block”; “For others, the site remains frozen as it is right now”). baroda.app stays as it is; new.baroda.app is only for the people the owner names. Block 1 is live there: signing in, a home page with three rooms, and the profile. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3324,6 +3325,17 @@ When a pack ends, its order records how many uses were left.
 - **VGC's lowest share is 2.6%, not the 2% written in 21.19.** At 2% a ₹1,000 sale loses ₹4.55 after GST and the fee.
 - **For VGC Admin there is a page, Discount wallets,** with the three wallets, the present rate, and practice sales on made-up money that are kept nowhere. VGC Admin can write down money put into or taken out of the discount wallet; that is a record, and nothing is paid by it. Opening the page only counts: it settles no old order.
 - **For the payment work still to come:** booking these amounts on a real sale, holding the points used until the item is delivered, and deciding whether points earned before the rupee version count.
+
+### 21.21 A Private Site, Built Block by Block
+
+*Added 2026-12-24 (2.229). Block 1 is live on the private site.*
+
+- **baroda.app is frozen as it is** for everyone while VGC is rebuilt. Only urgent faults are fixed there.
+- **The private site is new.baroda.app.** Only the people the owner names may enter: VGC Admin, Vishal, Sneha and wolfpack (owner 2026-12-24). Anyone else who signs in is sent to baroda.app, and the server refuses them too. Search engines are told to stay away.
+- **Both sites share one server and the same accounts,** so a changed name or password counts on both. The private site only adds; it never changes what baroda.app or its members have.
+- **It grows one block at a time.** The owner tries each block, and the next one starts only when he says it is right.
+- **The blocks, in the owner's order:** 1 Account, 2 VGC INR (the marketplace), 3 VGC Points, 4 VGC Vadodara, 5 Discount, 6 the rest one by one, 7 real payments, 8 the private site becomes baroda.app.
+- **Block 1:** signing in (members, and VGC Admin with the second step), a forgotten password, the profile with its photo, details, password and data deletion, and a home page with three rooms: VGC Vadodara, VGC Points and VGC INR. The rooms are empty until their own block. Nobody can join on the private site; new people join on baroda.app.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
