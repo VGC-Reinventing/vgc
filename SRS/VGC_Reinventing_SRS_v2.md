@@ -172,6 +172,7 @@
 | 2.230 | 2026-12-24 | §21.22 (new) **Block 2: the fixed rules and communities** (owner: “build Block 2 with ₹40 shown as fair pay… for understanding only, not for committing”; Vishal is Admin of the Baroda community, Sneha may join it or start her own). Live on the private site only. |
 | 2.231 | 2026-12-25 | §21.23 (new) **The fixed rules in full: points per hour and the common pool** (owner: the rules page did not stress a member’s points per hour, “the main thing that can close/sleep their account”, and did not explain the common pool enough). Same locked rules, shown in full. Private site only. |
 | 2.232 | 2026-12-25 | §21.24 (new) **Why points matter and what they can do** (owner: the rules say how points move “to some extent” but not their “importance and potential”). Private site only. |
+| 2.233 | 2026-12-25 | §21.25 (new) **Rules page: member things first, Admin things last** (owner: hours given back are taken off the hours since joining; what the Admin’s pool may be spent on; points work only in their own community and linked ones; a member picks the reviewing community; order of the page). Private site only. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3376,6 +3377,18 @@ When a pack ends, its order records how many uses were left.
   - deal with members of a linked community, even in another country, once the two Admins agree to link.
 - **Their potential grows with the members.** The rules fix only what an hour of work earns; what points bring is agreed between people. The page says that nobody promises a fixed worth.
 - A discount in rupees is not mentioned here, because points and rupees are never connected directly. It belongs to a community's Admin and comes with the discount block.
+
+### 21.25 The Rules Page: Member Things First, Admin Things Last
+
+*Added 2026-12-25 (2.233). Live on the private site only. 30 rules in five groups.*
+
+- **Points per hour (a member's efficiency) = points in the wallet ÷ (hours since joining − hours given back).** The hours since joining are a fixed fact that nobody can change; hours given back are a separate number taken off them. Using up 12,000 points takes off 24 hours. Paying by an agreement, once fulfilled, takes off just enough to keep the number the same. A gift takes off none.
+- **Worked example on the page:** 60,000 points and 1,000 hours make 60. After 12,000 points leave the wallet: 60 if paid by an agreement (200 hours taken off), 49 if used up (24 taken off), 48 if given as a gift.
+- **The Admin's pool is for the common good.** It pays 25% of what each committee earns. The rest may pay only for work that helps the whole community, such as keeping discussions fair and helping new members. Within that, what to spend and when is the Admin's own decision.
+- **Where points work:** in the community that gave them and in communities linked directly with it, nowhere else.
+- **A member chooses,** each time they submit work, which community's committee reviews it.
+- **Order of the page:** what concerns a member comes first (points per hour, earning, what points can do, the common pool). What concerns running a community comes last, under "For Admins".
+- The owner expects to add finer points as the blocks move on.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
