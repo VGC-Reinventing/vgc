@@ -166,6 +166,8 @@
 | 2.224 | 2026-12-21 | §21.16 (new) **Sign-in and joining open to everyone** (owner: “Yes, open sign-in and joining for everyone”). Buying still waits for the payment company. |
 | 2.225 | 2026-12-21 | §21.17 (new) **Visitors browse first** (owner: “even visitors can browse through the main content without worrying much about the login screen… a separate login or sign up button, like standard websites”). baroda.app opens on Browse; Log in and Sign up buttons in the top bar; app links open the visitor page. |
 | 2.226 | 2026-12-24 | §21.18 (new) **VGC takes 16% of everything it helps a seller sell or rent out** (owner: “everything, regardless of rent, anything. If VGC helps the seller, VGC takes 16%”). Replaces the 10% and 5% of 21.4. Published the same day. |
+| 2.227 | 2026-12-24 | §21.19 (new) **Suggested shares: 8.5% of what is lent out and given back, 16% of the rest, and each can be changed** (owner: “it's a suggested rate… but they can be changed”). Refines 21.18. Published the same day. |
+| 2.228 | 2026-12-24 | §21.20 (new) **Points as a rupee discount, half and half** (owner: “Now you can proceed with this half and half. We'll have to see how it works”). VGC Admin's three wallets, the discount rule, the refuelling, and 2.6% as VGC's lowest share. Published the same day with points discounts switched off. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3279,6 +3281,49 @@ When a pack ends, its order records how many uses were left.
 - The payment company's charge still comes out of VGC's part. What VGC itself sells (Log Sheets, coloured titles, sponsorship) stays 100% VGC's.
 - **Deposits carry no share.** They go straight between the two people, as in 21.7.
 - The seller agreement says the new share, so it is version 4: a seller agrees to it before selling.
+
+### 21.19 Suggested Shares, and a Share of Its Own
+
+*Added 2026-12-24 (2.227). Published the same day.* This refines 21.18: 16% is no longer the share of everything, and no share is fixed for everyone.
+
+- **VGC's suggested share is 8.5% of anything lent out and given back, where there is a deposit**, and 16% of all else (owner: “when something is given and it is expected back… where there is a deposit”). So 8.5% is for the rent of a shop or home, a fixed-term agreement (which always has a deposit) and a short rental such as a computer for a week. A short rental has no deposit field on VGC, and is counted as lent out all the same.
+- Example: on a rent of ₹10,000 the owner gets ₹9,150 and VGC ₹850. On a sale of ₹1,000 the seller gets ₹840 and VGC ₹160.
+- **It is a suggestion, already filled in, and it can be changed.** A seller who opens a shop or lists one item sees the suggested split and may ask for another. VGC Admin sees what was asked for and confirms or changes it when approving.
+- **VGC Admin can change it later** for a shop, one item, a listed place or a lease: lower for a business where VGC wants only its costs back, higher where the item and the demand allow it. VGC's share can be from 2% to 50%.
+- **Which share counts:** the one agreed for the item; if none, the one agreed for its shop; if none, the suggested one.
+- The seller is told when their share changes. A subscription, a pay-per-use plan or a lease keeps the share it started with; only a running lease's can be changed, and only downwards.
+- Shares stored before the rupee version (95/5, 85/15, 0% on rent) are kept as they were and never count as agreed ones.
+- The seller agreement and the public pages say this, so the agreement is version 5.
+- **For the payment work still to come:** the share must be saved on each order when it is paid, so that a later change never touches a sale already made.
+
+### 21.20 Points as a Discount: Half and Half
+
+*Added 2026-12-24 (2.228). Published the same day with points discounts switched off. They can only be switched on once online payments work.*
+
+- **Points and rupees are never connected directly.** Points are recorded in the top layer and rupees move in the bottom one. The middle layer, VGC Vadodara and its Admin, decides what points are worth as a discount (owner 2026-12-24).
+- **VGC Admin has three wallets in the middle layer:** its own INR wallet, a discount INR wallet it is willing to share with members, and its points wallet.
+- **The price shown is everything the buyer pays.** VGC's share is inside it. The GST on that share and the payment company's fee come out of the share, never on top.
+- **The discount:** points used ÷ all counted points × the rupees in the discount wallet, rounded down to the paisa. Counted points are those members hold and those in the common pool, never VGC Admin's own. Points used go to the common pool. A discount is never more than the price.
+- **The discount wallet pays a discount once.** Nothing from that sale brings it back by itself. Its rupees are only what VGC Admin puts in; the first ₹100 is seed money.
+- **Half and half:** after the GST on VGC's share (18%, inside the share) and the payment company's fee (2.15% of what the buyer pays), half of what is left goes to the discount wallet and half stays with VGC Admin. A sale that only covers its costs refuels nothing.
+- **The seller gets the same with or without a discount.** The payment company pays the seller their part of what the buyer paid, and VGC Admin's INR wallet pays the rest.
+- Example: a ₹500 lamp, VGC's share 16%, ₹100 in the discount wallet, and 300 of 1,000 points used.
+
+| What happens | ₹ |
+| --- | --- |
+| Discount (300 ÷ 1,000 × 100) | 30.00 |
+| Buyer pays | 470.00 |
+| Seller gets (394.80 from the payment company + 25.20 from VGC Admin) | 420.00 |
+| VGC's share (16% of 500) | 80.00 |
+| GST on the share | 12.20 |
+| Payment company's fee | 10.11 |
+| Left | 57.69 |
+| Half to the discount wallet (100 − 30 + 28.85 = 98.85) | 28.85 |
+| Half kept by VGC Admin, before income tax | 28.84 |
+
+- **VGC's lowest share is 2.6%, not the 2% written in 21.19.** At 2% a ₹1,000 sale loses ₹4.55 after GST and the fee.
+- **For VGC Admin there is a page, Discount wallets,** with the three wallets, the present rate, and practice sales on made-up money that are kept nowhere. VGC Admin can write down money put into or taken out of the discount wallet; that is a record, and nothing is paid by it. Opening the page only counts: it settles no old order.
+- **For the payment work still to come:** booking these amounts on a real sale, holding the points used until the item is delivered, and deciding whether points earned before the rupee version count.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
