@@ -165,6 +165,7 @@
 | 2.223 | 2026-12-21 | §21.15 (new) **Version 1 goes live, and anyone may look without signing in** (owner: “anyone on internet should be able to see our site. Login is not mandatory”; gaming and test entries hidden “for now”). Sign-in stays closed; nothing can be bought yet. |
 | 2.224 | 2026-12-21 | §21.16 (new) **Sign-in and joining open to everyone** (owner: “Yes, open sign-in and joining for everyone”). Buying still waits for the payment company. |
 | 2.225 | 2026-12-21 | §21.17 (new) **Visitors browse first** (owner: “even visitors can browse through the main content without worrying much about the login screen… a separate login or sign up button, like standard websites”). baroda.app opens on Browse; Log in and Sign up buttons in the top bar; app links open the visitor page. |
+| 2.226 | 2026-12-24 | §21.18 (new) **VGC takes 16% of everything it helps a seller sell or rent out** (owner: “everything, regardless of rent, anything. If VGC helps the seller, VGC takes 16%”). Replaces the 10% and 5% of 21.4. Published the same day. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3268,6 +3269,16 @@ When a pack ends, its order records how many uses were left.
 - **An app link opened by a visitor shows the visitor page, not the sign-in screen**: an item, shop, blog, volume, course, class, test or rental opens its public page; the home screen, the marketplace, the blog list, the courses list and the rentals list open Browse at that part. Pages that belong to an account (orders, profile, selling, writing) still ask to sign in.
 - The sign-in and sign-up screens have “Look around without an account”, back to Browse.
 - Devices that kept the closed site (“We’re building”) move on to this one by themselves, once; anyone with VGC open at that moment sees the page reload one time.
+
+### 21.18 VGC Takes 16% of Everything
+
+*Added 2026-12-24 (2.226), and live since that day.* This replaces the 90/10 and 95/5 shares of 21.4 and the shares named in 21.14.
+
+- **The seller gets 84% and VGC gets 16%** of every payment VGC helps a seller take: goods, services, classes, tests, blogs, subscriptions, pay per use, agreements, and the rent of a shop or home.
+- Example: on a sale of ₹1,000 the seller gets ₹840 and VGC ₹160. On a rent of ₹10,000 the owner gets ₹8,400 and VGC ₹1,600.
+- The payment company's charge still comes out of VGC's part. What VGC itself sells (Log Sheets, coloured titles, sponsorship) stays 100% VGC's.
+- **Deposits carry no share.** They go straight between the two people, as in 21.7.
+- The seller agreement says the new share, so it is version 4: a seller agrees to it before selling.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
