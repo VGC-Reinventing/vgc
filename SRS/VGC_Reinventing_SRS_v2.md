@@ -171,6 +171,7 @@
 | 2.229 | 2026-12-24 | §21.21 (new) **A private site, built block by block** (owner: “I would like to make this block by block”; “For others, the site remains frozen as it is right now”). baroda.app stays as it is; new.baroda.app is only for the people the owner names. Block 1 is live there: signing in, a home page with three rooms, and the profile. |
 | 2.230 | 2026-12-24 | §21.22 (new) **Block 2: the fixed rules and communities** (owner: “build Block 2 with ₹40 shown as fair pay… for understanding only, not for committing”; Vishal is Admin of the Baroda community, Sneha may join it or start her own). Live on the private site only. |
 | 2.231 | 2026-12-25 | §21.23 (new) **The fixed rules in full: points per hour and the common pool** (owner: the rules page did not stress a member’s points per hour, “the main thing that can close/sleep their account”, and did not explain the common pool enough). Same locked rules, shown in full. Private site only. |
+| 2.232 | 2026-12-25 | §21.24 (new) **Why points matter and what they can do** (owner: the rules say how points move “to some extent” but not their “importance and potential”). Private site only. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3362,6 +3363,19 @@ When a pack ends, its order records how many uses were left.
 - **The common pool** has its own group: who owns it, keeping points under a personal code, the 2.5% shared each way and who receives it, using points for hours back, why the pool grows, and what comes out. It says plainly that points in the pool are not in the wallet, so a member who puts everything in falls to 0 and their clock starts.
 - **Two worked examples** are calculated by the program itself: 12,000 points and nothing after them (0 after about 2 years 9 months), and Asha's 10,000 points in the common pool (15,438 back; 9,507 if nobody had used any points).
 - The same full rules are shown in the form where a person accepts them before starting a community.
+
+### 21.24 Why Points Matter and What They Can Do
+
+*Added 2026-12-25 (2.232). Live on the private site only. The rules page now has 24 rules in four groups; nothing locked has changed.*
+
+- **Why points matter** stands first on the page: an hour of honest work counts the same for everyone, everywhere, and points are the checked record of it.
+- **What points can do** is a new group between earning points and the common pool. With points a member can:
+  - get work done by another member, for a number of points the two agree on;
+  - give to family, to keep their account open or to pass on what was earned, like a will;
+  - get hours back, or keep points in the common pool;
+  - deal with members of a linked community, even in another country, once the two Admins agree to link.
+- **Their potential grows with the members.** The rules fix only what an hour of work earns; what points bring is agreed between people. The page says that nobody promises a fixed worth.
+- A discount in rupees is not mentioned here, because points and rupees are never connected directly. It belongs to a community's Admin and comes with the discount block.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
