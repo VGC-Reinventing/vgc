@@ -175,6 +175,7 @@
 | 2.233 | 2026-12-25 | §21.25 (new) **Rules page: member things first, Admin things last** (owner: hours given back are taken off the hours since joining; what the Admin’s pool may be spent on; points work only in their own community and linked ones; a member picks the reviewing community; order of the page). Private site only. |
 | 2.234 | 2026-12-25 | §21.26 (new) **The word “rate”, and clearer rules** (owner: name the points per hour, with “personal, community or contract as prefix”; say how a contract credits time to the giver; “reset”; the wallet goes from 12,000 to 0; reviewing is work too; the standard table; the pool is one community’s own; two types of deposit; the Admin decides what is for the common good). Joining two communities for good: raised by the owner, not decided. Private site only. |
 | 2.235 | 2026-12-25 | §21.27 (new) **Communities stay independent; links are for the members** (owner: “both communities can still remain separate and independent”; the community that reviewed the work gets the 30%; a community with “bogus work reviewed” loses its credibility and “other communities will simply walk away from them”). Settles the point left open in §21.26. Private site only. |
+| 2.236 | 2026-12-25 | §21.28 (new) **The rules people want to read; contracts already started still finish** (owner: “let contracts already started finish”; “can you modernize it? Like give it a charm… people are willing to read it”, as the wallet screen does). Private site only. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3426,6 +3427,26 @@ When a pack ends, its order records how many uses were left.
 - **Trust keeps a link alive.** If a community gives too many points, or gives points for poor work, it loses its credibility and others can walk away. Either Admin can end a link alone.
 - **When a link ends,** points work only in the community that gave them. This follows from the locked rule that a community accepts only points given by communities linked directly with it.
 - **Open:** what happens to a contract that has already started when the link ends.
+
+### 21.28 The Rules People Want to Read
+
+*Added 2026-12-25 (2.236). Live on the private site only. 36 rules in five parts.*
+
+- **When a link ends, contracts already started still finish** and their points are given as agreed. No new contracts can start between the two communities. This settles the point left open in 21.27.
+- **The first page** shows one hour going round a dial while 12,000 points count up, then five coloured cards, one for each part, in the style of the wallet. A light travels round the part to read next. The page shows which parts this phone has gone through. That is only a help for the reader, is kept on the phone alone and proves nothing.
+- **Each part has something to try,** worked out by the same sums as the rules:
+
+| Part | What the reader can try |
+| --- | --- |
+| Your personal rate | Give points by a contract, use them up or gift them, and see the rate move. Move time forward until the clock starts and the wallet empties. See the three rates |
+| Earning points | Choose the hours and see the points for the member and for the committee |
+| What points can do | A picture of points going out and work coming back |
+| The common pool | Store, grow and take out, with the pool filling up |
+| Running a community | Link two communities, or let one walk away |
+
+- **The rules come one at a time,** on cards that move sideways, each with its number and its picture. One button leads through every rule and into the next part.
+- **All rules in one list** stays one tap away, by number. The form for starting a community shows the same list.
+- For people who have asked their phone for less motion, nothing on the page moves.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
