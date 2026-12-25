@@ -174,6 +174,7 @@
 | 2.232 | 2026-12-25 | §21.24 (new) **Why points matter and what they can do** (owner: the rules say how points move “to some extent” but not their “importance and potential”). Private site only. |
 | 2.233 | 2026-12-25 | §21.25 (new) **Rules page: member things first, Admin things last** (owner: hours given back are taken off the hours since joining; what the Admin’s pool may be spent on; points work only in their own community and linked ones; a member picks the reviewing community; order of the page). Private site only. |
 | 2.234 | 2026-12-25 | §21.26 (new) **The word “rate”, and clearer rules** (owner: name the points per hour, with “personal, community or contract as prefix”; say how a contract credits time to the giver; “reset”; the wallet goes from 12,000 to 0; reviewing is work too; the standard table; the pool is one community’s own; two types of deposit; the Admin decides what is for the common good). Joining two communities for good: raised by the owner, not decided. Private site only. |
+| 2.235 | 2026-12-25 | §21.27 (new) **Communities stay independent; links are for the members** (owner: “both communities can still remain separate and independent”; the community that reviewed the work gets the 30%; a community with “bogus work reviewed” loses its credibility and “other communities will simply walk away from them”). Settles the point left open in §21.26. Private site only. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3414,6 +3415,17 @@ When a pack ends, its order records how many uses were left.
 - **Two kinds of deposit:** to use up (hours back; the points do not return) and to store (a personal code; may grow with time; stays the member's own if the account sleeps, while the wallet is shared out).
 - **The Admin's pool** pays 25% of what each committee earns. The rest is for the common good of the community, and the Admin decides what that is. This replaces the examples named in 21.25.
 - **Open: joining two communities for good.** The owner's thought: separating later would be very hard, so either they merge for ever under one Admin, or the Admins stay independent and split the 30% as they agree. Not decided, and not on the page.
+
+### 21.27 Communities Stay Independent; Links Are for the Members
+
+*Added 2026-12-25 (2.235). Live on the private site only. 35 rules in five groups. This settles the point left open in 21.26.*
+
+- **Communities do not merge.** Linked or not, each keeps its own Admin, standard table, Admin's pool and common pool.
+- **The 30% goes to the Admin's pool of the community that reviewed the work.** The member chooses that community each time, so linked communities have nothing to split.
+- **A link is for the members.** They can give each other points, make contracts and use services in both communities. The Admins get nothing extra from it. Both Admins must agree to start a link.
+- **Trust keeps a link alive.** If a community gives too many points, or gives points for poor work, it loses its credibility and others can walk away. Either Admin can end a link alone.
+- **When a link ends,** points work only in the community that gave them. This follows from the locked rule that a community accepts only points given by communities linked directly with it.
+- **Open:** what happens to a contract that has already started when the link ends.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
