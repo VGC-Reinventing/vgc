@@ -173,6 +173,7 @@
 | 2.231 | 2026-12-25 | §21.23 (new) **The fixed rules in full: points per hour and the common pool** (owner: the rules page did not stress a member’s points per hour, “the main thing that can close/sleep their account”, and did not explain the common pool enough). Same locked rules, shown in full. Private site only. |
 | 2.232 | 2026-12-25 | §21.24 (new) **Why points matter and what they can do** (owner: the rules say how points move “to some extent” but not their “importance and potential”). Private site only. |
 | 2.233 | 2026-12-25 | §21.25 (new) **Rules page: member things first, Admin things last** (owner: hours given back are taken off the hours since joining; what the Admin’s pool may be spent on; points work only in their own community and linked ones; a member picks the reviewing community; order of the page). Private site only. |
+| 2.234 | 2026-12-25 | §21.26 (new) **The word “rate”, and clearer rules** (owner: name the points per hour, with “personal, community or contract as prefix”; say how a contract credits time to the giver; “reset”; the wallet goes from 12,000 to 0; reviewing is work too; the standard table; the pool is one community’s own; two types of deposit; the Admin decides what is for the common good). Joining two communities for good: raised by the owner, not decided. Private site only. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3389,6 +3390,30 @@ When a pack ends, its order records how many uses were left.
 - **A member chooses,** each time they submit work, which community's committee reviews it.
 - **Order of the page:** what concerns a member comes first (points per hour, earning, what points can do, the common pool). What concerns running a community comes last, under "For Admins".
 - The owner expects to add finer points as the blocks move on.
+
+### 21.26 The Word "Rate", and Clearer Rules
+
+*Added 2026-12-25 (2.234). Live on the private site only. 33 rules in five groups. No locked number has changed.*
+
+- **Points per hour is called a rate**, with a word before it that says whose rate it is:
+
+| Name | Sum |
+| --- | --- |
+| Personal rate | Points in the wallet ÷ (hours since joining − hours given back) |
+| Contract rate | Points of the contract ÷ hours the work takes |
+| Community rate | Points of all active members ÷ all their counted hours |
+
+- Only the personal rate can close an account. The sums for the contract rate and the community rate are the builder's reading of the owner's words, shown to him for correction.
+- **A contract gives hours back to the giver:** points of the contract ÷ the giver's personal rate. At 60, giving 12,000 points brings back 200 hours and the rate stays 60. The program uses the exact rate, not the rounded one, as the rulebook says. The page now says "contract" everywhere, not "agreement".
+- **Using up points** gives 24 hours for every 12,000. The points also leave the wallet, so the personal rate goes up only if it was above 500 (12,000 ÷ 24). At 500 it stays the same; below 500 it falls.
+- **Rising above 0 resets the clock** to the full 6 months.
+- **When the clock runs out, the wallet goes to 0.** The example shows it going from 12,000 to 0.
+- **Doing work and reviewing work both earn points.** Reviewing is work too.
+- **The committee goes by the community's standard table:** the work it has reviewed and the hours it gave. Each decision is added to the table.
+- **The common pool belongs to one community** and is for that community's members.
+- **Two kinds of deposit:** to use up (hours back; the points do not return) and to store (a personal code; may grow with time; stays the member's own if the account sleeps, while the wallet is shared out).
+- **The Admin's pool** pays 25% of what each committee earns. The rest is for the common good of the community, and the Admin decides what that is. This replaces the examples named in 21.25.
+- **Open: joining two communities for good.** The owner's thought: separating later would be very hard, so either they merge for ever under one Admin, or the Admins stay independent and split the 30% as they agree. Not decided, and not on the page.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
