@@ -3616,7 +3616,7 @@ Each entry still has its code, tied to the one before it. **The time of every en
 - Points that nobody handed in work for stay in escrow until the giver takes them back, as in 21.32.
 - Both sides see the day on the contract itself, and the three days are stated when the taker hands in the work.
 
-**The Admin takes a contract as a person, not as the Admin.** The Admin applies, is chosen and is rated like any other member, in their own name. The points go to the Admin’s own wallet, never to the Admin’s pool. The page says so before the Admin applies. In a contract between the Admin and a member, only the two can read the entry in the ledger, as with any two members.
+**The Admin takes a contract as a person, not as the Admin.** The Admin applies, is chosen and is rated like any other member, in their own name. The points go to the Admin’s own wallet, never to the Admin’s pool. The page says so before the Admin applies. When a member gives the contract and the Admin takes it, only the two can read the entry in the ledger, as with any two members.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
