@@ -800,6 +800,22 @@ change. It takes `null` for an empty date (0 is refused) and has no
 `enforce_hidden_fields`. The first payment looked right, because it added the
 row; only the second one edited it. Test a save twice on the same row.
 
+**Three more, all measured 2026-12-26 on the community contracts.**
+- `{interest: 0, proposal_requested: 0, proposed: 0}` as a value loses every
+  second name: the first came back `null` and the second was gone. Start from
+  `{}|set:"interest":0|set:"proposal_requested":0`. It fails only when the name
+  is used, so a list worked until a contract had two people.
+- A key with a hyphen must be quoted, `"request-detail": […]`. Without quotes
+  the function fails with "Not numeric." and names no line.
+- A ternary whose result goes through a filter needs brackets around all of it,
+  or a variable of its own first; otherwise it is fatal only when it runs.
+
+**The original contract pages serve both sites.** `features/contracts/place.ts`
+says where the page stands: with a `:community` in the address it calls the
+`Blocks` group and the `community_contract_*` functions; without one it is the
+original. The original's calls (`XANO/api/contracts/**`) use the old wallets:
+never use them for a community.
+
 An audit of the whole tree found 31 edits where an input shares a column name
 with the edited table. Most write the same value back (a wallet's own
 `member_id`), but three were live data-loss bugs, fixed the same day:

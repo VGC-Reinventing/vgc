@@ -178,6 +178,7 @@
 | 2.236 | 2026-12-25 | §21.28 (new) **The rules people want to read; contracts already started still finish** (owner: “let contracts already started finish”; “can you modernize it? Like give it a charm… people are willing to read it”, as the wallet screen does). Private site only. |
 | 2.237 | 2026-12-26 | §21.29 (new) **Block 3: the Admin’s two points pools, the ₹ discount pool and the ledger** (owner: “admin of a community just needs to specify inr in inr discount pool”; “admin cannot take it out… it’s like an assurance from the USB admin”; “Yes, build Block 3 this way on new.baroda.app”). Fair pay and tax are no longer asked for. Private site only. |
 | 2.238 | 2026-12-26 | §21.30 (new) **A community’s name is unique and fixed for ever; the Admin adds rupees and offers contracts** (owner: “Ensure that Community name should be unique. And should not be changeable”; “there should be a button to top up inr”; “Admin can issue his need as giver for a contract”). 40 rules. Private site only. |
+| 2.239 | 2026-12-26 | §21.31 (new) **The original VGC contract is back, inside a community** (owner: “In original VGC that we had… it had good flow as well as rich element… So that can be reinstated”; “admin can list a contract but can fulfill it on his own too. As it is admin whose credibility is at stake”; “time should be universal”). What the Admin’s pool pays is open to every member. 41 rules. Private site only. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3520,6 +3521,49 @@ To keep an hour at ₹40 off, the pool needs ₹88 for each reviewed hour.
 - Points given this way count as members’ points (21.29), so they change how many points take ₹1 off.
 
 **Not built yet:** messages that tell people it is their turn (the community’s page shows “Waiting for you”); a way to settle a disagreement about finished work, when the points simply stay promised; contracts between two members.
+
+### 21.31 The Original Contract Inside a Community, and the Admin’s Credibility
+
+*Added 2026-12-26 (2.239). Live on the private site only (Block 3). 41 rules in five parts. Where this differs from 21.22 to 21.30, this section holds. The contract of 21.30, used for one day, is replaced.*
+
+**The contract is the one of Section 14.** A community uses the original VGC contract, with its pages and its flow. Every community has its own contracts. Points only; no tokens and no rupees.
+
+| Step | Who | What happens |
+| --- | --- | --- |
+| Post a contract | The Admin or a member (the giver) | Seven short steps: kind of help, what is needed, points as a guide, dates, conditions, private notes. It can be saved as a draft |
+| “I’m interested” | Any other member (the taker) | A few words. The two can chat, with pictures and files |
+| Detailed proposal | The taker, when asked | The plan, the points and the date. The giver accepts it, declines it or asks for changes; every version is kept |
+| Accepted | The giver | Only now are the points set aside. The terms are fixed; the giver can only give more time |
+| Handed in | The taker | What was done, links, pictures, time spent |
+| Points given | The giver | The points go to the taker’s wallet and the ledger gets one entry |
+| Stars | Both | One to five, once each, shown on the member’s page |
+
+- **Who pays.** The Admin’s contracts are paid from the Admin’s pool. A member’s contracts are paid from that member’s own wallet. Points that are set aside can’t be promised again.
+- **Time.** Days are counted in universal time. Work can be handed in until the end of the day after its date, so every time zone has its whole day. After that the contract ends, the points are free again, and the member’s page says that the work was not handed in.
+- **Two members disagree.** The giver asks the Admin to decide. Each of the two writes to the Admin separately. The Admin gives the taker any number of points up to 95% of those agreed; 5%, rounded down, goes to the Admin’s pool, and the rest stays with the giver. This is what VGC did in Section 14. For this reason the Admin can’t take a member’s contract.
+- **Leaving.** Nobody can leave a community while a contract of theirs is running. Contracts that are only offered are taken back, and proposals that are only waiting are withdrawn.
+
+**The Admin’s own contracts.** The Admin’s credibility is at stake, so every member sees everything about them:
+
+- how many contracts the Admin has published, how many are done and how many points were given;
+- who was chosen for each, the points agreed and the points paid;
+- the reason, if the Admin gives fewer points than agreed. Nobody stands above the Admin in these contracts, so the Admin decides, and the reason is public to the members.
+
+**The Admin may do a contract in person** (“I will do it myself”), while nobody else is chosen. This makes a second account unnecessary. The points of the budget are set aside; when the Admin hands in the work they go from the Admin’s pool to the Admin’s own wallet at once. Every member sees that the Admin chose himself or herself, what was handed in and what was paid. Nobody gives stars to themselves.
+
+**How they look.** The Admin’s contracts stand in a gold tile of their own above the list, and are gold and first in every list.
+
+**The ledger has three kinds of entry:**
+
+| Entry | Who can read it |
+| --- | --- |
+| Open: the start of a community, reviewed work | Everyone |
+| Open to members: anything paid from the Admin’s pool | Every member of the community. Others see only the code |
+| Private: a contract between two members | The people in it. Others see only the code. When the Admin has decided it, the Admin too |
+
+Each entry still has its code, tied to the one before it. **The time of every entry is universal (UTC)**, the same for everyone wherever they are; an opened entry also shows the reader’s own clock.
+
+**Not built yet:** messages that tell people it is their turn (the community’s page shows “Waiting for you”); hours given back to the giver of a contract, which waits for the personal rates.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
