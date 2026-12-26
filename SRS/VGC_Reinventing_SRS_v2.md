@@ -184,6 +184,7 @@
 | 2.242 | 2026-12-26 | §21.34 (new) **The work is handed in by the agreed day; more time only when the taker asks and the giver agrees** (owner: “taker needs to submit for review by the date specified by him. Or he can request more time from that giver to which giver may agree or not agree. 3 days is if giver is not responding even after work is submitted for review by or before that submit by date”). 50 rules in six parts. Replaces handing in up to three days late in 21.33. Private site only. |
 | 2.243 | 2026-12-26 | §21.35 (new) **The average rate of a community stands beside its number of members** (owner: “number in the community can be fictitious, many dummy accounts can fill up the space… the community should show number of members as well as average”). Whoever leaves and comes back keeps the day they first joined. Private site only. |
 | 2.244 | 2026-12-26 | §21.36 (new) **A member submits work for review, and the standard table fills itself** (owner: “Once a member has joined a community, he should be able to submit his work for review… that should start a flow of events like standard table and so on”). Any work, no fixed list; the Admin chooses the committee; the committee agrees on the time; the system gives the points, writes the ledger row and the line of the standard table. 52 rules on the page. Private site only. |
+| 2.245 | 2026-12-26 | §21.37 (new) **A space where members submit their work, and VGC INR where one work has many lives** (owner: “we need to have a space where members can submit for review… member should be able to choose which community should review it… blogs can… be visible in library… a keychain that can become an item on marketplace… a recipe that can become taught in a session… These things can have a price for them”). A work belongs to its maker. One community at a time reviews it; it can move, be sent back, or be taken out by giving the points back. In VGC INR it can be read, sold, taught or anything else, each with a price in rupees. Settled: a work waits until the whole committee agrees; no time limit. 53 rules on the page. Private site only; nothing can be bought yet. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3718,6 +3719,54 @@ Nothing is taken from the member.
 **Not built yet:** removing a work after its points were given (the points go back, with a fee); a reviewer who adds someone and shares their own part; messages when it is someone’s turn; a time limit for a committee.
 
 **Checked** with test accounts and made-up members on the server: both examples above to the point, 0 minutes, different answers, stepping out, taking off, leaving, the second tap, and what an outsider sees. No real member has used it yet.
+
+### 21.37 The Space for Work, and One Work with Many Lives in VGC INR
+
+*Added 2026-12-26 (2.245). Live on the private site only. The owner asked for it “in your most creative way”; what is Claude’s reading and not yet confirmed is marked “(reading)”.*
+
+**Settled by the owner:** a work waits until the whole committee writes the same time. There is no time limit.
+
+**The idea**
+
+A work belongs to the person who made it, not to a community. It lives in that person’s own space (the tab “Work”). From there it goes two ways, which never touch each other:
+
+| Way | Layer | What it brings | Who decides |
+| --- | --- | --- | --- |
+| Review | A community (middle) | Points, for the time the work is worth | The committee of the community the member chose |
+| VGC INR | Bottom | Rupees, for what people get from it | The maker sets each price |
+
+A review sets no price, and a price moves no points.
+
+**The space** shows what waits for this person in all communities (to choose a committee, or to say the time), then every work they made and where each one is. A work needs a name, what was done and with what help, and something to show: its own words, a link, or up to 6 pictures. A blog, a story or a recipe can be written there. What is being written is kept on the device until it is saved.
+
+**Which community reviews it**
+
+- The member chooses, each time. For every community they see how many people could review, how many works it has reviewed, and works like this one from its standard table.
+- Points belong to the community that gives them. Whoever isn’t a member yet joins with the same button.
+- One community has a work at a time *(reading)*. While it waits for a committee, the member can move it to another community or take it back.
+- A community with fewer than two people who could review can still be chosen; the page says that the work would wait there until someone joins.
+- **Nobody there can judge it:** the Admin sends it back with a reason, which the member reads *(reading)*. This is possible until the first reviewer has answered; after that the committee decides. The member then chooses another community.
+- **After the points were given:** the member can take the work out by giving back all the points it earned. They are used up in the common pool, and no hours come back for them (decided 22 December 2026). The committee and the Admin’s pool keep theirs *(reading)*. The work leaves the standard table, the ledger gets one more open row, and another community can review it. The fee for removing covers real cost; for works that are only on the site there is none, so none is asked *(reading)*.
+- While a community has a work, the work can’t be changed.
+
+**What a work can become in VGC INR**
+
+| Shelf | Example: a recipe | Example: a keychain | What the maker adds |
+| --- | --- | --- | --- |
+| Library | People read it | How it was made | A price, or free |
+| Market | A jar, ready to eat | People buy one | How many pieces; a price of ₹1 or more |
+| Sessions | Cook it together | They make their own | How long, where, a price for each person, or free |
+| More | Cooked at their home | Made with their name on it | What it is, in the maker’s own words; a price, or free |
+
+- One work can be on several shelves, and more than once on the same one (up to 12 things).
+- A thing can be there **with or without a review** *(reading)*. A reviewed one shows a seal with the community and the time, which leads to the review. The seal shows no points beside the price.
+- **Who reads what:** something free is open to everyone who can enter the site. Of something with a price, others see only the beginning (at most 300 letters, and never more than a third), and not its link. The maker, the Admin and the committee read all of it. Works that aren’t in VGC INR also show others only the beginning of their words.
+- The maker can change a thing or take it off at any time.
+- **Nothing can be bought yet.** Paying comes with the marketplace block.
+
+**Not built yet:** paying; a fee for removing physical work; messages when it is someone’s turn; a reviewer who adds someone and shares their own part.
+
+**Checked** with test accounts and made-up works on the server: moving, sending back, changing afterwards, taking out with the points and one point short, submitting again elsewhere, all four shelves, who reads what, and the second tap. The rows of the checks were removed. No real member has used it yet.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
