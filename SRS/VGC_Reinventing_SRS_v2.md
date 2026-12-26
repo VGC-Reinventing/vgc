@@ -191,6 +191,9 @@
 | 2.249 | 2026-12-27 | §21.40 (new) **The ₹ discount pool is each Admin’s own responsibility; one item can be listed in several communities** (owner: “how much amount to be kept in… INR discount pool should be sole responsibility of the admin of that community based on his personal intention”, “admin can keep it like 60-40, maybe 90-10, whatever” and “a seller, can list his item in different communities”). Listing in several communities is live on the private site. The Admin’s split is decided, not built. |
 | 2.250 | 2026-12-27 | §21.41 (new) **Who gives the money back, the seller’s share, each community’s own questions, and money is private** (owner: “he has to give a consent that if there is a defect… who is going to pay?”, “the seller will need to specify these things in order to get approval from the admin”, “any currency thing is supposed to be very private”). A community’s VGC INR opens only after its Admin has chosen who pays a refund, and everyone can read it. The seller proposes a share; the Admin agrees, asks for another or says no; only the two of them see it. The list of what went in and out of the ₹ pool is for its Admin alone. Live on the private site. Nothing can be bought yet. |
 | 2.251 | 2026-12-27 | §21.42 (new) **The Admin never pays, the seller always answers, and a community starts with a marketplace or with points only** (owner: “Admin never pays. That's the first thing. It's a law. Whoever is seller, he needs to honor”; “do they want a marketplace in their community… if they say no… anything that deals with… any currency, they just don't exist”). Replaces the four refund choices, their promise texts and the 7 days of §21.41. The Admin's own questions stay and are asked when the community starts. No approval is needed. Delivery is the seller's job; how it is marked is decided for the buying block. Live on the private site. |
+| 2.252 | 2026-12-27 | §21.43 (new) **The members decide about rupees, the seller gives back the whole price, and everything can be for nothing, points, rupees or both** (owner: “if 75% of members agree to it, then only the community can switch… Admin alone cannot decide”; “Buyer paid 500 to a seller… he has to pay 500… penalty”; “should always have a choice… is it points, is it rupee, or it is both”). Replaces the sentence of §21.42 that an Admin can open a marketplace in a points-only community by putting rupees in the pool. Live on the private site. Nothing can be bought yet. |
+| 2.253 | 2026-12-27 | §21.44 (new) **Who can join a community** (owner: “he can choose whether his community is on that list… is it private community, or it's an open community… Is there any number in his mind… These options are like editable”). On the list or not, open or private, no limit or at most so many people; chosen at the start, changeable at any time. The Admin's own questions to sellers (§21.41) are now explained on the page with three examples. Live on the private site. |
+| 2.254 | 2026-12-27 | §21.45 (new) **Where people talk: four tabs** (owner: “4 tabs are there in this new communication… message from admin… general chat… your groups… public groups… like the initially what we had”). Brings the groups of §7 back inside communities, with the Admin's messages and a general chat for each community. Live on the private site. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3994,6 +3997,117 @@ The seller knows what they sell, so delivery is always the seller’s job, and s
 **Open:** how a buyer says that something is wrong, and what happens when the seller doesn’t agree. The Admin and VGC don’t decide it (see above). As with contracts, a fixed rule that both know in advance is needed before real money is used.
 
 **Checked** with test accounts and made-up communities on the server (25 cases): all refusals above, opening later, the questions, listing there afterwards and who can see the share. The rows of the checks were removed. The old columns for the refund choice stay in the database, empty and unused. No real member has used it yet.
+
+### 21.43 The Members Decide About Rupees, the Whole Price Comes Back, and Four Ways to Ask for Something
+
+*Added 2026-12-27 (2.252). What is Claude’s suggestion and not yet confirmed is marked “(reading)”. Where this differs from 21.42, this section holds. Live on the private site; buying itself is not built.*
+
+**From points only to a marketplace: 75% of all members**
+
+People joined a community with points only because of that. So its Admin alone can’t change it.
+
+- The Admin asks the members, with a reason if they like. Each one says yes or no. **75% of all who can vote must say yes**, rounded up; the Admin has one vote like everyone. Example: 12 people → 9 must say yes.
+- No answer is not a yes. There is no last day *(reading)*.
+- Who can vote: the Admin and everyone who was a member when the question was asked and still is. Nobody can be brought in afterwards to change the result *(reading)*.
+- An answer can be changed until the vote is decided. Nobody sees who said what, not even the Admin *(reading)*.
+- It ends by itself: at 75% yes the Admin may open the marketplace; as soon as 75% can’t be reached any more the community stays with points only. The Admin can take the question back and may ask again later *(reading)*.
+- The result is written down for everyone. The server refuses to open a marketplace without it.
+- It is a fixed rule, the same everywhere (rule 54, “votePct”).
+
+This replaces in 21.42: “A community with points only can open a marketplace later… by putting rupees in the pool.” Going back from a marketplace to points only stays impossible.
+
+**A refund is the whole price**
+
+| Example | |
+| --- | --- |
+| The buyer paid | ₹500 |
+| The seller got, with 80-20 | ₹400 |
+| The Admin got | ₹100 |
+| Something is wrong: the buyer gets back | **₹500, all of it from the seller** |
+| So the seller loses | the thing, and ₹100 out of their own pocket |
+
+- The Admin gives nothing back, because the Admin brought buyer and seller together and that work was done.
+- The ₹100 is the penalty for the seller. It also stops a trick: a seller who buys their own thing to get the discount, and then cancels, loses money every time.
+
+**Nothing, points, rupees or both**
+
+Whoever puts something on the shelves chooses what they want for it: **nothing** (a gift), **points**, **rupees**, or **both** (the buyer then chooses one of them *(reading)*).
+
+- In a community with points only the choice is nothing or points. The word rupee doesn’t appear there.
+- A thing can stand in several communities. Where one of them has points only, its members see the points price alone.
+- A thing in several communities has the same points price in each of them; each community’s points are its own *(reading)*.
+- The same choice is meant for everything a member can offer: the library, groups, log sheets, paid sessions. The shelves have it now. The others get it when their blocks are built.
+
+**Open:** what happens when the buyer simply changes their mind; a sale to a friend that is never cancelled; an Admin who buys or sells in their own community; how a buyer says that something is wrong (see 21.42).
+
+**Checked** with test accounts and made-up communities on the server (more than 45 cases): who can ask and vote, 3 of 4 is enough and 2 of 4 isn’t, one no of three ends it, someone leaving during a vote, all four prices, a points price never shown as rupees and the other way round. The rows of the checks were removed. No real member has used it yet.
+
+### 21.44 Who Can Join a Community
+
+*Added 2026-12-27 (2.253). What is Claude’s suggestion and not yet confirmed is marked “(reading)”. Live on the private site.*
+
+The Admin chooses three things when the community starts, and can change each of them at any time under “Change your choices”. Every change is written down for everyone in it.
+
+| Choice | One way | The other way |
+| --- | --- | --- |
+| Can everyone find it? | **On the list**: it stands in the list of communities | **Not on the list**: only people with the Admin’s own link find it. The link stands on the community’s page for the Admin, with a button to send it |
+| Who can come in? | **Open**: anyone joins at once, and can look inside before joining | **Private**: people ask, with a few words if they like, and the Admin says yes or no to each |
+| How many people? | **No limit** | **Only so many**, the Admin counted, 2 or more. When it is full, nobody new can join, and the page says so |
+
+- The three are independent: a community can be on the list and private, or off the list and open.
+- After a no, a person can ask again. Whoever asked can take it back. A yes when the community is full is refused until the Admin raises the number *(readings)*.
+- A number lower than the people already in it sends nobody away. It only stops new ones *(reading)*.
+- Two people who come at the same moment for the last place: one gets it.
+- **What happens inside a private community, and in one that isn’t on the list, is for its members only** *(reading)*: works, the standard table, contracts, the ledger, the shelves and the talk. Outsiders see its front: name, place, description, Admin, number of members, average rate. So people outside can’t buy there. In an open community on the list, everyone can still look and buy at the full price (21.39).
+- A thing that also stands in an open community is seen there as before; the private community isn’t named to outsiders.
+- Members can put their work or things only in communities they are in, or can join at once.
+- Communities that started before this, such as Kosmo Unlimited, are on the list, open and without a limit, as they were.
+
+**The Admin’s own questions to sellers, explained**
+
+The owner couldn’t see what the “up to 5 questions” of 21.41 are for. The page now shows it on three examples to tap:
+
+| Community | The Admin asks once | A seller answers, beside the thing |
+| --- | --- | --- |
+| Food | Is it vegetarian? Until when is it good? | Yes, no onion or garlic. Six months |
+| Clothes | Which sizes are there? Can it be washed in a machine? | M, L and XL. No, by hand only |
+| Lessons | From what age? Do I need my own instrument? | From 10 years. No, I bring two |
+
+They stay optional, and an Admin can leave them empty.
+
+**Checked** on the server (about 60 cases) with test accounts: the link, asking, yes, no, taking back, full, changes, what outsiders can and can’t read. The rows of the checks were removed. No real member has used it yet.
+
+### 21.45 Where People Talk
+
+*Added 2026-12-27 (2.254). It brings the groups of §7 back, now inside communities. What is Claude’s suggestion and not yet confirmed is marked “(reading)”. Live on the private site.*
+
+A new button at the bottom, **Talk**, with four tabs. Each shows how much is new.
+
+| Tab | What it is | Who writes |
+| --- | --- | --- |
+| **Admin** | What the Admin tells the community: the message of the day, pictures, a poll. Six faces to react with stand under each message. The vote of 21.43 stands here too | Only the Admin. Members react and vote |
+| **Chat** | The general chat of the community, about anything | Every member |
+| **Your groups** | All groups a member is in, from all their communities; invitations first | The people in the group |
+| **Public groups** | The public groups of all their communities. Below them the private groups, where one can only ask | The people in the group |
+
+- Whoever is in several communities chooses, with one tap, which community’s Admin tab and chat they see.
+- Only members of a community read and write there. Whoever leaves a community also leaves its groups.
+- A message can have words, up to 4 pictures, or a poll with 2 to 4 answers. Web addresses open.
+- Polls and faces show numbers, never names. A vote can be changed. What the others chose is shown once one has voted too *(reading)*.
+- Everyone can remove their own message. The Admin of a place can remove any message there: the Admin of the community in its chat, the Admin of a group in that group *(reading, close to §7)*.
+
+**Groups, as in §7**
+
+- Any member can start a group in a community they are in, and is its Admin. Name and kind stay; description and photo can be changed.
+- **Public**: every member of the community can read it, and joins at once.
+- **Private**: the name, the description and the number of people are visible to the community, what is said only to the group. One comes in by asking or by an invitation.
+- Its Admin says yes or no, invites, takes people out (they come back only by invitation), and can make someone else Admin.
+- An Admin who wants to leave first makes someone else Admin. Closing takes 24 hours and can be stopped until then; a group with nobody else in it closes at once.
+- The Admin of the community can’t read a private group they aren’t in *(reading)*.
+
+**Not built yet:** Co-Admins, comments under a message, moving pictures, videos and files (all in §7); messages by email or on the phone when something is new. New messages appear by themselves only while the page is open. **Before anyone outside the four can come in:** a way to report a message, and the protection of children who talk with adults.
+
+**Checked** on the server (about 100 cases) with test accounts: who can read, write, react, vote and remove in each place, two taps on “send”, every step of a group, leaving a community. The rows of the checks were removed. No real member has used it yet.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
