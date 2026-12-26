@@ -183,6 +183,7 @@
 | 2.241 | 2026-12-26 | §21.33 (new) **The agreed day is the only reference in a contract; the Admin takes one as a person** (owner: “Admin can take contract, but not as admin, but as the individual”; “the 3 days will start only on the agreed date between two parties, not from the mark of like I just completed it”). Work handed in early or late no longer moves the three days. Replaces the row on late work in 21.32. Private site only. |
 | 2.242 | 2026-12-26 | §21.34 (new) **The work is handed in by the agreed day; more time only when the taker asks and the giver agrees** (owner: “taker needs to submit for review by the date specified by him. Or he can request more time from that giver to which giver may agree or not agree. 3 days is if giver is not responding even after work is submitted for review by or before that submit by date”). 50 rules in six parts. Replaces handing in up to three days late in 21.33. Private site only. |
 | 2.243 | 2026-12-26 | §21.35 (new) **The average rate of a community stands beside its number of members** (owner: “number in the community can be fictitious, many dummy accounts can fill up the space… the community should show number of members as well as average”). Whoever leaves and comes back keeps the day they first joined. Private site only. |
+| 2.244 | 2026-12-26 | §21.36 (new) **A member submits work for review, and the standard table fills itself** (owner: “Once a member has joined a community, he should be able to submit his work for review… that should start a flow of events like standard table and so on”). Any work, no fixed list; the Admin chooses the committee; the committee agrees on the time; the system gives the points, writes the ledger row and the line of the standard table. 52 rules on the page. Private site only. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3664,6 +3665,59 @@ Each entry still has its code, tied to the one before it. **The time of every en
 - It is shown as a whole number, a half goes up, like every rate.
 
 **Not built yet:** the clock of 6 months. Until it is there, every member counts as active; no account can be asleep before the end of June 2027, because the first community began on 26 December 2026. After that, sleeping and closed accounts leave the average and the number of members. Hours given back are not taken off yet either, because the program doesn’t give any back yet.
+
+### 21.36 Work for Review and the Standard Table
+
+*Added 2026-12-26 (2.244). Live on the private site only. It follows what the owner decided on 21 and 22 December 2026. What is Claude’s reading and not yet confirmed is marked “(reading)”.*
+
+**The way of a work**
+
+| Step | Who | What happens |
+| --- | --- | --- |
+| 1. Work | A member of the community | Names the work, says what they did and with what help (people or AI), how long it took, what should be looked at, and what **skill** it takes to judge it (a skill, not a name). A link or a picture is needed, up to 6 pictures. Any work can be submitted; there is no fixed list. |
+| 2. Committee | The Admin | Chooses at least two people by that skill; there is no upper limit. The Admin can’t set or change the time. |
+| 3. Time | The committee | Each one writes how much time the work is worth, and why. They judge the work, not the clock: more than the member said, less, or nothing. They can compare with the standard table, their own or another community’s. |
+| 4. Points | The system | The moment all of the committee have written the same time, the points are given, one open row is added to the ledger and one line to the standard table. |
+
+**The points** (whole minutes, 200 points a minute; every part of a point is dropped)
+
+| Step | 80 minutes, 7 reviewers | 60 minutes, 2 reviewers |
+| --- | --- | --- |
+| 1. The member gets minutes × 200 | 16,000 | 12,000 |
+| 2. 30% of that, new, into the Admin’s pool | 4,800 | 3,600 |
+| 3. The committee together gets 1.2 × the member’s points | 19,200 | 14,400 |
+| 4. A quarter of it comes out of the Admin’s pool; the rest is new | 4,800 | 3,600 |
+| 5. 30% of the new part of the committee’s points, new, into the Admin’s pool | 4,320 | 3,240 |
+| 6. Each reviewer gets an equal part; what can’t be shared goes into the Admin’s pool | 2,742 each, 6 left | 7,200 each |
+| **The Admin’s pool has more** | **4,326** | **3,240** |
+
+Nothing is taken from the member.
+
+**Who sees what**
+
+| What | Before it is decided | After |
+| --- | --- | --- |
+| The work, and who is on the committee | Everyone who can enter the site | The same |
+| The time and the reason each reviewer wrote | The committee only | Everyone |
+| Questions and answers | The member and the committee | The member and the committee |
+| The row in the ledger and the line in the standard table | Not there yet | Everyone |
+
+**The standard table** of a community is the record of its decisions. Nobody writes it by hand. Each line holds the work, the time given, the time the member said, who reviewed it and why. It can be searched, and leads to the tables of other communities. (Appendix A is the first table of the original VGC, with fixed kinds of work. It is not used here.)
+
+**Rules in finer cases**
+- All of the committee must write the same time before it is decided *(reading)*. Until then each one can change their answer.
+- The Admin can sit on a committee as a person, with one answer like everyone else’s, and is paid into their own wallet *(reading, from what the owner said about contracts in 21.33)*.
+- An Admin can’t submit their own work in their own community, because they would choose their own judges. They submit it in another one *(reading)*.
+- Nobody can sit on the committee for their own work.
+- The member can take the work back until the committee is chosen *(reading)*.
+- A reviewer can step out before the decision. The Admin can take off only someone who hasn’t answered yet, so nobody is removed because of their answer *(reading)*. With fewer than two people nothing is decided.
+- 0 minutes is a possible answer: nobody gets points, and the line stays in the standard table *(reading)*.
+- Nobody can leave the community while a committee looks at their work or while they are on a committee *(reading)*. Work that still waits for a committee is taken back when its member leaves.
+- A second tap on “Submit” doesn’t submit the work twice.
+
+**Not built yet:** removing a work after its points were given (the points go back, with a fee); a reviewer who adds someone and shares their own part; messages when it is someone’s turn; a time limit for a committee.
+
+**Checked** with test accounts and made-up members on the server: both examples above to the point, 0 minutes, different answers, stepping out, taking off, leaving, the second tap, and what an outsider sees. No real member has used it yet.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
