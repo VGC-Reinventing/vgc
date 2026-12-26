@@ -182,6 +182,7 @@
 | 2.240 | 2026-12-26 | §21.32 (new) **Contracts by fixed rules, without the Admin; points sent between members** (owner: “admin has no role. Instead, it is all system driven. and there will be straightforward rules so that both parties knows”; “a contract can have multiple takers… it is upto giver to decide”; “bring in point transfer between members of same community”). The points wait in escrow from the moment a taker is chosen; both agree, or the agreed day and three days decide. 49 rules in six parts. Replaces the Admin’s decision and the 5% of 21.31. Private site only. |
 | 2.241 | 2026-12-26 | §21.33 (new) **The agreed day is the only reference in a contract; the Admin takes one as a person** (owner: “Admin can take contract, but not as admin, but as the individual”; “the 3 days will start only on the agreed date between two parties, not from the mark of like I just completed it”). Work handed in early or late no longer moves the three days. Replaces the row on late work in 21.32. Private site only. |
 | 2.242 | 2026-12-26 | §21.34 (new) **The work is handed in by the agreed day; more time only when the taker asks and the giver agrees** (owner: “taker needs to submit for review by the date specified by him. Or he can request more time from that giver to which giver may agree or not agree. 3 days is if giver is not responding even after work is submitted for review by or before that submit by date”). 50 rules in six parts. Replaces handing in up to three days late in 21.33. Private site only. |
+| 2.243 | 2026-12-26 | §21.35 (new) **The average rate of a community stands beside its number of members** (owner: “number in the community can be fictitious, many dummy accounts can fill up the space… the community should show number of members as well as average”). Whoever leaves and comes back keeps the day they first joined. Private site only. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3642,6 +3643,27 @@ Each entry still has its code, tied to the one before it. **The time of every en
 - Each question and each answer stands in the talk of the two, with its time.
 - **The Admin’s own contract, done by the Admin in person:** giver and taker are the same person, so the Admin sets a later day directly. The day by which it must be handed in is just as strict.
 - The form for the proposal says it before the taker writes the day: choose a day you can keep.
+
+### 21.35 The Average Rate of a Community
+
+*Added 2026-12-26 (2.243). Live on the private site only (Block 3).*
+
+**Why.** Someone who wants to join must be able to judge a community. The number of members alone can be filled up with empty accounts. So every community shows its average rate first, in points per hour, and the number of members beside it, both in the list and on its own page. The page also shows the sum itself and leads to the rules about rates.
+
+**The sum** is the community rate of 21.26: the points of all active members ÷ all their hours since joining.
+
+| Counts | Doesn’t count |
+| --- | --- |
+| The wallets of all who are members now, the Admin’s own wallet among them | The Admin’s pool and the common pool |
+| Points in escrow that came from a member’s wallet | Points in escrow that came from the Admin’s pool |
+| The hours since each member joined; for the Admin, since the community started | Members who have left, with their points and hours |
+
+- **An empty account adds hours and no points,** so it pulls the average down. Example: 63,000 points ÷ 1,500 hours = 42. Three empty accounts of 500 hours each make it 21.
+- **Points sent from one member to another don’t change it,** so it can’t be raised by passing points around. An average of the single rates would jump as soon as a new account received a few points.
+- **Hours since joining are a fixed fact.** Whoever leaves and comes back keeps the day they first joined, so leaving doesn’t help either.
+- It is shown as a whole number, a half goes up, like every rate.
+
+**Not built yet:** the clock of 6 months. Until it is there, every member counts as active; no account can be asleep before the end of June 2027, because the first community began on 26 December 2026. After that, sleeping and closed accounts leave the average and the number of members. Hours given back are not taken off yet either, because the program doesn’t give any back yet.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
