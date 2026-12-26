@@ -176,6 +176,7 @@
 | 2.234 | 2026-12-25 | §21.26 (new) **The word “rate”, and clearer rules** (owner: name the points per hour, with “personal, community or contract as prefix”; say how a contract credits time to the giver; “reset”; the wallet goes from 12,000 to 0; reviewing is work too; the standard table; the pool is one community’s own; two types of deposit; the Admin decides what is for the common good). Joining two communities for good: raised by the owner, not decided. Private site only. |
 | 2.235 | 2026-12-25 | §21.27 (new) **Communities stay independent; links are for the members** (owner: “both communities can still remain separate and independent”; the community that reviewed the work gets the 30%; a community with “bogus work reviewed” loses its credibility and “other communities will simply walk away from them”). Settles the point left open in §21.26. Private site only. |
 | 2.236 | 2026-12-25 | §21.28 (new) **The rules people want to read; contracts already started still finish** (owner: “let contracts already started finish”; “can you modernize it? Like give it a charm… people are willing to read it”, as the wallet screen does). Private site only. |
+| 2.237 | 2026-12-26 | §21.29 (new) **Block 3: the Admin’s two points pools, the ₹ discount pool and the ledger** (owner: “admin of a community just needs to specify inr in inr discount pool”; “admin cannot take it out… it’s like an assurance from the USB admin”; “Yes, build Block 3 this way on new.baroda.app”). Fair pay and tax are no longer asked for. Private site only. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3447,6 +3448,48 @@ When a pack ends, its order records how many uses were left.
 - **The rules come one at a time,** on cards that move sideways, each with its number and its picture. One button leads through every rule and into the next part.
 - **All rules in one list** stays one tap away, by number. The form for starting a community shows the same list.
 - For people who have asked their phone for less motion, nothing on the page moves.
+
+### 21.29 The Admin’s Two Points Pools, the Discount Pool and the Ledger
+
+*Added 2026-12-26 (2.237). Live on the private site only (Block 3). 39 rules in five parts. Where this differs from 21.22 to 21.28, this section holds.*
+
+**Starting a community.** The form asks for the name, the place, what it is for (optional) and the rupees the Admin puts in the ₹ discount pool, from ₹1 to ₹1,00,00,000. It no longer asks for fair pay or tax. The Admin confirms two things: these rupees can never be taken out, and the fixed rules are accepted.
+
+**The ₹ discount pool**
+
+- The Admin can add rupees at any time. Nobody can take them out, the Admin included. They leave only as discounts for members.
+- Every change of the pool is listed, with the amount left after it. This list holds rupees and is kept apart from the points ledger.
+- Points for ₹1 = (points in all members’ wallets + points in the common pool) ÷ rupees in the discount pool. The Admin’s pool is not counted.
+- Until real payments start, the rupees are a practice number, and the page says so. No discount is given yet.
+
+One reviewed hour makes 26,400 counted points: 12,000 for the member and 14,400 for a committee of two. With ₹1,000 in the pool:
+
+| Hours reviewed so far | One hour of work (12,000 points) takes off |
+| --- | --- |
+| 1 | ₹454.54 |
+| 10 | ₹45.45 |
+| 100 | ₹4.54 |
+
+To keep an hour at ₹40 off, the pool needs ₹88 for each reviewed hour.
+
+**Two points pools.** An Admin has their own wallet, like any member, and the Admin’s pool. The Admin’s pool starts with 10,000 points for the work of establishing the community, which is 50 minutes at 12,000 points an hour. These are the only points given without a committee.
+
+**The ledger.** Each community has one, in order of time. It holds points only.
+
+| Entry | What everyone sees | Who reads the sentence |
+| --- | --- | --- |
+| Reviewed work, and the start of the community | The whole entry | Everyone |
+| A transfer, a contract, the common pool | Row number, time and code | Only the people in it, signed in |
+
+- Each entry has a SHA-256 code made from the community’s name, the Admin’s name, the row number, the date and time, the sentence, a secret part (private entries only) and the code of the row before.
+- **The code is a receipt number, never a key.** It finds an entry. It cannot be read back into a sentence and it cannot move points; only the owner of the points can, by signing in.
+- The secret part is needed because a plain sentence can be guessed: without it, a test sentence was found after 20,500 tries.
+- **Checking.** Any member allowed on the site can ask the system to make every code again from row 1. It names the first row that does not match.
+- A change of the community’s name later does not touch old codes: each row keeps the names it was written with.
+
+**What the codes do not protect against.** Someone who can open the database itself can read private sentences, and could rewrite every code after a change. Copies of the codes held by linked communities will guard against the second (a later block).
+
+**Not built yet:** reviewed work, transfers, contracts and the common pool do not write entries yet, so today a ledger holds only the start of the community. The standard activity table will fill itself from reviewed work, with the review block.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
