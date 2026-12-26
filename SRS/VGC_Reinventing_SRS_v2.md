@@ -181,6 +181,7 @@
 | 2.239 | 2026-12-26 | §21.31 (new) **The original VGC contract is back, inside a community** (owner: “In original VGC that we had… it had good flow as well as rich element… So that can be reinstated”; “admin can list a contract but can fulfill it on his own too. As it is admin whose credibility is at stake”; “time should be universal”). What the Admin’s pool pays is open to every member. 41 rules. Private site only. |
 | 2.240 | 2026-12-26 | §21.32 (new) **Contracts by fixed rules, without the Admin; points sent between members** (owner: “admin has no role. Instead, it is all system driven. and there will be straightforward rules so that both parties knows”; “a contract can have multiple takers… it is upto giver to decide”; “bring in point transfer between members of same community”). The points wait in escrow from the moment a taker is chosen; both agree, or the agreed day and three days decide. 49 rules in six parts. Replaces the Admin’s decision and the 5% of 21.31. Private site only. |
 | 2.241 | 2026-12-26 | §21.33 (new) **The agreed day is the only reference in a contract; the Admin takes one as a person** (owner: “Admin can take contract, but not as admin, but as the individual”; “the 3 days will start only on the agreed date between two parties, not from the mark of like I just completed it”). Work handed in early or late no longer moves the three days. Replaces the row on late work in 21.32. Private site only. |
+| 2.242 | 2026-12-26 | §21.34 (new) **The work is handed in by the agreed day; more time only when the taker asks and the giver agrees** (owner: “taker needs to submit for review by the date specified by him. Or he can request more time from that giver to which giver may agree or not agree. 3 days is if giver is not responding even after work is submitted for review by or before that submit by date”). 50 rules in six parts. Replaces handing in up to three days late in 21.33. Private site only. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3617,6 +3618,30 @@ Each entry still has its code, tied to the one before it. **The time of every en
 - Both sides see the day on the contract itself, and the three days are stated when the taker hands in the work.
 
 **The Admin takes a contract as a person, not as the Admin.** The Admin applies, is chosen and is rated like any other member, in their own name. The points go to the Admin’s own wallet, never to the Admin’s pool. The page says so before the Admin applies. When a member gives the contract and the Admin takes it, only the two can read the entry in the ledger, as with any two members.
+
+### 21.34 Handed In by the Agreed Day, and More Time on Request
+
+*Added 2026-12-26 (2.242). Live on the private site only (Block 3). 50 rules in six parts. Where this differs from 21.32 and 21.33, this section holds. In 21.33 the rows “Up to three days after the agreed day” and “Later than that” no longer apply. In 21.32 it no longer applies that a taker can hand in after the agreed day until the giver takes the points back, or that the giver can move the day alone.*
+
+**The taker gives the day, and must hand in the work by the end of it.** The day is the one in the taker’s own accepted proposal, or a later one that both agreed to. When it is over (universal time), nothing can be handed in, and the giver can take the points back.
+
+**The three days are for one case only:** the work was handed in by the agreed day, and the giver doesn’t answer. Then the points go to the taker three full days after the agreed day, however early the work came (21.33).
+
+**More time**
+
+| Step | Who | What happens |
+| --- | --- | --- |
+| Ask for a later day, and say why | Only the taker | The giver sees it on the contract, in the list of contracts and as something that waits for an answer |
+| Agree | Only the giver | The day asked for becomes the agreed day. Everything counts from it, the three days too |
+| Not agree | Only the giver | The agreed day stays. The taker sees the answer and may ask again |
+| No answer | | The agreed day stays |
+
+- The taker can ask before the agreed day is over, or after it as long as the giver has not taken the points back. Asking stops nothing: until the giver agrees, the old day holds.
+- The giver can’t move the day without being asked, because the taker’s three days hang on it.
+- If the taker asks for another day while the giver is looking at the first one, the giver can’t agree to the old one by mistake.
+- Each question and each answer stands in the talk of the two, with its time.
+- **The Admin’s own contract, done by the Admin in person:** giver and taker are the same person, so the Admin sets a later day directly. The day by which it must be handed in is just as strict.
+- The form for the proposal says it before the taker writes the day: choose a day you can keep.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
