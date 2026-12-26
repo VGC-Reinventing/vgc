@@ -770,6 +770,13 @@ writes the key. Two safe patterns: filter in the stack
 or write the null explicitly on every insert. Prefer the stack filter — it
 cannot be broken by the next `db.add` that forgets the field.
 
+### A bare `now` in a comparison that is stored as a value is always true.
+
+`value = ($t < now)` gave `true` for a date in the future. In an `if`, a
+`precondition` or a `where` the same comparison is right. For a stored value,
+take the time first: `var $now_ms { value = now|to_ms }`, then
+`($t < $now_ms)` (measured 2026-12-26 for `late` in `community_contract_list`).
+
 ### `db.edit` also writes request inputs named like the table's columns.
 
 A `db.edit` writes every **endpoint input whose name matches a column** of the
@@ -782,6 +789,16 @@ the column explicitly in `data` wins, so pin it to its current value.
 > Probed three ways: dropping the `table =` link on the `id` input changed
 > nothing; renaming the input to `comment` stopped it; keeping `content` but
 > adding `content: $u.content` to `data` also stopped it.
+
+**Function inputs do the same, and `db.patch` does not (2026-12-26).** In
+`community_contract_step`, giving points a second time to the same member
+handed the member's wallet to the Admin: the function's input `user_id` was
+written into `community_points.user_id`. Measured both ways on one row:
+`db.edit` with only `points` in `data` changed `user_id`; `db.patch` with the
+same `data` left it alone. So in new code use `db.patch` when only some columns
+change. It takes `null` for an empty date (0 is refused) and has no
+`enforce_hidden_fields`. The first payment looked right, because it added the
+row; only the second one edited it. Test a save twice on the same row.
 
 An audit of the whole tree found 31 edits where an input shares a column name
 with the edited table. Most write the same value back (a wallet's own

@@ -177,6 +177,7 @@
 | 2.235 | 2026-12-25 | §21.27 (new) **Communities stay independent; links are for the members** (owner: “both communities can still remain separate and independent”; the community that reviewed the work gets the 30%; a community with “bogus work reviewed” loses its credibility and “other communities will simply walk away from them”). Settles the point left open in §21.26. Private site only. |
 | 2.236 | 2026-12-25 | §21.28 (new) **The rules people want to read; contracts already started still finish** (owner: “let contracts already started finish”; “can you modernize it? Like give it a charm… people are willing to read it”, as the wallet screen does). Private site only. |
 | 2.237 | 2026-12-26 | §21.29 (new) **Block 3: the Admin’s two points pools, the ₹ discount pool and the ledger** (owner: “admin of a community just needs to specify inr in inr discount pool”; “admin cannot take it out… it’s like an assurance from the USB admin”; “Yes, build Block 3 this way on new.baroda.app”). Fair pay and tax are no longer asked for. Private site only. |
+| 2.238 | 2026-12-26 | §21.30 (new) **A community’s name is unique and fixed for ever; the Admin adds rupees and offers contracts** (owner: “Ensure that Community name should be unique. And should not be changeable”; “there should be a button to top up inr”; “Admin can issue his need as giver for a contract”). 40 rules. Private site only. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3490,6 +3491,35 @@ To keep an hour at ₹40 off, the pool needs ₹88 for each reviewed hour.
 **What the codes do not protect against.** Someone who can open the database itself can read private sentences, and could rewrite every code after a change. Copies of the codes held by linked communities will guard against the second (a later block).
 
 **Not built yet:** reviewed work, transfers, contracts and the common pool do not write entries yet, so today a ledger holds only the start of the community. The standard activity table will fill itself from reviewed work, with the review block.
+
+### 21.30 The Name Stays, and the Admin Acts: Rupees and Contracts
+
+*Added 2026-12-26 (2.238). Live on the private site only (Block 3). 40 rules in five parts. Where this differs from 21.22 to 21.29, this section holds.*
+
+**The name.** No two communities can have the same name. Capital letters and extra spaces make no difference, so “KOSMO  unlimited” is the same name as “Kosmo Unlimited”. The name is chosen once, when the community starts, and nobody can change it, the Admin included, because every entry in the ledger carries it. This is rule 40. The Admin can still change the place and the description, and each change is listed for everyone.
+
+**Adding rupees.** The Admin has a button “Add rupees” on the community’s own page and on the discount pool’s page. It shows the pool before and after, and says that rupees can never be taken out again. The rules of 21.29 for the pool stay as they are.
+
+**A contract from the Admin’s pool.** The Admin is the giver: the community needs something, a member does it, and the points come from the Admin’s pool.
+
+| Step | Who | What happens |
+| --- | --- | --- |
+| Offered | The Admin | Writes what is needed, what must be ready at the end, the points, the hours of work and the days to finish |
+| “I can do this” | Any member of the community | The Admin sees the names; other members don’t |
+| Chosen | The Admin | Chooses one of them. The days start to count |
+| Finished | The chosen member | Says what they have done |
+| Something is missing (if so) | The Admin | Says what; the member finishes it and says so again |
+| Points given | The Admin | The points go from the Admin’s pool to the member’s wallet, and the ledger gets a private entry |
+
+- The contract rate, points ÷ hours of work, is shown beside the 12,000 of reviewed work. It informs; it sets no limit.
+- **Promised points.** The points of a contract that is offered, chosen or finished stay in the Admin’s pool but can’t be offered a second time.
+- The Admin can take a contract back until a member is chosen, and later only if the member’s days have passed and the work was not reported as finished. Finished work can’t be taken back.
+- The chosen member can give the contract back at any time before the points are given. It is then open for every member again.
+- The Admin can’t do their own contract. Someone who leaves the community can still finish a contract that has started.
+- Everyone allowed on the site sees open contracts. Later steps are seen only by the Admin and the chosen member.
+- Points given this way count as members’ points (21.29), so they change how many points take ₹1 off.
+
+**Not built yet:** messages that tell people it is their turn (the community’s page shows “Waiting for you”); a way to settle a disagreement about finished work, when the points simply stay promised; contracts between two members.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
