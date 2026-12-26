@@ -186,6 +186,7 @@
 | 2.244 | 2026-12-26 | §21.36 (new) **A member submits work for review, and the standard table fills itself** (owner: “Once a member has joined a community, he should be able to submit his work for review… that should start a flow of events like standard table and so on”). Any work, no fixed list; the Admin chooses the committee; the committee agrees on the time; the system gives the points, writes the ledger row and the line of the standard table. 52 rules on the page. Private site only. |
 | 2.245 | 2026-12-26 | §21.37 (new) **A space where members submit their work, and VGC INR where one work has many lives** (owner: “we need to have a space where members can submit for review… member should be able to choose which community should review it… blogs can… be visible in library… a keychain that can become an item on marketplace… a recipe that can become taught in a session… These things can have a price for them”). A work belongs to its maker. One community at a time reviews it; it can move, be sent back, or be taken out by giving the points back. In VGC INR it can be read, sold, taught or anything else, each with a price in rupees. Settled: a work waits until the whole committee agrees; no time limit. 53 rules on the page. Private site only; nothing can be bought yet. |
 | 2.246 | 2026-12-26 | §21.37 **Review is optional** (owner: “Keep it like that, review should be optional”). A work can be in VGC INR with a price without any community having reviewed it. Confirms the reading of 2.245; nothing changes on the site. |
+| 2.247 | 2026-12-26 | §21.38 (new) **Work is made in VGC INR, in the form of its sector; another community’s form fills itself in** (owner: “the scope of work that can be reviewed is so vast, it has to sit in vgc inr layer only… specialized fields for each sector like blog, class and so on” and “it should fill itself in, member answers only what’s missing”). Decided, not built yet. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3770,6 +3771,30 @@ A review sets no price, and a price moves no points.
 **Confirmed by the owner, 26 December 2026 (2.246):** review is optional. A thing can be in VGC INR with a price without a review; a reviewed one shows the seal. This settles the “(reading)” on that point above.
 
 **Checked** with test accounts and made-up works on the server: moving, sending back, changing afterwards, taking out with the points and one point short, submitting again elsewhere, all four shelves, who reads what, and the second tap. The rows of the checks were removed. No real member has used it yet.
+
+### 21.38 Work Is Made in VGC INR, in the Form of Its Sector
+
+*Added 2026-12-26 (2.247). **Decided, not built yet.** Until it is built, the general form of 21.37 stays. What is Claude’s suggestion and not yet confirmed is marked “(reading)”.*
+
+**Decided by the owner**
+
+- The work that can be reviewed is so varied that it has to be made in the bottom layer, VGC INR. There each sector (blog, class and so on) has a form with the fields that suit it.
+- From there the member can submit it for review. Review stays optional (2.246).
+- Another community may have its own third layer, with its own forms. Its committee then gets the work in that community’s format. **The form fills itself in** from what is already known, and the member answers only what is missing.
+
+**How it can work**
+
+| Part | What it is |
+| --- | --- |
+| One number for each work *(reading)* | Kept in the top layer. The work keeps it in every community, so no two communities can give points for the same work. |
+| One short first page *(reading)* | The same in all communities: name, maker, what was done and with what help, time, and a link to the work. |
+| The community’s own questions | Filled in where the answer is known. The member answers the rest. |
+
+- A community without a third layer can still review: it uses the first page and the link *(reading)*.
+- A sector “Other work” takes what fits no other form, such as cleaning a school garden. Its price can stay empty *(reading)*.
+- All communities on this site share the same VGC INR, so today none of them needs another format. The second part becomes useful when a community runs its own copy (21.22), which is not built yet.
+- The review itself (choosing the community, the committee, the points, moving, sending back, taking out) stays as in 21.36 and 21.37.
+- The forms come from the original VGC (blog, course, item), adapted.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
