@@ -187,6 +187,7 @@
 | 2.245 | 2026-12-26 | §21.37 (new) **A space where members submit their work, and VGC INR where one work has many lives** (owner: “we need to have a space where members can submit for review… member should be able to choose which community should review it… blogs can… be visible in library… a keychain that can become an item on marketplace… a recipe that can become taught in a session… These things can have a price for them”). A work belongs to its maker. One community at a time reviews it; it can move, be sent back, or be taken out by giving the points back. In VGC INR it can be read, sold, taught or anything else, each with a price in rupees. Settled: a work waits until the whole committee agrees; no time limit. 53 rules on the page. Private site only; nothing can be bought yet. |
 | 2.246 | 2026-12-26 | §21.37 **Review is optional** (owner: “Keep it like that, review should be optional”). A work can be in VGC INR with a price without any community having reviewed it. Confirms the reading of 2.245; nothing changes on the site. |
 | 2.247 | 2026-12-26 | §21.38 (new) **Work is made in VGC INR, in the form of its sector; another community’s form fills itself in** (owner: “the scope of work that can be reviewed is so vast, it has to sit in vgc inr layer only… specialized fields for each sector like blog, class and so on” and “it should fill itself in, member answers only what’s missing”). Decided, not built yet. |
+| 2.248 | 2026-12-27 | §21.39 (new) **Every community has its own VGC INR; everyone can buy at the full price, only members use points** (owner: “I think even the bottom layer should be linked to that community as inr discount through points are to be paid by admin of the community” and “outsiders can also make a purchase at full price. It’s like shopping on a market place without a discount code”). The link is live on the private site. Buying and the discount itself are not built yet. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3795,6 +3796,40 @@ A review sets no price, and a price moves no points.
 - All communities on this site share the same VGC INR, so today none of them needs another format. The second part becomes useful when a community runs its own copy (21.22), which is not built yet.
 - The review itself (choosing the community, the committee, the points, moving, sending back, taking out) stays as in 21.36 and 21.37.
 - The forms come from the original VGC (blog, course, item), adapted.
+
+### 21.39 Every Community Has Its Own VGC INR
+
+*Added 2026-12-27 (2.248). Live on the private site only. What is Claude’s suggestion and not yet confirmed is marked “(reading)”. Where this differs from 21.37 and 21.38, this section holds.*
+
+**Decided by the owner**
+
+- The bottom layer belongs to a community too. Its points are its own, so the discount they give is paid by its own Admin, from the ₹ discount pool.
+- Everyone can buy in it at the full price, members or not, like shopping without a discount code. Only members can use their points there as a discount.
+
+| Who buys a ₹500 lamp in Kosmo Unlimited | Pays | From the Admin’s ₹ pool |
+| --- | --- | --- |
+| Someone from outside | ₹500 | ₹0 |
+| A member who uses no points | ₹500 | ₹0 |
+| A member who uses 3,000 points, when 100 points take ₹1 off | ₹470 | ₹30 |
+
+The maker gets the same in all three cases.
+
+**How it works on the site now**
+
+- Every thing in VGC INR stands in one community. The maker chooses it, among the communities they are in as a member or as the Admin.
+- One work can stand in several communities, each time as a thing of its own with its own price and its own number of pieces *(reading)*.
+- The maker can move a thing to another community they are in *(reading)*.
+- Whoever has things standing in a community moves them or takes them off before leaving it *(reading)*.
+- The community that reviewed a work and the one where it stands can be two different ones. The seal names the first *(reading)*.
+- The page VGC INR shows all communities together, or one at a time. Each thing names its community, and says who pays what. A community’s own page shows how many things stand there.
+- The main account joins no community, so it can’t put things in VGC INR. It can look at everything.
+- The fixed rules stay without rupees, as before. This is explained on the pages of VGC INR.
+
+**Not built yet:** buying, using points as a discount, and what a sale brings back into the Admin’s ₹ pool.
+
+**For linked communities, later** *(reading)*: the rupees come from the pool of the community that gave the points.
+
+**Checked** with test accounts and made-up communities on the server: no community, one that isn’t there, one the maker isn’t in, two communities for one work, moving, leaving with and without things, a change that names no community, and somebody else’s thing. The rows of the checks were removed. No real member has used it yet.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
