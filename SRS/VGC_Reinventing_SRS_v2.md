@@ -188,6 +188,7 @@
 | 2.246 | 2026-12-26 | §21.37 **Review is optional** (owner: “Keep it like that, review should be optional”). A work can be in VGC INR with a price without any community having reviewed it. Confirms the reading of 2.245; nothing changes on the site. |
 | 2.247 | 2026-12-26 | §21.38 (new) **Work is made in VGC INR, in the form of its sector; another community’s form fills itself in** (owner: “the scope of work that can be reviewed is so vast, it has to sit in vgc inr layer only… specialized fields for each sector like blog, class and so on” and “it should fill itself in, member answers only what’s missing”). Decided, not built yet. |
 | 2.248 | 2026-12-27 | §21.39 (new) **Every community has its own VGC INR; everyone can buy at the full price, only members use points** (owner: “I think even the bottom layer should be linked to that community as inr discount through points are to be paid by admin of the community” and “outsiders can also make a purchase at full price. It’s like shopping on a market place without a discount code”). The link is live on the private site. Buying and the discount itself are not built yet. |
+| 2.249 | 2026-12-27 | §21.40 (new) **The ₹ discount pool is each Admin’s own responsibility; one item can be listed in several communities** (owner: “how much amount to be kept in… INR discount pool should be sole responsibility of the admin of that community based on his personal intention”, “admin can keep it like 60-40, maybe 90-10, whatever” and “a seller, can list his item in different communities”). Listing in several communities is live on the private site. The Admin’s split is decided, not built. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3830,6 +3831,43 @@ The maker gets the same in all three cases.
 **For linked communities, later** *(reading)*: the rupees come from the pool of the community that gave the points.
 
 **Checked** with test accounts and made-up communities on the server: no community, one that isn’t there, one the maker isn’t in, two communities for one work, moving, leaving with and without things, a change that names no community, and somebody else’s thing. The rows of the checks were removed. No real member has used it yet.
+
+### 21.40 The ₹ Pool Is the Admin’s Own Responsibility, and One Item in Several Communities
+
+*Added 2026-12-27 (2.249). What is Claude’s suggestion and not yet confirmed is marked “(reading)”. Where this differs from 21.20, 21.37 and 21.39, this section holds for the communities.*
+
+**The ₹ discount pool** *(decided by the owner; the split is not built yet)*
+
+- How much is in the pool is the sole responsibility of the community’s Admin, from their own intention. Nobody forces a refill. The “half and half” of 21.20 is no fixed rule for communities.
+- The Admin chooses how what is left of a sale is split between the pool and themselves: 50-50, 60-40, 90-10 or any other way.
+- Some Admins will give from their own money, because they want to help their members. Others will put in some at the beginning and let it run out, or will vanish. Both are possible, and it shows what the Admin wants.
+- It stays as decided on 26 December 2026: rupees that are in the pool never come out except as discounts.
+
+What is left of a ₹500 sale with ₹30 off is ₹57.69 (21.20):
+
+| The Admin chooses | Into the pool | Kept |
+| --- | --- | --- |
+| 90% for the pool | ₹51.92 | ₹5.77 |
+| Half and half | ₹28.84 | ₹28.85 |
+| 40% for the pool | ₹23.07 | ₹34.62 |
+| Nothing for the pool | ₹0 | ₹57.69 |
+
+- When the pool is empty, points give no discount there until rupees come in again. They keep all their other uses *(reading)*.
+- Every member can see the chosen split, the amount in the pool and when rupees were last added, so they can judge the Admin for themselves *(reading)*. The amount and every addition with its date can be seen today.
+- A new split counts for later sales only *(reading)*.
+- **Open:** whether VGC, which runs the platform, keeps a part of what is left, or all of it belongs to the community’s Admin.
+
+**The middle layer, in the owner’s words:** it is the USB. On one side it joins work, through review, with points. On the other it joins real things, made by its members, with rupees. VGC gives the Admin a platform to reach people and bring them together.
+
+**One item in several communities** *(live on the private site)*
+
+- A seller can list one item in different communities, because they only want to sell. As with work for review, they are a member of each of them.
+- On the form they tick one community or more. Whoever isn’t in one yet joins it with the same button.
+- The item has one price and one number of pieces wherever it stands. What is sold in one community is gone in the others *(reading)*. This replaces “each time as a thing of its own” in 21.39.
+- The Admin of the community that gave the points pays their discount.
+- Before leaving a community, the seller takes it off their items, or takes the items off *(reading)*.
+
+**Checked** with test accounts and made-up communities on the server: no community, one that isn’t there, one the seller isn’t in, two at once, the same one twice, taking one away, leaving before and after, and somebody else’s item. The rows of the checks were removed. No real member has used it yet.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
