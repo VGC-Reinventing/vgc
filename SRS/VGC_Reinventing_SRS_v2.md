@@ -194,6 +194,9 @@
 | 2.252 | 2026-12-27 | §21.43 (new) **The members decide about rupees, the seller gives back the whole price, and everything can be for nothing, points, rupees or both** (owner: “if 75% of members agree to it, then only the community can switch… Admin alone cannot decide”; “Buyer paid 500 to a seller… he has to pay 500… penalty”; “should always have a choice… is it points, is it rupee, or it is both”). Replaces the sentence of §21.42 that an Admin can open a marketplace in a points-only community by putting rupees in the pool. Live on the private site. Nothing can be bought yet. |
 | 2.253 | 2026-12-27 | §21.44 (new) **Who can join a community** (owner: “he can choose whether his community is on that list… is it private community, or it's an open community… Is there any number in his mind… These options are like editable”). On the list or not, open or private, no limit or at most so many people; chosen at the start, changeable at any time. The Admin's own questions to sellers (§21.41) are now explained on the page with three examples. Live on the private site. |
 | 2.254 | 2026-12-27 | §21.45 (new) **Where people talk: four tabs** (owner: “4 tabs are there in this new communication… message from admin… general chat… your groups… public groups… like the initially what we had”). Brings the groups of §7 back inside communities, with the Admin's messages and a general chat for each community. Live on the private site. |
+| 2.255 | 2026-12-27 | §21.46 (new) **The vote opens the marketplace by itself, or the Admin closes it for good** (owner: “when 75% of total members in that community have agreed for the switch, then the switch automatically happens… it is not like time bounded. It just remains open… close that switch option for good”). Replaces, of §21.43: the Admin opens the marketplace after the vote; only those who were members when it was asked can vote; a vote ends when 75% can’t be reached; the Admin can ask again. Also confirmed: what is inside a private community is only for its members (§21.44). Live on the private site. |
+| 2.256 | 2026-12-27 | §21.47 (new) **Every chat has all options of the original groups, and the groups of baroda.app are here** (owner: “In group chat, the features cannot be limited only to 2… use that thing as a datum”; “you can fill groups and private groups with that data”). Adds to §21.45: GIF, video, link, file, comments, tags and Co-Admins; 9 groups with all that was said in them were copied. Live on the private site. |
+| 2.257 | 2026-12-27 | §21.48 (new) **5% of the members can hide a message** (owner: “when 5% of the population of that community reports a post, it goes hidden, which can be brought back only by admin”). One new fixed rule, so the rules page has 55. Live on the private site. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -4108,6 +4111,93 @@ A new button at the bottom, **Talk**, with four tabs. Each shows how much is new
 **Not built yet:** Co-Admins, comments under a message, moving pictures, videos and files (all in §7); messages by email or on the phone when something is new. New messages appear by themselves only while the page is open. **Before anyone outside the four can come in:** a way to report a message, and the protection of children who talk with adults.
 
 **Checked** on the server (about 100 cases) with test accounts: who can read, write, react, vote and remove in each place, two taps on “send”, every step of a group, leaving a community. The rows of the checks were removed. No real member has used it yet.
+
+### 21.46 The Vote Opens the Marketplace by Itself, or Closes for Good
+
+*Added 2026-12-27 (2.255). It replaces the parts of 21.43 named below; the rest of 21.43 stays. What is Claude’s suggestion and not yet confirmed is marked “(reading)”. Live on the private site.*
+
+A community with points only gets a marketplace in one way:
+
+1. The Admin asks the members. Nobody else can start it.
+2. Every member answers yes or no, the Admin too, and can change the answer.
+3. As soon as **75% of all members** have said yes, the marketplace **opens by itself**. The Admin does nothing more.
+
+| | Until now (21.43) | From now on |
+| --- | --- | --- |
+| Who opens it | The Admin, after the vote | It opens by itself |
+| How long | Until 75% can’t be reached any more | No last day: it stays open |
+| Who counts | Those who were members when it was asked | Everyone who is a member at that moment; who joins later can vote too *(reading of “total members”)* |
+| The Admin changes their mind | Takes the question back, can ask again | **Closes it for good.** The community stays with points only, and the question can’t be asked again |
+
+**Example.** A community has 12 members, so 9 must say yes. After four weeks there are 8. One more says yes, and at that moment VGC INR opens. Or the Admin closes the vote before; then everyone reads “The vote about a marketplace is closed for good”, and nothing changes.
+
+- No answer is not a yes. When someone leaves, 75% is counted again from those who are still there; that too can be what opens it.
+- The discount pool is empty at first, because how much is in it is the Admin’s own affair (21.40). Until the Admin adds rupees, members pay the full price *(reading)*.
+- A marketplace that is open can’t be closed again (21.42).
+
+**Confirmed by the owner (2.255):** things inside a private community are only for its members, so nobody from outside buys there (21.44).
+
+**Checked** on the server with test accounts: asking, voting, changing an answer, a member who joins during the vote, opening at exactly 75%, opening because someone left, closing, and that nobody can ask or vote after that.
+
+### 21.47 Everything the Original Groups Could Do
+
+*Added 2026-12-27 (2.256). It adds to 21.45 and takes §7.5 and §7.8 as the measure. What is Claude’s suggestion and not yet confirmed is marked “(reading)”. Live on the private site.*
+
+**What a message can carry.** The same in the Admin’s messages, in the general chat and in every group:
+
+| | What it does |
+| --- | --- |
+| **Photo** | Up to 4. A tap makes it large |
+| **GIF** | The address of one from GIPHY or Tenor, or one from the phone |
+| **Video** | The address of a video on YouTube or Vimeo. It plays inside the chat after a tap. A video address written in the words plays too |
+| **Link** | The address of a page, with a title and a few words if one wants |
+| **File** | Word, Excel, PowerPoint, text or a picture, up to 10 MB |
+| **Poll** | 2 to 4 answers |
+
+- Words can stand with each of them. One message carries one of these at a time.
+- **Comments** stand under a message, on a page of its own. They are words only. The Admin’s messages have faces and polls but no comments *(reading of “reactions and voting”, 21.45)*.
+- **Tagging:** @ and the first letters show the people of that place. Whoever is tagged is told on the Talk page, and so is whoever gets a comment. It goes away once it is read.
+- Long messages are folded; “See more” opens them.
+- **Co-Admins** (§7.5): the Admin of a group chooses them. They let people in, invite, take people out, remove messages, and change photo and description. Only the Admin closes the group, hands it over, chooses Co-Admins, and invites someone again who was taken out.
+
+**The groups of baroda.app**
+
+- The 9 groups that are open there were copied: 3 public and 6 private, with their people and their Admins, 52 messages, 7 comments, faces and votes. The order and the dates are the original ones. A tenth group was closed by its own Admin and was not copied.
+- They stand under “From baroda.app” and belong to no community yet *(reading)*. Everyone who can come to this site sees their names, as on baroda.app. A public group can be read and joined by everyone here, a private one only read by its own people.
+- Nothing was changed on baroda.app. What is written there from now on does not come over by itself; the copy can be run again and then brings only what is new.
+
+**Not brought back yet:** PDF and ZIP files (they need a setting at the service that keeps the files), sharing a thing from the shelves as a card, paid group sessions, messages by email or on the phone, complaints to VGC Admin about a group.
+
+**Checked** on the server with test accounts (about 90 cases): every kind of thing and wrong addresses, comments, tags, Co-Admins, groups with and without a community. The copy was compared with the original in numbers, group by group, and is complete.
+
+### 21.48 Five Percent of the Members Can Hide a Message
+
+*Added 2026-12-27 (2.257). A new fixed rule, the same in every community. What is Claude’s suggestion and not yet confirmed is marked “(reading)”. Live on the private site.*
+
+There are two ways for a message that does not belong in a community:
+
+1. **The Admin removes it.** It is gone for everyone.
+2. **The members report it,** for example when the Admin is not there or does nothing. When **5% of all members** have reported it, the system hides it by itself.
+
+A hidden message is not gone. The Admin still sees it, and **only the Admin can show it again**.
+
+| Members | Reports that hide a message |
+| --- | --- |
+| up to 20 | 1 |
+| 21 to 40 | 2 |
+| 100 | 5 |
+| 1,000 | 50 |
+
+A part of a person counts as a whole one. So in a small community one report is enough.
+
+- Every message can be reported once by each member: chat, groups, comments, and what the Admin tells *(reading of “every post”)*. A report can be taken back as long as the message isn’t hidden.
+- Nobody is told who reported *(reading)*.
+- The writer still sees the own message, with the note that it is hidden *(reading)*.
+- The Admin is told on the Talk page. When the Admin shows the message again, that decision stands, and further reports don’t hide it *(reading)*.
+- In a public group the 5% are counted from the whole community, because everyone can read it. In a private group, and in the groups from baroda.app, they are counted from the people in the group, because nobody else can read it *(reading)*. There the Admin of the group decides, in a public group also the Admin of the community.
+- A Co-Admin can remove a message but can’t show a hidden one again.
+
+**Checked** on the server with test accounts: 1 and 2 reports among 26 people, taking a report back, who still sees it, who can show it again, comments, groups, and that the Admin is told.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
