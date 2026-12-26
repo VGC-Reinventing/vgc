@@ -190,6 +190,7 @@
 | 2.248 | 2026-12-27 | §21.39 (new) **Every community has its own VGC INR; everyone can buy at the full price, only members use points** (owner: “I think even the bottom layer should be linked to that community as inr discount through points are to be paid by admin of the community” and “outsiders can also make a purchase at full price. It’s like shopping on a market place without a discount code”). The link is live on the private site. Buying and the discount itself are not built yet. |
 | 2.249 | 2026-12-27 | §21.40 (new) **The ₹ discount pool is each Admin’s own responsibility; one item can be listed in several communities** (owner: “how much amount to be kept in… INR discount pool should be sole responsibility of the admin of that community based on his personal intention”, “admin can keep it like 60-40, maybe 90-10, whatever” and “a seller, can list his item in different communities”). Listing in several communities is live on the private site. The Admin’s split is decided, not built. |
 | 2.250 | 2026-12-27 | §21.41 (new) **Who gives the money back, the seller’s share, each community’s own questions, and money is private** (owner: “he has to give a consent that if there is a defect… who is going to pay?”, “the seller will need to specify these things in order to get approval from the admin”, “any currency thing is supposed to be very private”). A community’s VGC INR opens only after its Admin has chosen who pays a refund, and everyone can read it. The seller proposes a share; the Admin agrees, asks for another or says no; only the two of them see it. The list of what went in and out of the ₹ pool is for its Admin alone. Live on the private site. Nothing can be bought yet. |
+| 2.251 | 2026-12-27 | §21.42 (new) **The Admin never pays, the seller always answers, and a community starts with a marketplace or with points only** (owner: “Admin never pays. That's the first thing. It's a law. Whoever is seller, he needs to honor”; “do they want a marketplace in their community… if they say no… anything that deals with… any currency, they just don't exist”). Replaces the four refund choices, their promise texts and the 7 days of §21.41. The Admin's own questions stay and are asked when the community starts. No approval is needed. Delivery is the seller's job; how it is marked is decided for the buying block. Live on the private site. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3941,6 +3942,58 @@ As with contracts, a member can’t leave a community while something they bough
 **Open:** whether VGC, the platform, keeps a part of a sale (as in 21.40); how a complaint about a thing starts and who says that it is faulty.
 
 **Checked** with test accounts and made-up communities on the server (about 70 cases): opening without a choice, without consent and by someone else; asking a closed community; shares outside 1–100%; missing answers; the talk between seller and Admin in every order; who can see a share; changing the promise later; taking off, taking back and leaving; a free thing that gets a price. The rows of the checks were removed. No real member has used it yet. Kosmo Unlimited’s VGC INR stays closed until Wolfpack chooses.
+
+### 21.42 The Seller Always Answers, and a Community With or Without a Marketplace
+
+*Added 2026-12-27 (2.251). What is Claude’s suggestion and not yet confirmed is marked “(reading)”. Where this differs from 21.41, this section holds. Live on the private site; buying itself is not built.*
+
+**The law of VGC INR: the Admin never pays**
+
+- Every sale is between one buyer and one seller, like a contract between a giver and a taker (21.32). The seller makes the profit, so the seller answers.
+- When something doesn’t come, is faulty or is not as described, **the seller gives the money back. Always, for every item, in every community.** No Admin can change it, and there are no borderline cases.
+- The Admin has no role in a problem with a product or a service. VGC, the platform, has none either.
+- The law of the country holds between the buyer and the seller: in India, Indian law.
+
+| Who | Does | Does not |
+| --- | --- | --- |
+| The seller | Describes it truthfully, sets the price, asks the buyer for what the delivery needs, delivers, gives the money back when something is wrong | |
+| The Admin | Brings buyers and sellers together with their own and their community’s reputation; agrees on a share with each seller; pays members’ discounts from the ₹ pool | Deliver, pay refunds, decide between a buyer and a seller |
+| VGC, the platform | Gives the place, keeps the rules the same for everyone | Sell, deliver, pay refunds |
+
+This replaces from 21.41: the four choices of who pays a refund, the Admin’s promise and its changes, and the 7 days. What stays from 21.41: the seller asks each Admin with a share; the Admin says yes, asks for another share or says no; the share is private; up to 5 questions of the Admin’s own; the seller’s word that the description is true; no leaving in the middle.
+
+Everyone can read it: one sentence stands on each thing with a price, on the shelves and on each community with a marketplace. The page “Who does what?” lets people try six cases (it never comes, it is broken, the link doesn’t open, a month is missing, someone uses points, can it be sold here) and shows who acts.
+
+**The Admin says it when the community starts**
+
+The form for starting a community asks for name, place and description, and now also: **do you want a marketplace?**
+
+| | Yes, with a marketplace | No, points only |
+| --- | --- | --- |
+| The Admin also fills in | Rupees for the discount pool, and questions for sellers if they like | Nothing |
+| Members can | Work, contracts, points, and buy and sell in the currency of the country (India: INR) | Work, contracts, points |
+| Currency | Prices, the discount pool, VGC INR | **Does not exist there**: no shelves, no pool, no amounts; the server refuses rupees and things for sale |
+| Shown as | The amount in its ₹ pool | “Points only” |
+
+- Nobody has to approve what the Admin fills in. It is the Admin’s own version of a community, and everyone can read it.
+- The server refuses a start without an answer, with a marketplace but without rupees, and with rupees but without a marketplace.
+- A community with points only can open a marketplace later, under “Change your choices”, by putting rupees in the pool. An open one can’t be closed, because rupees leave the pool only as discounts (21.29) *(both are readings)*.
+- The Admin can change the questions for sellers later. The change is written down for all to see and counts for what sellers add from then on.
+- Kosmo Unlimited started before this question existed and has ₹10,000 in its pool. It counts as “not open yet”; Wolfpack opens it with one button.
+
+**Delivery** *(decided, comes with the buying block)*
+
+The seller knows what they sell, so delivery is always the seller’s job, and so is what they ask the buyer for (an address, a size, a date).
+
+| What is sold | When it counts as delivered |
+| --- | --- |
+| A thing that is sent | The seller arranges the transport. Only when the parcel has reached the buyer can the seller mark it as delivered |
+| Something digital | The seller gives an address (a link). The buyer opens it after buying and gets what they bought |
+| A subscription | Every part of it, from the first to the last, has to come as promised |
+
+**Open:** how a buyer says that something is wrong, and what happens when the seller doesn’t agree. The Admin and VGC don’t decide it (see above). As with contracts, a fixed rule that both know in advance is needed before real money is used.
+
+**Checked** with test accounts and made-up communities on the server (25 cases): all refusals above, opening later, the questions, listing there afterwards and who can see the share. The rows of the checks were removed. The old columns for the refund choice stay in the database, empty and unused. No real member has used it yet.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
