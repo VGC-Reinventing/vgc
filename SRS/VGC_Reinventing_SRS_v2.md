@@ -180,6 +180,7 @@
 | 2.238 | 2026-12-26 | §21.30 (new) **A community’s name is unique and fixed for ever; the Admin adds rupees and offers contracts** (owner: “Ensure that Community name should be unique. And should not be changeable”; “there should be a button to top up inr”; “Admin can issue his need as giver for a contract”). 40 rules. Private site only. |
 | 2.239 | 2026-12-26 | §21.31 (new) **The original VGC contract is back, inside a community** (owner: “In original VGC that we had… it had good flow as well as rich element… So that can be reinstated”; “admin can list a contract but can fulfill it on his own too. As it is admin whose credibility is at stake”; “time should be universal”). What the Admin’s pool pays is open to every member. 41 rules. Private site only. |
 | 2.240 | 2026-12-26 | §21.32 (new) **Contracts by fixed rules, without the Admin; points sent between members** (owner: “admin has no role. Instead, it is all system driven. and there will be straightforward rules so that both parties knows”; “a contract can have multiple takers… it is upto giver to decide”; “bring in point transfer between members of same community”). The points wait in escrow from the moment a taker is chosen; both agree, or the agreed day and three days decide. 49 rules in six parts. Replaces the Admin’s decision and the 5% of 21.31. Private site only. |
+| 2.241 | 2026-12-26 | §21.33 (new) **The agreed day is the only reference in a contract; the Admin takes one as a person** (owner: “Admin can take contract, but not as admin, but as the individual”; “the 3 days will start only on the agreed date between two parties, not from the mark of like I just completed it”). Work handed in early or late no longer moves the three days. Replaces the row on late work in 21.32. Private site only. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3598,6 +3599,24 @@ Each entry still has its code, tied to the one before it. **The time of every en
 - Sending points to a member of another community is not possible.
 
 **Not built yet:** as in 21.31.
+
+### 21.33 The Agreed Day Is the Only Reference
+
+*Added 2026-12-26 (2.241). Live on the private site only (Block 3). Still 49 rules in six parts. Where this differs from 21.32, this section holds. In 21.32 the row “The work was handed in later than agreed” no longer applies.*
+
+**The three days count from the agreed day, never from the day the work came.** The giver knows from the taker’s proposal when to look, and need not open the app before that day. A taker who finishes a 15-day contract in 2 days hands it in early, but the giver’s three days still start only when the agreed day is over.
+
+| When the work comes | What the system does |
+| --- | --- |
+| Before the agreed day | The giver may answer at any time. Without an answer, the points go to the taker three full days after the agreed day |
+| Up to three days after the agreed day | The same moment holds: three full days after the agreed day. Neither side gets extra days. This is possible only while the giver has not taken the points back |
+| Later than that | The work can’t be handed in any more. The giver takes the points back, or gives more time. More time sets a new agreed day, and everything counts from that one |
+
+- *The last row is a reading of the rule, not the owner’s own words:* without it, work handed in after the three days would be paid at once, before the giver could look at it.
+- Points that nobody handed in work for stay in escrow until the giver takes them back, as in 21.32.
+- Both sides see the day on the contract itself, and the three days are stated when the taker hands in the work.
+
+**The Admin takes a contract as a person, not as the Admin.** The Admin applies, is chosen and is rated like any other member, in their own name. The points go to the Admin’s own wallet, never to the Admin’s pool. The page says so before the Admin applies. In a contract between the Admin and a member, only the two can read the entry in the ledger, as with any two members.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
