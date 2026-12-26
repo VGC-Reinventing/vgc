@@ -179,6 +179,7 @@
 | 2.237 | 2026-12-26 | §21.29 (new) **Block 3: the Admin’s two points pools, the ₹ discount pool and the ledger** (owner: “admin of a community just needs to specify inr in inr discount pool”; “admin cannot take it out… it’s like an assurance from the USB admin”; “Yes, build Block 3 this way on new.baroda.app”). Fair pay and tax are no longer asked for. Private site only. |
 | 2.238 | 2026-12-26 | §21.30 (new) **A community’s name is unique and fixed for ever; the Admin adds rupees and offers contracts** (owner: “Ensure that Community name should be unique. And should not be changeable”; “there should be a button to top up inr”; “Admin can issue his need as giver for a contract”). 40 rules. Private site only. |
 | 2.239 | 2026-12-26 | §21.31 (new) **The original VGC contract is back, inside a community** (owner: “In original VGC that we had… it had good flow as well as rich element… So that can be reinstated”; “admin can list a contract but can fulfill it on his own too. As it is admin whose credibility is at stake”; “time should be universal”). What the Admin’s pool pays is open to every member. 41 rules. Private site only. |
+| 2.240 | 2026-12-26 | §21.32 (new) **Contracts by fixed rules, without the Admin; points sent between members** (owner: “admin has no role. Instead, it is all system driven. and there will be straightforward rules so that both parties knows”; “a contract can have multiple takers… it is upto giver to decide”; “bring in point transfer between members of same community”). The points wait in escrow from the moment a taker is chosen; both agree, or the agreed day and three days decide. 49 rules in six parts. Replaces the Admin’s decision and the 5% of 21.31. Private site only. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -3564,6 +3565,39 @@ To keep an hour at ₹40 off, the pool needs ₹88 for each reviewed hour.
 Each entry still has its code, tied to the one before it. **The time of every entry is universal (UTC)**, the same for everyone wherever they are; an opened entry also shows the reader’s own clock.
 
 **Not built yet:** messages that tell people it is their turn (the community’s page shows “Waiting for you”); hours given back to the giver of a contract, which waits for the personal rates.
+
+### 21.32 Contracts by Fixed Rules, and Points Sent Between Members
+
+*Added 2026-12-26 (2.240). Live on the private site only (Block 3). 49 rules in six parts. Where this differs from 21.31, this section holds. In 21.31 the following no longer apply: the Admin deciding between two members, the 5% for it, fewer points than agreed, the contract ending by itself on the day after its date, and the Admin not being able to take a member’s contract.*
+
+**The Admin has no role in a contract.** A contract is between two members: what they agree and what they do is theirs alone. Nobody reviews it, nobody decides it, and nobody can force either of them. An Admin can’t be an expert in every kind of work, so the rules are stated in advance and the system follows them. The Admin can’t read the talk of two other members either. The same rules hold when the Admin is the giver.
+
+| What happens | What the system does with the points |
+| --- | --- |
+| A taker is chosen | They leave the giver’s wallet (or the Admin’s pool) at once and wait in **escrow**. Neither of the two can use them |
+| The work is handed in and the giver says it is done | They go to the taker at once |
+| The agreed day is over and nothing was handed in | The giver may take them back, or give more time. Until the giver does so, the taker can still hand in the work |
+| The work is handed in and the giver doesn’t answer | They go to the taker by themselves, three full days after the agreed day |
+| The work was handed in later than agreed, and the giver doesn’t answer | The same, three full days after the day it was handed in. *(A reading of the rule above, so that the giver always has three days to look.)* |
+| The giver isn’t satisfied | They still go to the taker as above. The giver gives stars and writes why |
+
+- **Stars and words are the protection.** The giver may rate from the moment the work is handed in. Before choosing a taker, a giver sees that member’s stars, the last words others wrote, and how often they did not hand in the work. Points that were taken back show on the taker’s page.
+- **Known consequence.** A taker who hands in poor work gets the points. This follows from nobody deciding in between, and it is why a giver looks at the page of a member first.
+- **Several takers.** The giver chooses one or as many as wanted, each with their own points, day and escrow. New applications stay open until the giver stops them. This holds for the Admin’s contracts too, and the Admin may also do one beside others.
+- **The last day for proposals** only stops new people. Whoever is already in the contract carries on: chat, handing in, answering.
+- **Days** are whole days of universal time (UTC). Next to each date the page says when that day ends on the reader’s own clock.
+- **The rules are shown before anyone starts:** on the page of every contract, before a contract is posted, and as a part of its own in the fixed rules, each time with the four cases to try.
+
+**The ledger** gets an entry each time points move: into escrow, to the taker, or back. From the Admin’s pool every member can read it; between two members only the two can, and others see the code.
+
+**Points sent from one member to another** (as in Section 5.5). Any member can send points to another member of the same community, the Admin included, with an optional remark that both can read.
+
+- They come from the sender’s own wallet, never from the Admin’s pool, and never from points in escrow.
+- They arrive at once and can’t be brought back by anyone. For this reason the sender sees the name and the amount once more before sending. A second tap sends nothing more.
+- Each transfer is a private entry in the ledger: the two can read it, others see only the code.
+- Sending points to a member of another community is not possible.
+
+**Not built yet:** as in 21.31.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
