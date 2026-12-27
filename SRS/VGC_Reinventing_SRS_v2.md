@@ -4248,6 +4248,7 @@ When the members’ reports hide a message, its writer is told at once: **“You
 
 - **Whoever has the most votes is the Admin.** No share of the members is needed; one vote is enough if it is the only one.
 - With the same number of votes, it is **whoever stood first** *(reading: a fixed rule known in advance, because nobody stands above a community to decide it)*.
+  - *(added 27 December 2026: confirmed by the owner in his own words, "whoever stood first wins".)*
 - If nobody stands, 7 more days begin, and then everyone who is a member by that day can vote and stand *(reading)*.
 - The result stays on the page of the community for 14 days *(reading)*.
 
