@@ -198,6 +198,7 @@
 | 2.256 | 2026-12-27 | §21.47 (new) **Every chat has all options of the original groups, and the groups of baroda.app are here** (owner: “In group chat, the features cannot be limited only to 2… use that thing as a datum”; “you can fill groups and private groups with that data”). Adds to §21.45: GIF, video, link, file, comments, tags and Co-Admins; 9 groups with all that was said in them were copied. Live on the private site. |
 | 2.257 | 2026-12-27 | §21.48 (new) **5% of the members can hide a message** (owner: “when 5% of the population of that community reports a post, it goes hidden, which can be brought back only by admin”). One new fixed rule, so the rules page has 55. Live on the private site. |
 | 2.258 | 2026-12-27 | §21.49 (new) **The writer is told when a message is hidden** (owner: “the writer should know that his post was flagged and is not visible to others. Otherwise, he will keep posting such things”). Adds to §21.48. Live on the private site. |
+| 2.259 | 2026-12-27 | §21.50 (new) **When the Admin goes silent, the members choose an Admin** (owner: submitted work without an answer for 30 days opens a vote of 7 days; each member can “either nominate himself for the vote … or cast his vote to a member who is willing”; “anyone who is having the highest vote by default becomes the admin”; the last Admin “has to contest election to reinstate his power”; “these are the things that rules should tell a member when he is starting his community … Even members should be aware of this”). Adds to §21.22, §21.36 and §21.45. Three fixed rules more, 58 now. Live on the private site. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -4214,6 +4215,68 @@ When the members’ reports hide a message, its writer is told at once: **“You
 **Corrected at the same time:** after removing a message, the app said by mistake that members had reported it.
 
 **Checked** on the server with test accounts (18 cases): the writer, the Admin and the one who reported, a message, a comment, the Admin’s own message, opening it, showing it again and removing it.
+
+### 21.50 When the Admin Goes Silent, the Members Choose an Admin
+
+*Added 2026-12-27 (2.259). It adds to 21.22 (the Admin of a community), 21.36 (work for review) and 21.45. Where an earlier part says that only the Admin can do something, this now means the Admin of that moment, and nobody while a vote for an Admin runs. What is Claude’s suggestion and not yet confirmed is marked “(reading)”. Live on the private site.*
+
+**The question (owner, 27 December 2026):** an Admin leaves, but the community is still active. Starting again elsewhere would be unfair to its members. The name of a community can never change, because every row of its ledger carries it. Its Admin can: each row says who was the Admin on that day, so a new Admin is simply one more row.
+
+**1. What counts as silence**
+
+- Only one thing: a work that a member submitted for review waits **30 days** without an answer from the Admin. An answer is choosing the committee (at least two people), or sending the work back.
+- Not adding rupees to the discount pool is never silence. An Admin who answers in time can’t be voted out.
+- If someone leaves a committee and fewer than two are left, the work waits for the Admin again, from that day *(reading)*.
+- A new Admin starts with the full 30 days, also for work that waited before *(reading)*.
+
+**2. The warning**
+
+- The Admin sees how many days are left, on the home page, in “Your work”, on the page of the community and on the work itself. The one who submitted the work sees it too.
+- **7 days before the end** an email goes to the Admin. When the vote opens, a second one *(reading: the emails)*.
+- The site has no program that runs at night. The email goes out, and the vote opens and closes, when anyone next opens the site after that moment. The 7 days of the vote always count in full from its real opening.
+
+**3. The vote**
+
+- It lasts **7 days**. Each person has one vote and can change it until the end.
+- **Stand:** “I want to be the Admin”, with a few words if they like. That is their own vote too. **Or choose** someone who stands. Nobody can be chosen who hasn’t said that they are willing.
+- **Who can vote and stand:** the last Admin, and everyone who was a member before the work began to wait *(reading: so that nobody lets in friends for the vote)*. Someone who already runs another community can vote, but not stand, because a person can be the Admin of only one.
+- Once the vote is open, an answer to the work comes too late. The last Admin can stay only by standing and winning.
+- While it runs, **nobody acts as the Admin** *(reading of “contest election to reinstate his power”)*: nobody chooses a committee, answers sellers or people who want to join, changes the settings, adds rupees, writes the Admin’s messages or spends from the Admin’s pool. Everything between members goes on, and so do committees that have begun and what is already in escrow.
+- Everyone sees who stands and how many have voted. How many votes each one has is shown only at the end. Who chose whom is never shown to anyone *(reading, as in the other votes)*.
+
+**4. The end**
+
+- **Whoever has the most votes is the Admin.** No share of the members is needed; one vote is enough if it is the only one.
+- With the same number of votes, it is **whoever stood first** *(reading: a fixed rule known in advance, because nobody stands above a community to decide it)*.
+- If nobody stands, 7 more days begin, and then everyone who is a member by that day can vote and stand *(reading)*.
+- The result stays on the page of the community for 14 days *(reading)*.
+
+**5. What passes to the new Admin, and what doesn’t**
+
+| Stays with the community, now in the new Admin’s hands | Stays with the last Admin |
+| --- | --- |
+| The name, the ledger, the standard table, the common pool | Their own wallet, with all its points |
+| The Admin’s pool | The day they joined, so their personal rate stays the same |
+| The discount pool: the rupees still leave it only as discounts | Contracts they gave from their own wallet |
+| Contracts paid from the Admin’s pool, also those that are running | Drafts they had begun, now for their own wallet |
+| What was agreed with each seller | Their place as a member |
+
+- The ledger gets an open row, for example: *“The members chose Meera as the new Admin, with 5 of 9 votes. Until then it was Arun.”* Every row before it keeps the name of the Admin of that day.
+- Money is private (21.41): the new Admin sees how much is in the discount pool, but not what the last Admin put in, and when *(reading)*.
+- The new Admin’s own work that waited for a committee here goes back to them, because an Admin chooses the committees. Things they had offered to this community stand at once, because there is nobody left to ask *(reading)*.
+- If the last Admin wins, everything stays as it was, and the 30 days begin anew.
+
+**6. Told beforehand**
+
+- **Whoever starts a community** reads it before accepting the rules: a card “If you go silent, your members choose an Admin”, where they can move the day from 1 to 37 and see what happens. The line they accept says it too.
+- **Whoever joins** finds the same behind “What if the Admin goes silent?”. Whoever submits work reads it above the button.
+- **The fixed rules** have three more, at the end of “Running a community”: *An Admin who goes silent can lose the place*, *The members choose the Admin*, *A new Admin gets the place, not the wallet*. There are 58 now.
+
+**An example.** Meera’s community has 12 members, and Arun is the Admin. On 1 March Ravi submits a table he built. Arun doesn’t answer. On 24 March an email warns Arun: 7 days are left. On 31 March the vote opens. Meera stands, Kiran stands, and Arun comes back and stands too. After 7 days Meera has 5 votes, Arun 3, Kiran 1, and three people didn’t vote. Meera is the Admin. Arun keeps the points in their own wallet and is a member. Ravi’s table now waits for Meera, who has 30 days.
+
+**Not built:** an Admin who wants to hand over by choice, and someone who stands in for an Admin on a journey.
+
+**Checked** on the server with made-up communities: the clock and what stops it, an answer that comes too late, the warning, who can vote and stand, changing and taking back a vote, nobody standing, the same number of votes, the last Admin winning again, and everything that passes to a new Admin. The email was sent once to the test address of the mail provider. No real community has had such a vote yet, and no real work was waiting on that day.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
