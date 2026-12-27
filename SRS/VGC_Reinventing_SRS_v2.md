@@ -199,6 +199,7 @@
 | 2.257 | 2026-12-27 | §21.48 (new) **5% of the members can hide a message** (owner: “when 5% of the population of that community reports a post, it goes hidden, which can be brought back only by admin”). One new fixed rule, so the rules page has 55. Live on the private site. |
 | 2.258 | 2026-12-27 | §21.49 (new) **The writer is told when a message is hidden** (owner: “the writer should know that his post was flagged and is not visible to others. Otherwise, he will keep posting such things”). Adds to §21.48. Live on the private site. |
 | 2.259 | 2026-12-27 | §21.50 (new) **When the Admin goes silent, the members choose an Admin** (owner: submitted work without an answer for 30 days opens a vote of 7 days; each member can “either nominate himself for the vote … or cast his vote to a member who is willing”; “anyone who is having the highest vote by default becomes the admin”; the last Admin “has to contest election to reinstate his power”; “these are the things that rules should tell a member when he is starting his community … Even members should be aware of this”). Adds to §21.22, §21.36 and §21.45. Three fixed rules more, 58 now. Live on the private site. |
+| 2.260 | 2026-12-27 | §21.51 (new) **Log sheets come back, as the Admin’s own item in VGC INR, with free widgets** (owner: “Wigets are free for sure. But log sheet who actually feed the data in a widget is not free … logsheet is a sellable item that belongs to admin of the community as his personal item. It is a feature that is listed in third layer”; “there can be multiple log sheets that members will need to purchase”; the data “can be seen on widgets by the member who purchased it or by the members who are filling that data sheet”; “you can use that one [the original] and upgrade it as per what I just said”). Brings back 2.139 and 2.141 with all their options. Live on the private site. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -4278,6 +4279,63 @@ When the members’ reports hide a message, its writer is told at once: **“You
 **Not built:** an Admin who wants to hand over by choice, and someone who stands in for an Admin on a journey.
 
 **Checked** on the server with made-up communities: the clock and what stops it, an answer that comes too late, the warning, who can vote and stand, changing and taking back a vote, nobody standing, the same number of votes, the last Admin winning again, and everything that passes to a new Admin. The email was sent once to the test address of the mail provider. No real community has had such a vote yet, and no real work was waiting on that day.
+
+### 21.51 Log Sheets: the Admin’s Own Item, With Free Widgets
+
+*Added 2026-12-27 (2.260). It brings back the log sheets of the original VGC (2.139 and 2.141) with all their options, and adds widgets. In the original a member paid VGC Admin; here each community’s own Admin sells it. What is Claude’s suggestion and not yet confirmed is marked “(reading)”. Live on the private site.*
+
+**The idea (owner, 27 December 2026):** a member wants to collect something in columns and rows: hours, a habit, attendance. For that they get a **log sheet**. What the columns add up to is shown in **widgets** on the member’s Home. Not every Admin can build something of value for their members, so every Admin has this one item from the first day, ready to sell.
+
+**1. Two things, one price**
+
+| | Log sheet | Widget |
+| --- | --- | --- |
+| What it is | Columns and rows, where people write | A picture of what the rows add up to |
+| Price | What the Admin asks | **Always free**, as many as one likes (30 at most) |
+| Who has it | The member who got it | That member, and whoever writes in the sheet |
+
+- Writing in a sheet is free too. Only the one who gets the sheet pays, once.
+- A member gets **as many sheets as they need**, one for each thing they want to write down. Each one is paid for separately.
+
+**2. The Admin sells it, as their own item**
+
+- It belongs to the third layer, VGC INR, and stands on the shelf “More” of the community, and on the community’s own page.
+- The Admin asks for nothing, points, rupees or both, and can change the price or take the item off the shelf at any time. A community with points only never sees rupees.
+- What is paid goes to **the Admin personally**: the points go into their own wallet, not into the Admin’s pool.
+- The ledger gets a private row, for example: *“Vishal bought a log sheet from Wolfpack for 600 points.”*
+- The Admin makes sheets for themselves for free.
+- Rupees can’t be paid yet, as everywhere in VGC INR. If the Admin asks for both, a member can pay in points today; if only for rupees, nobody can get one until payments open.
+- Only members of the community can get one for now, because the people on a sheet are members of that community *(reading)*.
+- The price belongs to the place of the Admin: if the members choose a new Admin (21.50), sheets are sold by the new one from then on, at the same price until it is changed. Points paid before stay with the last Admin. While members are choosing an Admin, no sheet is sold *(reading)*.
+
+**3. The sheet, with all options of the original**
+
+- A name, and a few words about it. A first and a last day, at most 366 days, and the days of the week.
+- **Any time**, or **rounds** that open and close at set times. A round that nobody signed shows as missed.
+- How often one person can sign: once in each round, once a day, or as often as needed.
+- Up to six columns: a number, one choice, several choices, yes or no, words, a day, a photo or file; also a heading or a picture between them. Without a column, people only sign.
+- Who writes in it: only the member, people they add, or every member of the community.
+- Who sees it: only those on it, or every member, like the paper on the door. **A private sheet is private from the Admin who sold it too.**
+- Rows can be seen as a table with the sum of each number, day by day as in the original, and by person. Whoever got the sheet can strike a row out with a reason. It stays visible, crossed out, and no longer counts.
+- Later one can change the name, the people, who sees it and who writes in it, and close it or open it again. Days, times and columns stay as they were bought.
+- A member who has an open sheet in a community closes it before leaving *(reading)*.
+
+**4. Widgets**
+
+- Made from a column or from the signatures: a total, a goal, an average, the highest, day by day, split by a choice, how often each choice, days in a row, a calendar, rounds done and missed, how many signed, who signed how often, the latest words.
+- Today, this week (from Monday), this month, or from the start; one’s own rows or everyone’s.
+- The site suggests widgets that fit the columns, already filled with the real rows. One tap puts one on Home.
+- **Seen only by whoever got the sheet and by those who write in it.** Each has their own. Whoever got the sheet can also put one on the Home of everyone they added; if it counts “only mine”, each of them sees their own number, and each can take it off *(reading)*.
+- Someone who may no longer write in a sheet loses its widgets.
+- They stand **at the top of Home**, because this is what members look at most. Above them is only what can’t wait: a round that is open now. Whoever has none sees an example that they can tap.
+
+**5. To try before paying**
+
+- The page of the log sheet has four examples: study hours, attendance, cleaning, a habit. Each tap writes a row, and the widgets move. Any of them can be the beginning of one’s own sheet.
+
+**An example.** Wolfpack asks 600 points for a log sheet. Vishal gets one for his study hours, with the columns Subject and Hours. 600 points go from his wallet to Wolfpack’s. On Monday he writes “Maths, 2”, on Tuesday “English, 1.5”. His Home shows “3.5 of 12 hours this week”, “2 days in a row” and how much of it was Maths. Later he needs a sheet for his class of ten, and gets a second one. The ten sign for free, and each of them sees their own days on their own Home. Wolfpack sees neither the subjects nor the hours.
+
+**Checked** on the server with made-up people: price, buying once and with the same request twice, too few points, an old price, every wrong form, signing in and out of rounds, missing answers, who sees what, all kinds of widgets against the same rows, striking out, adding and removing people, closing, leaving. No real log sheet has been bought on the private site yet. The two sheets on baroda.app were not touched.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
