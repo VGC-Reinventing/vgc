@@ -204,6 +204,7 @@
 | 2.262 | 2026-12-27 | §21.52 **Five readings of the Library confirmed by the owner** (“All five are fine”): (1) the one who owns a blog gets 5 points for a like and 2 for a dislike, and all points for votes come out of the Admin’s pool; (2) when 5% of the members report a blog it is hidden, and the owner is told why, never who; (3) whoever buys a blog itself owns it, but can’t get review points for it; (4) once someone has paid to read a blog, its words can’t be changed; (5) points earned on baroda.app stay there, and so do the 48 blogs that their writers had given up. The other readings in 21.52 stay open. |
 | 2.263 | 2026-12-27 | §21.53 (new) **The Academy: the education part of the original VGC comes back under a wider name** (owner: “name it something more appropriate. Classes sound like it is for kids only whereas in this framework even professional seminars can also be accommodated. So use wide range of vocabulary”). Whoever offers something says what it is, from seminar, workshop and masterclass to class, tuition and coaching, or uses their own word; the pages then speak of a speaker, a trainer, a teacher or a coach. A **programme** is a window without a price; its **sessions** have a day, seats and a price of nothing, points, rupees or both. Points for a seat are held and go to the host 2 days after the session; if it doesn’t take place, all of them go back by themselves. **Tests** have the nine kinds of questions of the original; the maker can put up points, and people win what they score. The Admin of a community only says whether a programme or test may stand there. The old courses and tests were copied privately to their makers; nothing was published. |
 | 2.264 | 2026-12-28 | §21.54 (new) **The marketplace of the original VGC comes back, linked to communities** (owner: “bring it back. The entire framework, you can build it back. But only difference would be it will be linked to the community, and the seller needs to specify INR”). One thing or a whole shop; paid once, by subscription, by agreement or by use; things, digital and services, each with its examples. The price is nothing, points, rupees or both; points work as a discount on a price in rupees. A problem is settled by the seller from their own pocket. Neither VGC nor the Admin judges: fixed days, known in advance and the same for everyone, take the place of the decisions VGC Admin made in the original. The Admin of a community has a record of what each thing took from the discount pool. Rupees are practice until payments open; points are real. |
+| 2.265 | 2026-12-28 | §21.55 (new) **Where the money goes when points are used** (owner’s example: a thing for ₹400, 2,000 points, ₹2 off). The buyer pays ₹398; the payment service splits it between the seller and the Admin. The 2,000 points and the ₹2 leave the wallet and the discount pool together and wait in escrow, so points for ₹1 stay the same. **The Admin releases the escrow**, depending on the kind of thing and as agreed with the seller: the points go to the common pool on behalf of the buyer, the ₹2 wholly to the seller. Changes 21.54 where it differs. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -4570,6 +4571,59 @@ Per thing: how many rupees it took from the pool, how often and for how many poi
 **Left out, and why:** tokens; VGC Admin as the judge of complaints (fixed days take the place); deposits held by VGC; the invoice of VGC and the seller’s bill (they belong to the payments part).
 
 **Checked** on the server with made-up people: all ten ways of selling, every end an order can have, several things in one purchase, points and practice, and rupees that really move in a made-up community. The sums were right to the paisa. All pages were looked at on a phone, some also on a computer, with made-up data. No real person has sold or bought anything yet.
+
+### 21.55 Where the Money Goes When Points Are Used
+
+*Added 2026-12-28 (2.265). The owner’s own example. Where this differs from 21.54, this section holds. What is Claude’s suggestion and not yet confirmed is marked “(reading)”. Live on the private site.*
+
+**The example**
+
+| At the start | |
+| --- | --- |
+| Rupees in the discount pool of the community | ₹100 |
+| Points that count: the wallets of all members, the Admin’s own wallet among them, and the common pool; not the Admin’s pool (the 30%) | 1,00,000 |
+| Points of the buyer | 2,200 |
+| Price | ₹400 |
+
+1. The buyer sees ₹400 and writes at checkout how many points to use: 2,000. 2,000 × ₹100 ÷ 1,00,000 = **₹2 off**. The buyer pays **₹398** by UPI.
+2. The payment service (such as Cashfree) handles the ₹398: it splits them between the seller and the Admin and takes its own fee.
+3. At the same time the system moves 2,000 points out of the buyer’s wallet and ₹2 out of the discount pool into **escrow**.
+4. **The Admin releases the escrow,** depending on the kind of marketplace and the understanding with the seller. Then the 2,000 points go to the common pool on behalf of the buyer, and the ₹2 go to the seller.
+
+| | Before | Paid | Released |
+| --- | --- | --- | --- |
+| The buyer’s points | 2,200 | 200 | 200 |
+| Escrow | 0 | 2,000 points and ₹2 | 0 |
+| Discount pool | ₹100 | ₹98 | ₹98 |
+| Points that count | 1,00,000 | 98,000 | 1,00,000 |
+| **Points for ₹1** | **1,000** | **1,000** | **1,020.4** |
+| The seller, with 80% | 0 | ₹318.40 | ₹320.40 |
+| The Admin, with 20% | 0 | ₹79.60 | ₹79.60 |
+
+**What this changes in 21.54**
+
+- **The rate doesn’t move while a discount waits.** Before, the rupees left at once and the points still counted. Now both leave together. After the release the points count again in the common pool and the rupees are gone, so ₹1 takes a few more points from then on.
+- **The split is of what the buyer pays,** ₹398 and not ₹400. The discount goes wholly to the seller.
+- **The Admin releases, not the clock.** The Admin sees what waits: the thing, the seller, how the order stands, the points and the rupees; not who bought it. The seller and the buyer see on the order whether it waits or was released, and the seller gets a notice.
+- **Several things in one purchase have the same rate,** because each one takes its points and its rupees out together.
+- **Rupees the buyer pays are not held by VGC.** They are split when they are paid *(reading: in the example only the points and the ₹2 wait)*. The fixed days of 21.54 stay: until they are over the buyer can say that something is wrong, and the seller gives the whole price back from their own pocket.
+- A **price in points** is as before: the points wait until the thing has come and then go to the maker by themselves. The Admin has no part in it.
+
+**When something goes back**
+
+- Everything returns the way it came: ₹398 to the buyer, 2,000 points to the buyer, ₹2 to the discount pool.
+- This also holds when the Admin had released already *(reading)*: the points come out of the common pool again, and the seller gives back the ₹2 too. So the seller always answers for the whole ₹400 (21.43).
+- The Admin can’t release before the seller has said yes to the order, or while the buyer says that something is wrong *(reading)*. The Admin decides when the discount is released, and still has no part in a problem between buyer and seller (21.42).
+
+**Open**
+
+- What happens when the Admin forgets to release.
+- From whose part the payment service’s fee is taken: the seller’s, the Admin’s or both. It is needed when payments are built.
+- How the ₹2 reach the seller in real money: they never pass through the payment of this buyer.
+
+**On the site:** “Where does the money go?” on the page with the fixed days shows this example in three steps, with a slider for the points. “Release a discount” stands on the Admin’s page of the discount pool.
+
+**Checked** on the server with made-up people and exactly these numbers, with rupees that really move there and as practice: before, paid, released, back before and after the release, only a part delivered before and after the release, two things in one purchase, and that nobody but the Admin can release.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
