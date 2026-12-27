@@ -205,6 +205,7 @@
 | 2.263 | 2026-12-27 | §21.53 (new) **The Academy: the education part of the original VGC comes back under a wider name** (owner: “name it something more appropriate. Classes sound like it is for kids only whereas in this framework even professional seminars can also be accommodated. So use wide range of vocabulary”). Whoever offers something says what it is, from seminar, workshop and masterclass to class, tuition and coaching, or uses their own word; the pages then speak of a speaker, a trainer, a teacher or a coach. A **programme** is a window without a price; its **sessions** have a day, seats and a price of nothing, points, rupees or both. Points for a seat are held and go to the host 2 days after the session; if it doesn’t take place, all of them go back by themselves. **Tests** have the nine kinds of questions of the original; the maker can put up points, and people win what they score. The Admin of a community only says whether a programme or test may stand there. The old courses and tests were copied privately to their makers; nothing was published. |
 | 2.264 | 2026-12-28 | §21.54 (new) **The marketplace of the original VGC comes back, linked to communities** (owner: “bring it back. The entire framework, you can build it back. But only difference would be it will be linked to the community, and the seller needs to specify INR”). One thing or a whole shop; paid once, by subscription, by agreement or by use; things, digital and services, each with its examples. The price is nothing, points, rupees or both; points work as a discount on a price in rupees. A problem is settled by the seller from their own pocket. Neither VGC nor the Admin judges: fixed days, known in advance and the same for everyone, take the place of the decisions VGC Admin made in the original. The Admin of a community has a record of what each thing took from the discount pool. Rupees are practice until payments open; points are real. |
 | 2.265 | 2026-12-28 | §21.55 (new) **Where the money goes when points are used** (owner’s example: a thing for ₹400, 2,000 points, ₹2 off). The buyer pays ₹398; the payment service splits it between the seller and the Admin. The 2,000 points and the ₹2 leave the wallet and the discount pool together and wait in escrow, so points for ₹1 stay the same. **The Admin releases the escrow**, depending on the kind of thing and as agreed with the seller: the points go to the common pool on behalf of the buyer, the ₹2 wholly to the seller. Changes 21.54 where it differs. |
+| 2.266 | 2026-12-28 | §21.56 (new) **The Admin sends the discount, the seller confirms it** (owner: a release “can’t happen on its own as admin of the community actually need to sent money to the seller. If it is marked, that money never reaches the seller”). When an order is settled, so the buyer has what they paid for and has no problem with it, the Admin sends the rupees of the discount to the seller by UPI or in cash and says so. **Only when the seller says “I got it” is it released** and do the points go to the common pool. “It did not arrive” gives it back to the Admin. After 7 days the Admin is reminded and the seller sees that it is late; nothing is ever marked as paid by itself. Several discounts of one seller go in one payment. Replaces the Release button of 2.265. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -4624,6 +4625,52 @@ Per thing: how many rupees it took from the pool, how often and for how many poi
 **On the site:** “Where does the money go?” on the page with the fixed days shows this example in three steps, with a slider for the points. “Release a discount” stands on the Admin’s page of the discount pool.
 
 **Checked** on the server with made-up people and exactly these numbers, with rupees that really move there and as practice: before, paid, released, back before and after the release, only a part delivered before and after the release, two things in one purchase, and that nobody but the Admin can release.
+
+### 21.56 The Admin Sends the Discount, the Seller Confirms It
+
+*Added 2026-12-28 (2.266). It replaces how the escrow is released in 21.55; the numbers and the split there stay as they are. What is Claude’s suggestion and not yet confirmed is marked “(reading)”. Live on the private site.*
+
+**Why.** The ₹2 of a discount are not a part of what the buyer pays, so the payment service can’t give them to the seller. The Admin has to send them. A button that only marks them as released moves no money. An automatic release after 7 days was discussed and **rejected by the owner** for the same reason.
+
+**The rule,** taken from the student fee book of the original (20.1): *the person who receives the money is the one who confirms that it arrived.*
+
+**The steps, with the example of 21.55**
+
+1. The buyer has the cake and has no problem with it: the order is settled. The Admin sees “Send ₹2 to Sneha”, with the seller’s UPI ID.
+2. The Admin sends the ₹2 with their own UPI app, or gives them in cash, writes down the reference number of the payment, and presses “I have sent it”. **Nothing is released yet.** The points and the ₹2 stay in escrow, and the rate stays.
+3. The seller looks in their account and presses “I got it”.
+4. Only now the 2,000 points go to the common pool on behalf of the buyer. It is final.
+
+| | What the Admin sees | What the seller sees | Escrow |
+| --- | --- | --- | --- |
+| The order still runs | Not to send yet | When the order is settled, the Admin sends it | 2,000 points and ₹2 |
+| Settled | Send ₹2 to Sneha, by the seventh day | The Admin sends it by that day | the same |
+| “I have sent it” | Until Sneha says that it came | Did ₹2 arrive? | the same |
+| “It did not arrive” | It did not arrive, with the reference: send it again | The Admin has to send it again | the same |
+| “I got it” | It came | You got the ₹2 | empty |
+
+**Details**
+
+- **Before an order is settled nothing can be sent.** So when an order goes back, no discount is on its way: the points return to the buyer and the rupees to the pool. The case “it goes back after the release” of 21.55 can’t happen any more.
+- **7 days.** They begin when the order is settled. After them the Admin has a reminder on Home, on the community and on the page of the discount pool, and the seller sees that it is late. Nothing is marked as paid by itself, and nobody is punished *(reading)*.
+- **Several discounts in one payment.** Everything one seller has to get in one community is one sum. The sum must be the one the page showed; when something has changed in between, the Admin sees the new sum first.
+- **The reference number** is needed for UPI and not for cash *(reading)*. The seller finds the payment by it.
+- **The seller’s UPI ID.** The seller gives it for this. Only an Admin who owes them a discount sees it. Without one, the seller is asked for it, and the Admin can pay in cash.
+- **A mistake.** The Admin can take back “I have sent it” as long as the seller has not answered.
+- **When the Admin is the seller** there is nobody to send it to. The Admin releases it with one button *(reading)*.
+- **Private.** The payment is between the Admin and the seller. The buyer sees only whether their points still wait or are in the common pool. The Admin doesn’t see who bought it.
+- **VGC doesn’t touch this money.** It goes from the Admin to the seller. VGC keeps the record: how much, when, how, the reference, and the answer.
+- **Practice orders** go through the same steps, and the page says that no money is to be sent.
+
+**On the site.** For the Admin: “Send it to the seller”, “You have sent it”, “Not to send yet” and “It came” on the page of the discount pool, with a button that opens the UPI app with the seller and the sum filled in, the UPI ID to copy, and a QR code. For the seller: the question on Home, on the page with all orders and on the order itself. “Where does the money go?” has four steps now: before, Ravi pays, the Admin sends, it arrived.
+
+**Open**
+
+- What happens when an Admin does not send it for weeks. Until now the seller sees that it is late, and that is all.
+- What happens when the seller never answers. The points then stay in escrow.
+- From whose part the payment service’s fee is taken (as in 21.55).
+
+**Checked** on the server with made-up people, with rupees that really move there and as practice: too early, the wrong sum, the wrong person, no reference, sent twice, did not arrive, sent again, taken back by the Admin, cash, two orders in one payment, late, a problem, everything back, only a part delivered, and what the Admin sells themselves. The sums of points and rupees are right at every step.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
