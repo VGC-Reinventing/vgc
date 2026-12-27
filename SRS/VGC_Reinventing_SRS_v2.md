@@ -200,6 +200,7 @@
 | 2.258 | 2026-12-27 | §21.49 (new) **The writer is told when a message is hidden** (owner: “the writer should know that his post was flagged and is not visible to others. Otherwise, he will keep posting such things”). Adds to §21.48. Live on the private site. |
 | 2.259 | 2026-12-27 | §21.50 (new) **When the Admin goes silent, the members choose an Admin** (owner: submitted work without an answer for 30 days opens a vote of 7 days; each member can “either nominate himself for the vote … or cast his vote to a member who is willing”; “anyone who is having the highest vote by default becomes the admin”; the last Admin “has to contest election to reinstate his power”; “these are the things that rules should tell a member when he is starting his community … Even members should be aware of this”). Adds to §21.22, §21.36 and §21.45. Three fixed rules more, 58 now. Live on the private site. |
 | 2.260 | 2026-12-27 | §21.51 (new) **Log sheets come back, as the Admin’s own item in VGC INR, with free widgets** (owner: “Wigets are free for sure. But log sheet who actually feed the data in a widget is not free … logsheet is a sellable item that belongs to admin of the community as his personal item. It is a feature that is listed in third layer”; “there can be multiple log sheets that members will need to purchase”; the data “can be seen on widgets by the member who purchased it or by the members who are filling that data sheet”; “you can use that one [the original] and upgrade it as per what I just said”). Brings back 2.139 and 2.141 with all their options. Live on the private site. |
+| 2.261 | 2026-12-27 | §21.52 (new) **The Library and the blogs of the original VGC come back** (owner: “bring them here, but don’t publish them. Let the owners eventually decide”; “the review committee will give points to the blog”; “he can specify both, how many points he wants or how many rupees”; “likes and dislikes both give 10 points … admin of the community can change it … put it as 0”). 186 blogs of baroda.app are copied, private to their owners. Library with shelves, volumes, comments, saving, reports, reading for points, selling a blog itself. Old prices in tokens are suggested in rupees. Also: the four readings of 21.51 are **confirmed by the owner** (“All four are fine”): only members can get a log sheet; after an election the new Admin sells them; a widget can be put on the Home of people one added; open sheets are closed before leaving. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -4336,6 +4337,79 @@ When the members’ reports hide a message, its writer is told at once: **“You
 **An example.** Wolfpack asks 600 points for a log sheet. Vishal gets one for his study hours, with the columns Subject and Hours. 600 points go from his wallet to Wolfpack’s. On Monday he writes “Maths, 2”, on Tuesday “English, 1.5”. His Home shows “3.5 of 12 hours this week”, “2 days in a row” and how much of it was Maths. Later he needs a sheet for his class of ten, and gets a second one. The ten sign for free, and each of them sees their own days on their own Home. Wolfpack sees neither the subjects nor the hours.
 
 **Checked** on the server with made-up people: price, buying once and with the same request twice, too few points, an old price, every wrong form, signing in and out of rounds, missing answers, who sees what, all kinds of widgets against the same rows, striking out, adding and removing people, closing, leaving. No real log sheet has been bought on the private site yet. The two sheets on baroda.app were not touched.
+
+### 21.52 The Library: Blogs, Likes, Volumes
+
+*Added 2026-12-27 (2.261). It brings back the Library and the blogs of the original VGC (2.106, 2.107, 2.140 and the parts before them) with their options, in the new framework of communities. What is Claude’s suggestion and not yet confirmed is marked “(reading)”. Live on the private site.*
+
+**The idea (owner, 27 December 2026):** the whole framework of the blogs comes here, with the blogs and what belongs to them. Nothing is published by the move. Each owner decides about each blog: a review for points, a place in the Library, both, or neither.
+
+**1. The old blogs**
+
+- 186 blogs of baroda.app were copied with their titles, words, pictures, shelves, tags, likes, dislikes, comments and readers. **Only the owner sees them.** The originals on baroda.app stay as they are.
+- Each one shows what it was there: published, a draft or taken down, the points it got there, and what it cost in tokens. Points got there stay there; none came along.
+- The 48 blogs that their writers had abandoned stay behind *(reading)*.
+- A blog that was sold on baroda.app still says who wrote it and who owns it.
+
+**2. Writing a blog**
+
+- A blog needs a title and words, nothing else. Unsaved words are kept on the phone until they are saved.
+- “Saved” is not “published”. A new blog is private, as the old ones.
+
+**3. A review gives the points**
+
+- A blog is sent to a community like any other work (21.36). Its **review committee** decides the time, and so the points. An Admin alone gives nothing.
+- The writer can also say how long a blog like this *should* take, as in the original. The committee sees that, the time it did take, and the points it already got on baroda.app *(reading)*.
+- Only the one who wrote a blog gets points for it. Whoever bought it can’t send it to a review *(reading)*.
+
+**4. A place in the Library**
+
+- The owner chooses the main shelf and the sub-shelf, and if they like a sector, tags and a line about it. Comments can be open or closed. All of it can be changed at any time.
+- Then the communities, and what they want for it: **nothing, points, rupees or both** (21.43). The Admin of each community is asked, as for everything in VGC INR (21.41).
+- Blogs that cost tokens in the original now cost **rupees**. One token was ₹10, so 5 tokens are suggested as ₹50; the owner can change it.
+- Whoever hasn’t paid reads the beginning. Paying with points opens all of it at once and for good, and every point goes to the owner. The ledger row is private to the two. Rupees can’t be paid yet, as everywhere in VGC INR.
+- Whoever paid keeps reading, even when the blog leaves the shelf. After the first sale its words can’t be changed and it can’t be thrown away *(reading)*.
+- Each community has its own Library; all of them together stand in one place, with shelves, new ones, the most read, an index of authors and tags, and a search. A community with points only is a place of its own, without rupees.
+
+**5. Likes and dislikes give points**
+
+| First answer of a member | The reader gets | The blog’s owner gets |
+| --- | --- | --- |
+| Like | **10** | 5 |
+| Dislike | **10** | 2 |
+
+- The reader’s 10 and 10 are the owner’s decision. The 5 and 2 for the one who owns the blog are the numbers that the program of the original used *(reading)*.
+- **Each Admin can change all four numbers for their community, and 0 switches one off.** They are shown on the community’s page and before one joins a private one, and every change is written down there.
+- The points come out of the **Admin’s pool**, so every member can read the rows. If the pool has too few, the answer still counts and nobody gets points *(reading)*.
+- Once for each reader and blog. Changing one’s mind is allowed and gives nothing new.
+- Only members who can read the whole blog can answer, and never on their own. If the Admin answers, the owner gets their part, but the Admin gets none, because the pool is the Admin’s *(reading)*.
+
+**6. Comments, saving, reports**
+
+- Members comment, and take back their own comments. Everyone can save a blog for later.
+- Members can report a blog: spam, offensive, misleading, copied, or something else in their own words. The rule of the chats counts here too (21.48): when **5% of the members** report it, it is hidden in that community by itself, and only the Admin can show it again. The owner is told, and reads why, but never who said it *(reading: the same 5% for blogs)*.
+
+**7. Volumes**
+
+- A volume is a book made of one’s own blogs, with a cover, an order and one price. Whoever buys it also reads the chapters that come later.
+- A blog must stand in the Library before it can be a chapter, and is in one volume at most. After the first sale the price stays and no chapter is taken out; more can be added.
+- Volumes are not reviewed; their blogs are, one by one *(reading)*.
+
+**8. Selling the blog itself**
+
+- Not the right to read it, but the blog. Its owner offers it to a member, or a member asks for it, inside a community both are in. Nothing is paid until the other one says yes. For now with points; rupees when payments open.
+- Then it comes off all shelves, and the new owner decides what happens with it. The writer stays named and keeps the points they earned with it.
+- Not while a community reviews it, and not while it is a chapter.
+
+**9. What the owner hears**
+
+- A new comment, a sale, an offer, an answer, hidden or shown again: under “New” in “Your blogs”, and as a number on Home.
+
+**An example.** Vishal opens an old blog that cost 5 tokens. He sends it to Kosmo Unlimited, and the committee says it is worth 1 hour: 12,000 points. Then he puts it in the Library there for ₹50 or 600 points. Sneha pays 600 points; they go to Vishal, and she reads all of it. She likes it: 10 points for her and 5 for him, from Wolfpack’s pool. Wolfpack thinks likes shouldn’t give points and sets them to 0. From then on people can still like a blog, but nobody gets points for it.
+
+**Left out, and why:** tickets for more reviews (nobody waits in a queue any more); giving a blog up to VGC Admin (one takes it off the shelf or throws it away); blogs inside courses and sessions (they come with the classes); pages for people without an account (the site is private; a link can be copied).
+
+**Checked** on the server with made-up people: writing, shelves, both kinds of price, votes with a full and an almost empty pool, switching them off, comments, reports up to 5% and back, buying once and with the same request twice, an old price, volumes and their chapters, selling, leaving. All 186 copies were compared with their originals: the same words, and none of them published. No real blog has been put in the Library, reviewed or bought there yet.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
