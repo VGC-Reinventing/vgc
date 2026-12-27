@@ -202,6 +202,7 @@
 | 2.260 | 2026-12-27 | §21.51 (new) **Log sheets come back, as the Admin’s own item in VGC INR, with free widgets** (owner: “Wigets are free for sure. But log sheet who actually feed the data in a widget is not free … logsheet is a sellable item that belongs to admin of the community as his personal item. It is a feature that is listed in third layer”; “there can be multiple log sheets that members will need to purchase”; the data “can be seen on widgets by the member who purchased it or by the members who are filling that data sheet”; “you can use that one [the original] and upgrade it as per what I just said”). Brings back 2.139 and 2.141 with all their options. Live on the private site. |
 | 2.261 | 2026-12-27 | §21.52 (new) **The Library and the blogs of the original VGC come back** (owner: “bring them here, but don’t publish them. Let the owners eventually decide”; “the review committee will give points to the blog”; “he can specify both, how many points he wants or how many rupees”; “likes and dislikes both give 10 points … admin of the community can change it … put it as 0”). 186 blogs of baroda.app are copied, private to their owners. Library with shelves, volumes, comments, saving, reports, reading for points, selling a blog itself. Old prices in tokens are suggested in rupees. Also: the four readings of 21.51 are **confirmed by the owner** (“All four are fine”): only members can get a log sheet; after an election the new Admin sells them; a widget can be put on the Home of people one added; open sheets are closed before leaving. |
 | 2.262 | 2026-12-27 | §21.52 **Five readings of the Library confirmed by the owner** (“All five are fine”): (1) the one who owns a blog gets 5 points for a like and 2 for a dislike, and all points for votes come out of the Admin’s pool; (2) when 5% of the members report a blog it is hidden, and the owner is told why, never who; (3) whoever buys a blog itself owns it, but can’t get review points for it; (4) once someone has paid to read a blog, its words can’t be changed; (5) points earned on baroda.app stay there, and so do the 48 blogs that their writers had given up. The other readings in 21.52 stay open. |
+| 2.263 | 2026-12-27 | §21.53 (new) **The Academy: the education part of the original VGC comes back under a wider name** (owner: “name it something more appropriate. Classes sound like it is for kids only whereas in this framework even professional seminars can also be accommodated. So use wide range of vocabulary”). Whoever offers something says what it is, from seminar, workshop and masterclass to class, tuition and coaching, or uses their own word; the pages then speak of a speaker, a trainer, a teacher or a coach. A **programme** is a window without a price; its **sessions** have a day, seats and a price of nothing, points, rupees or both. Points for a seat are held and go to the host 2 days after the session; if it doesn’t take place, all of them go back by themselves. **Tests** have the nine kinds of questions of the original; the maker can put up points, and people win what they score. The Admin of a community only says whether a programme or test may stand there. The old courses and tests were copied privately to their makers; nothing was published. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -4411,6 +4412,85 @@ When the members’ reports hide a message, its writer is told at once: **“You
 **Left out, and why:** tickets for more reviews (nobody waits in a queue any more); giving a blog up to VGC Admin (one takes it off the shelf or throws it away); blogs inside courses and sessions (they come with the classes); pages for people without an account (the site is private; a link can be copied).
 
 **Checked** on the server with made-up people: writing, shelves, both kinds of price, votes with a full and an almost empty pool, switching them off, comments, reports up to 5% and back, buying once and with the same request twice, an old price, volumes and their chapters, selling, leaving. All 186 copies were compared with their originals: the same words, and none of them published. No real blog has been put in the Library, reviewed or bought there yet.
+
+### 21.53 The Academy: Seminars, Workshops, Courses, Coaching and Tests
+
+*Added 2026-12-27 (2.263). It brings back the education part of the original VGC (section 12 and its later changes, 2.72 to 2.100) in the new framework of communities. What is Claude’s suggestion and not yet confirmed is marked “(reading)”. Live on the private site.*
+
+**The idea (owner, 27 December 2026):** build it as proposed, but not under the name “classes”, which sounds as if it were for children only. Professional seminars belong here too, so the words must be wide.
+
+**1. The names**
+
+- The whole part is called **the Academy** *(reading)*, beside the Library and the Market.
+- Whoever offers something picks what it is, or writes their own word:
+
+| Family | What it can be |
+| --- | --- |
+| Listen and discuss | seminar, webinar, lecture, talk, panel discussion, conference, meetup |
+| Learn by doing | workshop, masterclass, training, bootcamp, demonstration |
+| Step by step | course, class, tuition, exam preparation, certificate programme |
+| One to one, or a few | coaching, mentoring, consultation, study circle |
+| Tests | quiz, test, exam, assessment, practice paper, certification test, challenge, skill check |
+
+- The pages use the words that go with it: a seminar has a speaker and attendees, a workshop a facilitator and participants, a class a teacher and students, coaching a coach and clients. Where one word must fit all, it is **host**, **participant** and **session**.
+
+**2. A programme is a window; its sessions are what people book**
+
+- A programme has a name, what people take home, more about it, pictures, a shelf and tags. It has **no price**.
+- The **Admin of each community** is asked once whether it may stand there (21.41). The Admin doesn’t judge what is taught, and has no part in what happens between host and participants. After that the host adds dates freely.
+- A **session** has its day and time, a place (online, in person or both), a number of seats and its own price: **nothing, points, rupees or both**. Rupees can’t be paid yet, as everywhere in VGC INR.
+- The host’s own blogs and tests can come with a seat, and are then free for whoever has one.
+- Once a date is there, its day, place, seats and price stay as they are, because people book exactly this. What it covers can be changed until it starts. The host can always cancel, and must say why.
+- Followers of a host hear of every new date.
+
+**3. A seat and its points**
+
+- The host chooses: seats go to whoever is first, or the host says yes to each. Then the host answers **within 24 hours**; if not, the points go back.
+- The points of a seat are **held**: nobody can spend them. They go to the host **2 days after** the session, all of them.
+- They go back by themselves, without anyone deciding, when:
+  - the host says no or doesn’t answer in 24 hours,
+  - the host cancels,
+  - the host never starts it before its planned end,
+  - within the 2 days **more than half** of the people with a seat say that it did not take place *(reading)*. Someone who showed their code at the door can’t say that.
+- Someone who can’t come, or wasn’t happy, asks the host for the points back. The host may give them back, for one person or for all. Nobody else decides.
+- Members of its communities pay with points. A free seat is open to everyone who can see it.
+
+**4. The day itself**
+
+- The host starts it, at the earliest one hour before. Whoever has a seat can open the link from one hour before; opening it counts as being there.
+- In person, each seat has a code of 4 numbers to show at the door. The host can also tick people off in the list.
+- It ends when the host ends it, or 4 hours after its planned end.
+- For people with a seat: what to bring, links and slides, updates and homework from the host, and questions with the host’s answers.
+- Afterwards participants give the host stars and words, and the host gives each participant stars. Stars give no points.
+
+**5. Tests**
+
+- The nine kinds of questions of the original: one right option, several right options, true or false, exact words, a number, gaps, matching, order, and a written answer. Pictures, model answers and explanations as before.
+- The maker says how many minutes there are, when it opens and when the answers come out, or leaves it open at any time.
+- **Marks only**, or **points to win**. For points, the maker puts them up from their own wallet: the points of the test times the number of people who can win. Everyone wins what they score, rounded down. **What a person doesn’t win goes back to the maker at once**, and places nobody used go back when the test is taken off.
+- A test can cost something too. That price is held until the person begins.
+- Everyone takes a test **once**. What is written is kept while writing, and handed in by itself when the time is over.
+- The maker marks written answers. What isn’t marked **3 days** after the answers come out counts as right *(reading)*, so nobody waits for ever.
+- When the answers are out, everyone who took it sees the best, with ranks. Someone who takes it later can still win points, but has no rank.
+- The maker can open another round, once all papers of the last one are marked. Once someone has taken it, the questions stay; a copy can be changed.
+
+**6. What it shares with the rest**
+
+- A programme or a test can also be sent to a committee for review (21.36), and earns points for the work of making it.
+- Members can save, follow and report. The 5% rule counts here too *(reading)*.
+- What waits for someone stands on Home, in “Your work” and in the Academy: a session that is on or starts soon, seats to answer, papers to mark, stars to give.
+- Each community has its own Academy; all of them together stand in one place. A community with points only is a place of its own, without rupees.
+
+**7. The old courses and tests**
+
+- 7 courses and 9 tests of baroda.app were copied to the people who made them. **Only they see them.** Cancelled ones stay behind *(reading)*. No student’s name, seat, paper or mark was copied, and no points came along.
+- An old course shows the sessions it had, and each can be used again with a new date.
+
+**An example.** Sneha offers a seminar, “Tax for shop owners”, in Kosmo Unlimited, with 12 seats for 600 points each. Vishal takes a seat: 600 of his points are held. The seminar takes place on Monday; on Wednesday the 600 points are Sneha’s. If she cancels, or simply never starts it, he has his 600 points back without asking anyone. She adds a skill check worth 100 points for up to 10 people, and puts up 1,000 points. Vishal gets 82: these 82 points are his, and 18 go back to Sneha.
+
+**Left out, and why:** tokens and the share of VGC; the approval of each course by VGC Admin and their decision about complaints (fixed rules take their place); a price for a whole course (the owner took it away in 2.93); a picture code to scan at the door (4 numbers do the same); pages for people without an account (the site is private).
+
+**Checked** on the server with made-up people: every way a seat can end, more than half and exactly half saying it did not take place, codes, stars both ways, all nine kinds of questions, papers on time and late, unmarked answers after 3 days, a second round, one test in two communities, a paid test, tests and blogs that come with a seat, leaving a community. The points added up every time. All pages were looked at on a small phone, a phone and a computer with made-up data. No real person has offered, booked or taken anything yet.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
