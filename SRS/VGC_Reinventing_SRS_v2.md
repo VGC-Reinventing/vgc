@@ -203,6 +203,7 @@
 | 2.261 | 2026-12-27 | §21.52 (new) **The Library and the blogs of the original VGC come back** (owner: “bring them here, but don’t publish them. Let the owners eventually decide”; “the review committee will give points to the blog”; “he can specify both, how many points he wants or how many rupees”; “likes and dislikes both give 10 points … admin of the community can change it … put it as 0”). 186 blogs of baroda.app are copied, private to their owners. Library with shelves, volumes, comments, saving, reports, reading for points, selling a blog itself. Old prices in tokens are suggested in rupees. Also: the four readings of 21.51 are **confirmed by the owner** (“All four are fine”): only members can get a log sheet; after an election the new Admin sells them; a widget can be put on the Home of people one added; open sheets are closed before leaving. |
 | 2.262 | 2026-12-27 | §21.52 **Five readings of the Library confirmed by the owner** (“All five are fine”): (1) the one who owns a blog gets 5 points for a like and 2 for a dislike, and all points for votes come out of the Admin’s pool; (2) when 5% of the members report a blog it is hidden, and the owner is told why, never who; (3) whoever buys a blog itself owns it, but can’t get review points for it; (4) once someone has paid to read a blog, its words can’t be changed; (5) points earned on baroda.app stay there, and so do the 48 blogs that their writers had given up. The other readings in 21.52 stay open. |
 | 2.263 | 2026-12-27 | §21.53 (new) **The Academy: the education part of the original VGC comes back under a wider name** (owner: “name it something more appropriate. Classes sound like it is for kids only whereas in this framework even professional seminars can also be accommodated. So use wide range of vocabulary”). Whoever offers something says what it is, from seminar, workshop and masterclass to class, tuition and coaching, or uses their own word; the pages then speak of a speaker, a trainer, a teacher or a coach. A **programme** is a window without a price; its **sessions** have a day, seats and a price of nothing, points, rupees or both. Points for a seat are held and go to the host 2 days after the session; if it doesn’t take place, all of them go back by themselves. **Tests** have the nine kinds of questions of the original; the maker can put up points, and people win what they score. The Admin of a community only says whether a programme or test may stand there. The old courses and tests were copied privately to their makers; nothing was published. |
+| 2.264 | 2026-12-28 | §21.54 (new) **The marketplace of the original VGC comes back, linked to communities** (owner: “bring it back. The entire framework, you can build it back. But only difference would be it will be linked to the community, and the seller needs to specify INR”). One thing or a whole shop; paid once, by subscription, by agreement or by use; things, digital and services, each with its examples. The price is nothing, points, rupees or both; points work as a discount on a price in rupees. A problem is settled by the seller from their own pocket. Neither VGC nor the Admin judges: fixed days, known in advance and the same for everyone, take the place of the decisions VGC Admin made in the original. The Admin of a community has a record of what each thing took from the discount pool. Rupees are practice until payments open; points are real. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -4491,6 +4492,84 @@ When the members’ reports hide a message, its writer is told at once: **“You
 **Left out, and why:** tokens and the share of VGC; the approval of each course by VGC Admin and their decision about complaints (fixed rules take their place); a price for a whole course (the owner took it away in 2.93); a picture code to scan at the door (4 numbers do the same); pages for people without an account (the site is private).
 
 **Checked** on the server with made-up people: every way a seat can end, more than half and exactly half saying it did not take place, codes, stars both ways, all nine kinds of questions, papers on time and late, unmarked answers after 3 days, a second round, one test in two communities, a paid test, tests and blogs that come with a seat, leaving a community. The points added up every time. All pages were looked at on a small phone, a phone and a computer with made-up data. No real person has offered, booked or taken anything yet.
+
+### 21.54 The Marketplace: One Thing or a Shop, Four Ways to Pay, Fixed Days
+
+*Added 2026-12-28 (2.264). It brings back the marketplace of the original VGC (section 6 and its later changes) in the new framework of communities. What is Claude’s suggestion and not yet confirmed is marked “(reading)”. Live on the private site.*
+
+**What the owner decided (28 December 2026)**
+
+- The entire framework of the original comes back. The differences: it belongs to a community; the seller names the price in rupees; the buyer pays through Cashfree, which splits the money as the seller and the Admin agreed.
+- A problem with a thing or a service is between buyer and seller. The seller settles it from their own pocket. VGC takes a share of the sale and gives a discount through points, nothing more.
+- Who has no points pays the full price.
+- Whatever anyone sells, also the Admin as a member: nothing, points, rupees or both. Only contracts are in points alone (0 is allowed), never in rupees.
+- Nobody but buyer and seller holds a deposit.
+
+**1. What can be sold**
+
+| How it is paid | What it can be | Examples |
+| --- | --- | --- |
+| Once | a thing to keep, a thing to borrow, a digital thing, access for always, a job, a pass, a ticket | birthday cake, camera for 3 days, exam notes as a PDF, AC repair, 7-day gym trial, day trek |
+| Subscription | it comes again and again; each period is paid ahead | milk every morning, daily car wash |
+| Agreement | a signed paper for a fixed time, with a payment on every date | shop or home for 11 months, car on lease |
+| By use | a pack of uses, or each use by itself | 10 dance classes, computer by the hour |
+
+- Someone sells **one thing**, or opens **a shop** with its own name, front, logo, opening hours and sections. In a shop everything is paid in the same way.
+- The form goes step by step, shows examples at every step and keeps a draft. At the end the seller sees it as a buyer will.
+- The Admin of each community is asked once, for the thing or for the whole shop, as everywhere in VGC INR (21.41). What is added to a shop later stands where the shop stands, with the share agreed for the shop *(reading)*.
+- The seller writes the questions a buyer must answer (an address, a size). Only the seller reads the answers.
+
+**2. Paying**
+
+- Rupees: everyone can buy at the full price. Members can use points as a discount (21.29, 21.39). The rupees taken off come from the Admin’s pool; the points used go to the common pool once the seller is paid.
+- Points: only members. All of them go to the maker.
+- Several things of one seller can go into one cart. The discount of each is worked out from what the ones before it left in the pool.
+- If the discount became smaller since the buyer looked, the order isn’t taken quietly: the buyer is told and looks again.
+- **Until payments open, an order in rupees is practice**: every step can be tried, but no rupees and no points move, nothing leaves the pool and no stock goes down. The pages say so. Orders in points are real.
+
+**3. The fixed days** *(reading)*
+
+The owner’s rule (28 December): “We need to design the system with rules, and the entire thing will work as per the rule, predefined rule.” These are the days:
+
+| What | How long | If nothing happens |
+| --- | --- | --- |
+| The seller says yes, and by which day it comes | 7 days, or until the day it must come if that is sooner | everything goes back to the buyer |
+| It comes | 30 days at most, as the seller promised | the buyer can cancel at once; 7 days after the last day it goes back by itself |
+| The buyer looks at it | 3 days after it came | the seller is paid |
+| Something is wrong: the seller answers | 3 days | everything goes back to the buyer |
+| The seller puts it right | once, within 7 days | the buyer can say it is still wrong; then only the whole price is left |
+| A thing must go back first | 7 days to send it, 7 days for the seller to say it came | not sent: the seller is paid; not answered: the buyer has the money back |
+
+- There is **no “I refuse” button** for the seller. They put it right, or give back the whole price, also the part the Admin got.
+- Nobody judges. So that this isn’t misused, each side sees the other’s record: how often they sold or bought well, and how often money went back.
+- Until everything is over, what was paid waits. A payment in rupees waits 45 days at most.
+
+**4. What comes again and again** *(reading, except where the owner said it)*
+
+- **Subscription:** the next payment shows 3 days before. Not paid 7 days after it is due, it ends. Either side can stop it, and what is paid runs to its end. The seller is paid 3 days after each period. Groups with a fixed number of places meet with a code of 4 numbers.
+- **Agreement:** the seller adds the paper, both sign, then the first payment is due. A payment may be late by 1 day (weekly), 2 days (every two weeks) or 7 days (monthly). It ends earlier only if both want it. The deposit goes from hand to hand; VGC only shows what both marked. Both can keep photos from the beginning and the end.
+- **By use:** a pack has a code the buyer says when they use it. A use written down without the code can be struck out by the buyer within 3 days. Where each use is paid by itself, the seller writes it down, the buyer pays, and it starts.
+
+**5. Around it**
+
+- Every order has its own page: where it is, what comes next and until when, what both agreed on, all payments. What was agreed stays as it was, also if the seller changes the thing later.
+- Buyer and seller write to each other there. Nobody else can read it.
+- Afterwards the buyer gives stars, and the seller can answer.
+- What waits for someone stands on Home, in their own space and in the Marketplace, with the last day.
+- Finding: words, kind, way to pay, price, stars, one community or all of them. 5% of the members can hide a thing by reporting it, as with blogs (21.52).
+- In a community with points only, no rupee sign appears anywhere, also not on what someone sells elsewhere.
+
+**6. The Admin’s record of the discount pool** (owner: “that is for admin of the community only”)
+
+Per thing: how many rupees it took from the pool, how often and for how many points. It doesn’t say who bought it. Practice orders are marked as practice.
+
+**An example.** Sneha sells a birthday cake for ₹500 in Kosmo Unlimited; she keeps 80%. Ravi orders it and uses points worth ₹108, so he pays ₹392. Sneha says yes and brings it on Tuesday. Ravi says nothing until Friday: Sneha gets ₹400, the Admin ₹100. Of this ₹500, ₹108 came from the pool. Had the cake been broken, Ravi would have said so by Friday. Sneha brings a new one within 7 days, or he has his ₹392 and his points back, and the pool its ₹108.
+
+**7. The Academy, confirmed** (the owner’s answers to 21.53): the name is fine; hiding at 5% is fine; that cancelled courses were not copied is fine. “More than half say it did not take place” and “3 days to mark” must be fixed rules, known in advance: “We will look into it.” They stay as they are until then.
+
+**Left out, and why:** tokens; VGC Admin as the judge of complaints (fixed days take the place); deposits held by VGC; the invoice of VGC and the seller’s bill (they belong to the payments part).
+
+**Checked** on the server with made-up people: all ten ways of selling, every end an order can have, several things in one purchase, points and practice, and rupees that really move in a made-up community. The sums were right to the paisa. All pages were looked at on a phone, some also on a computer, with made-up data. No real person has sold or bought anything yet.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
