@@ -197,6 +197,7 @@
 | 2.255 | 2026-12-27 | §21.46 (new) **The vote opens the marketplace by itself, or the Admin closes it for good** (owner: “when 75% of total members in that community have agreed for the switch, then the switch automatically happens… it is not like time bounded. It just remains open… close that switch option for good”). Replaces, of §21.43: the Admin opens the marketplace after the vote; only those who were members when it was asked can vote; a vote ends when 75% can’t be reached; the Admin can ask again. Also confirmed: what is inside a private community is only for its members (§21.44). Live on the private site. |
 | 2.256 | 2026-12-27 | §21.47 (new) **Every chat has all options of the original groups, and the groups of baroda.app are here** (owner: “In group chat, the features cannot be limited only to 2… use that thing as a datum”; “you can fill groups and private groups with that data”). Adds to §21.45: GIF, video, link, file, comments, tags and Co-Admins; 9 groups with all that was said in them were copied. Live on the private site. |
 | 2.257 | 2026-12-27 | §21.48 (new) **5% of the members can hide a message** (owner: “when 5% of the population of that community reports a post, it goes hidden, which can be brought back only by admin”). One new fixed rule, so the rules page has 55. Live on the private site. |
+| 2.258 | 2026-12-27 | §21.49 (new) **The writer is told when a message is hidden** (owner: “the writer should know that his post was flagged and is not visible to others. Otherwise, he will keep posting such things”). Adds to §21.48. Live on the private site. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -4198,6 +4199,21 @@ A part of a person counts as a whole one. So in a small community one report is 
 - A Co-Admin can remove a message but can’t show a hidden one again.
 
 **Checked** on the server with test accounts: 1 and 2 reports among 26 people, taking a report back, who still sees it, who can show it again, comments, groups, and that the Admin is told.
+
+### 21.49 The Writer Is Told When a Message Is Hidden
+
+*Added 2026-12-27 (2.258). It adds to 21.48. What is Claude’s suggestion and not yet confirmed is marked “(reading)”. Live on the private site.*
+
+When the members’ reports hide a message, its writer is told at once: **“Your message is hidden: members reported it”**, with the name of the place. A tap opens the message, and there it says that only the writer and the Admin still see it.
+
+- The same holds for a comment, for a message in a group, and for what the Admin wrote.
+- This notice stands before all others, and it stays in view until it is opened, in every tab of the Talk page *(reading)*. Before, notices stood above the messages, and a chat opens at the newest one, so they could be missed.
+- The writer isn’t told who reported it, and not how many *(reading)*.
+- When a message is removed by the Admin, the writer isn’t told yet.
+
+**Corrected at the same time:** after removing a message, the app said by mistake that members had reported it.
+
+**Checked** on the server with test accounts (18 cases): the writer, the Admin and the one who reported, a message, a comment, the Admin’s own message, opening it, showing it again and removing it.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
