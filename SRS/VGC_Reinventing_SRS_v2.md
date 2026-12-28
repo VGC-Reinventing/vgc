@@ -4982,7 +4982,7 @@ On the first day it shows the community, how many people are there, and one next
 
 **Why.** Each person signed for themselves. So “Meena’s days” were the days on which her mother signed, not the days on which Vishal saw Meena in class.
 
-**An example.** Vishal has the sheet “Class attendance” with four parents on it. On Monday at 9 the class begins, and his Home says “Class attendance: mark who was there”. He taps Asha, Meena and Kabir, then **“Save: 3 of 4 were there”**. Meena’s mother opens her Home and sees Monday filled in on her calendar. Ravi’s father opens the sheet and reads “Not there”.
+**An example.** Vishal has the sheet “Class attendance” with four parents on it. On Monday at 9 the class begins, and his Home says “Class attendance: mark who was there”. He taps Asha, Meena and Kabir, then **“Save: 3 of 4 were there”**. Meena’s mother opens her Home and reads “There on Mon, 28 Dec · 7 times so far”. If she has put the calendar on her Home, Monday is filled in there. Ravi’s father opens the sheet and reads “Not there”.
 
 **Who writes in it? Four choices now**
 
