@@ -217,6 +217,7 @@
 | 2.275 | 2026-12-28 | §21.64 (new) **What people come for: two kinds of community, and what Explore shows first** (the owner: “INR driven communities can also fit in”; and: “Yes, Admin chooses at the start and can change it later”). In discussion; the choice of the Admin is decided, nothing is built yet. |
 | 2.276 | 2026-12-28 | §21.65 (new) **Explore with the real things, in the order of what people come for** (the owner: “Yes, build Explore this way on new.baroda.app”). One question for the Admin, two orders of Explore, the card of one’s points with its line, a review on the page of what was made, and no open form for “any work” any more. Live on the private site. |
 | 2.277 | 2026-12-28 | §21.66 (new) **Log sheets: each one sees only their own line** (the owner: “Yes, build the third choice for log sheets”). A parent sees only their own child’s days, the one whose sheet it is sees everyone’s. Live on the private site. |
+| 2.278 | 2026-12-28 | §21.67 (new) **Log sheets: mark who was there** (the owner, asked whether Vishal should be able to mark who was there: “Yes.”). The one whose log sheet it is taps the names, as in the class register of the original (2.110), and each parent sees it on their Home. Live on the private site. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -4971,7 +4972,39 @@ On the first day it shows the community, how many people are there, and one next
 
 **Not decided:** in a log sheet each person signs for themselves. The one whose sheet it is can’t write a line for someone else, for example mark that Meena was there.
 
+*Note, 28 December 2026: decided the same day and built, see 21.67.*
+
 **Checked** on the server with made-up people: a parent gets only their own lines and nobody’s name, the planner gets all, a member who is not on the sheet gets nothing, widgets show only one’s own number, the sheet can’t be opened after others have written, a sheet opened to all can be closed in this way later.
+
+### 21.67 Log Sheets: Mark Who Was There
+
+*Added 2026-12-28 (2.278). To the question “Should I build it so that Vishal can mark who was there?” the owner said: “Yes.” It adds to 21.51 and 21.66, and brings back the class register of the original (2.110) for log sheets. **Live on the private site.** What is Claude’s suggestion and not yet confirmed is marked “(reading)”.*
+
+**Why.** Each person signed for themselves. So “Meena’s days” were the days on which her mother signed, not the days on which Vishal saw Meena in class.
+
+**An example.** Vishal has the sheet “Class attendance” with four parents on it. On Monday at 9 the class begins, and his Home says “Class attendance: mark who was there”. He taps Asha, Meena and Kabir, then **“Save: 3 of 4 were there”**. Meena’s mother opens her Home and sees Monday filled in on her calendar. Ravi’s father opens the sheet and reads “Not there”.
+
+**Who writes in it? Four choices now**
+
+| Choice | What it means |
+| --- | --- |
+| Only me | For one’s own numbers |
+| **Only me, about people I add** | One marks who was there. They see it, but don’t sign. For a class |
+| Me and people I add | Each one signs for themselves. A team, a family |
+| Every member | Everyone in the community can sign |
+
+1. Only the one whose sheet it is can write a line for others. It is about people who are on the sheet, and where every member can sign, about any member.
+2. **Today or a day before.** A round can be marked once it has begun, and also after it is over. A day to come can’t be marked. *(reading)*
+3. **Each line says who marked it and when**, for example “Marked by Vishal, 25 Dec, 10:20”. *(reading)*
+4. **Not marked is not the same as not there.** As long as Vishal has not marked a day, everyone reads “Not marked yet”. Only when he has marked it does it say “Not there” for the others. If nobody came, he taps “Nobody was there”. *(reading)*
+5. **Whoever comes to the sheet later was not absent before.** Each marked day keeps who was on the sheet that day. *(reading)*
+6. People who are marked are not asked to sign: nothing about it stands under “Waits for you” on their Home. What waits is only for the one who marks. *(reading)*
+7. A wrong mark is struck out with a reason, as every line (21.51). It stays to be seen and doesn’t count. If it was the only line of that day, the day counts as not marked yet.
+8. If the sheet has columns, such as the marks of a test, they are filled in once for all who are chosen. Different marks are written one person at a time.
+9. **Where each one signs for themselves**, the one whose sheet it is can now also mark someone who forgot. Who has signed already keeps their own line.
+10. Who writes in it can be changed later under “Manage”. The example “Attendance” begins with “Only me, about people I add” and “Each one sees only their own line”. *(reading)*
+
+**Checked** on the server with made-up people: a parent can’t mark or sign, nobody gets two lines, someone who is not on the sheet or has left the community can’t be marked, a day to come and a round that has not begun are refused, a parent gets nothing about the others, someone who came later has no “not there” before.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
