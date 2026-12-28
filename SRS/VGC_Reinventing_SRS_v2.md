@@ -218,6 +218,7 @@
 | 2.276 | 2026-12-28 | §21.65 (new) **Explore with the real things, in the order of what people come for** (the owner: “Yes, build Explore this way on new.baroda.app”). One question for the Admin, two orders of Explore, the card of one’s points with its line, a review on the page of what was made, and no open form for “any work” any more. Live on the private site. |
 | 2.277 | 2026-12-28 | §21.66 (new) **Log sheets: each one sees only their own line** (the owner: “Yes, build the third choice for log sheets”). A parent sees only their own child’s days, the one whose sheet it is sees everyone’s. Live on the private site. |
 | 2.278 | 2026-12-28 | §21.67 (new) **Log sheets: mark who was there** (the owner, asked whether Vishal should be able to mark who was there: “Yes.”). The one whose log sheet it is taps the names, as in the class register of the original (2.110), and each parent sees it on their Home. Live on the private site. |
+| 2.279 | 2026-12-28 | §21.68 (new) **The door is open: new members, one press to confirm, and a parent’s yes under 18** (the owner: “I think you can now let new members log in”). Everyone with a confirmed email address comes in. Someone under 18 comes in when a parent or guardian says yes, as in the original (2.1.2). The groups copied from baroda.app are only for their own people from now on. Live on the private site. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5005,6 +5006,48 @@ On the first day it shows the community, how many people are there, and one next
 10. Who writes in it can be changed later under “Manage”. The example “Attendance” begins with “Only me, about people I add” and “Each one sees only their own line”. *(reading)*
 
 **Checked** on the server with made-up people: a parent can’t mark or sign, nobody gets two lines, someone who is not on the sheet or has left the community can’t be marked, a day to come and a round that has not begun are refused, a parent gets nothing about the others, someone who came later has no “not there” before.
+
+### 21.68 The door is open: new members, and a parent’s yes under 18
+
+The owner, 28 December 2026: “I think you can now let new members log in.” Until then only four people could come in at new.baroda.app (21.22). This ends the waiting of 21.61 (“new people can’t come in yet”).
+
+**How an adult comes in**
+
+1. They open the page of a community (21.61), or new.baroda.app itself, and make an account: name, email, password, date of birth.
+2. They get an email with a button, “Yes, this is my address”. One press is enough. The page where they made the account goes on by itself, also when the button was pressed on another device. The original sends a long code that has to be copied; that stays so on baroda.app. *(reading)*
+3. Who came through the page of a community is then in that community, or has asked its Admin where each new person needs a yes. Who came without one begins with “Find a community”.
+
+Someone who has an account from baroda.app uses the same one. The button works once, for 24 hours, and only in the newest email. Whoever is suspended can’t come in.
+
+**Under 18** *(as in the original, 2.1.2: approval by an adult, whose Member ID the child gives)*
+
+| Step | Who | What |
+| --- | --- | --- |
+| 1 | Asha, 13 | Opens the page of Learn Maths, types her name, email and date of birth. The page asks for the Member ID of a parent or guardian. There is no account yet |
+| 2 | Meena, her mother | Has an account and is over 18. She gets an email, and it stands on her Home under “Waits for you”. If she has none yet, she makes one first; her Member ID stands on her Profile page |
+| 3 | Meena | Reads what a yes means and says yes or no. She has 7 days |
+| 4 | Asha | Gets an email to choose a password, and is in Learn Maths |
+
+- What a yes means is said before it is given: the child reads and writes in the chat of the community and in open groups, where adults are too; in a purchase or a contract there is also a chat with only the other person; the parent answers for what the child does.
+- A no deletes what the child typed. There is no account then.
+- The parent has to be over 18 and to have confirmed their own address. The original doesn’t check the age of the parent. *(reading)*
+- Under Profile a parent has “Your children”: in which communities each child is, and who runs them. *(reading)*
+
+**What nobody under 18 can do** *(readings: one fixed rule, known in advance, the same in every community)*
+
+1. Be in a private group, or start one. In open groups everyone in the community can read along. Whoever was in a copied private group already stays in it.
+2. Start a community, or stand as its Admin. An Admin answers for money and for people.
+
+**The groups copied from baroda.app** (21.44) belong to no community, and people have written in them, also children. As long as four people could come in, all four could open the open ones. Now they are there only for whoever is in them or invited. For everyone else it is as if they weren’t there. Only the four can be invited into them, as before. *(reading)*
+
+**Emails** of this site lead to this site: confirming, the parent’s yes, a new password. The original’s own emails still lead to baroda.app.
+
+**Open**
+
+- Whether someone under 18 may buy or sell for rupees. As long as rupees are practice, nothing real can happen. It has to be decided with the payments, because every seller must be registered with the payment company.
+- The Terms and the Privacy Policy that a new member agrees to describe the version at baroda.app. They have to be written for the new VGC.
+
+**Checked** on the server with made-up people, all deleted afterwards: a wrong, a too young and an unconfirmed parent are refused, asking twice is refused, someone else can’t answer for the parent, a yes makes the account and joins the community, a no leaves nothing, a child can’t come into a private group or start a community, a stranger doesn’t see the old groups. The button in the email and the link for a new password were pressed on the real site.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
