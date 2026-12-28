@@ -206,6 +206,7 @@
 | 2.264 | 2026-12-28 | §21.54 (new) **The marketplace of the original VGC comes back, linked to communities** (owner: “bring it back. The entire framework, you can build it back. But only difference would be it will be linked to the community, and the seller needs to specify INR”). One thing or a whole shop; paid once, by subscription, by agreement or by use; things, digital and services, each with its examples. The price is nothing, points, rupees or both; points work as a discount on a price in rupees. A problem is settled by the seller from their own pocket. Neither VGC nor the Admin judges: fixed days, known in advance and the same for everyone, take the place of the decisions VGC Admin made in the original. The Admin of a community has a record of what each thing took from the discount pool. Rupees are practice until payments open; points are real. |
 | 2.265 | 2026-12-28 | §21.55 (new) **Where the money goes when points are used** (owner’s example: a thing for ₹400, 2,000 points, ₹2 off). The buyer pays ₹398; the payment service splits it between the seller and the Admin. The 2,000 points and the ₹2 leave the wallet and the discount pool together and wait in escrow, so points for ₹1 stay the same. **The Admin releases the escrow**, depending on the kind of thing and as agreed with the seller: the points go to the common pool on behalf of the buyer, the ₹2 wholly to the seller. Changes 21.54 where it differs. |
 | 2.266 | 2026-12-28 | §21.56 (new) **The Admin sends the discount, the seller confirms it** (owner: a release “can’t happen on its own as admin of the community actually need to sent money to the seller. If it is marked, that money never reaches the seller”). When an order is settled, so the buyer has what they paid for and has no problem with it, the Admin sends the rupees of the discount to the seller by UPI or in cash and says so. **Only when the seller says “I got it” is it released** and do the points go to the common pool. “It did not arrive” gives it back to the Admin. After 7 days the Admin is reminded and the seller sees that it is late; nothing is ever marked as paid by itself. Several discounts of one seller go in one payment. Replaces the Release button of 2.265. |
+| 2.267 | 2026-12-28 | §21.57 (new) **When the Admin or the seller doesn’t answer about a discount** (owner). A discount that waits to be sent starts the same clock of 30 days as a work without an answer (21.50). After the Admin says “I have sent it”, the seller has 24 hours to say that it came; after that it counts as received. The seller can raise an issue with the Admin at any time, without a limit. Adds to 21.50 and replaces two points of 21.56. **Decided, not built yet:** the owner wants to talk about the look of the pages first. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -4671,6 +4672,35 @@ Per thing: how many rupees it took from the pool, how often and for how many poi
 - From whose part the payment service’s fee is taken (as in 21.55).
 
 **Checked** on the server with made-up people, with rupees that really move there and as practice: too early, the wrong sum, the wrong person, no reference, sent twice, did not arrive, sent again, taken back by the Admin, cash, two orders in one payment, late, a problem, everything back, only a part delivered, and what the Admin sells themselves. The sums of points and rupees are right at every step.
+
+### 21.57 When the Admin or the Seller Doesn’t Answer About a Discount
+
+*Added 2026-12-28 (2.267). The owner’s answer to the two open cases of 21.56. Where the two differ, this section holds. What is Claude’s suggestion and not yet confirmed is marked “(reading)”. **Decided, not built yet.** Until it is built, the private site works as in 21.56.*
+
+**1. The Admin doesn’t send it**
+
+- A discount that waits to be sent is like a submitted work that waits for an answer: *“if there is a payment request and the admin is not processing, the 30 days clock starts”.* So there are two kinds of silence now, and the rest of 21.50 is the same for both: the warning 7 days before the end, the vote of 7 days, the most votes win.
+- The 30 days begin when the order is settled, because from then on the Admin can send it *(reading)*. The reminder after 7 days stays.
+- The answer that stops the clock is “I have sent it”.
+
+**2. The seller doesn’t answer**
+
+- After “I have sent it” the seller has **24 hours** to say that it came. After that it is **acknowledged by itself**: the points go to the common pool.
+- Why this is not the automatic release that was rejected in 21.56: there, nobody had sent the money. Here the Admin has said that they sent it, and the seller was told.
+- So the seller must really be told: an email goes out at that moment, besides the notice on the site *(reading: today there is only the notice)*.
+
+**3. The money did not come**
+
+- The seller can **raise an issue** with the Admin, *“there is no time limit to it”*, also after the 24 hours. The two can write to each other about it. It takes the place of “It did not arrive”.
+- An issue raised within the 24 hours stops them: it isn’t acknowledged by itself while the two are talking *(reading)*.
+- An issue that the Admin doesn’t answer counts as silence too, with the same 30 days *(reading)*. Otherwise an Admin could press “I have sent it” without sending anything.
+- The buyer has no part in this. Their points stay where they are.
+
+**An example.** Wolfpack presses “I have sent it” for ₹2 on Monday at 10. Sneha gets the message. She does nothing, and on Tuesday at 10 it counts as received. On Friday she looks in her account and the ₹2 are not there. She raises an issue. Wolfpack finds that the payment failed and sends it again.
+
+**Open**
+
+- When the members choose a new Admin, the discount pool passes to the new Admin (21.50), but the real rupees are in the bank account of the last one. Who then pays what the sellers are still owed has to be decided before real payments begin.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
