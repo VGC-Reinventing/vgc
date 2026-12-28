@@ -210,6 +210,7 @@
 | 2.268 | 2026-12-28 | §21.57 (added to) **A new Admin takes over what the last one left open** (owner: “even you need to bear the liabilities of the community … it is now you who needs to address”). Whoever becomes the Admin of an established community has its privileges and also its liabilities: discounts that sellers are still owed, the discount pool, and everything unanswered. They have the full 30 days to sort it out. Closes the open point of 21.57 and adds to 21.50. Decided, not built yet. |
 | 2.269 | 2026-12-28 | §21.58 (new) **One person can be the Admin of several communities** (owner: “A member can have multiple communities … Right now, a member is restricted only to start only one community. This should not be the case”). Someone who already runs a community can also stand when another one chooses its Admin. Changes one point of 21.50. Live on the private site. |
 | 2.270 | 2026-12-28 | §21.59 (new) **How the site should feel** (owner’s philosophy): Home shows only what a member already takes part in; everything they could do is in Explore; Chat stands alone; whoever is in several communities can change between them in Explore and in Chat; a simple member is guided step by step, a maker sees the whole picture with examples. **In discussion, not built.** |
+| 2.271 | 2026-12-28 | §21.60 (new) **The pages as the owner sees them** (he approved seven sketches: “it’s looks better let’s see it in use”). Four tabs in his order: Home, Chat, Explore, Profile. Home shows only what someone already does; Explore has the rest as a few big doors, one community at a time; Chat opens at once; an invitation asks one question; makers see the whole path with an example. Changes “In discussion, not built” in 2.270 and 21.59. **Live on the private site.** |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -4740,6 +4741,33 @@ Per thing: how many rupees it took from the pool, how often and for how many poi
 - **A simple member** starts with one question: *“Do you want to be the part of this community?”* Then few things at a time, in sections.
 - **A maker,** such as a seller or someone who starts a community, is different: *“they should know the entire picture, with examples and all”*, so that they see what belongs in each field.
 - On the first day nothing is going on yet, so Home would be empty. It shows the community and one next step, such as saying hello *(reading)*.
+
+### 21.60 The Pages: Home, Chat, Explore, Profile
+
+*Added 2026-12-28 (2.271). The owner approved the sketches of 21.59 (“Yes it’s looks better let’s see it in use”) and named the order of the tabs: “home, chat, explore, and then profile”. **Live on the private site.** Where an earlier part names the tabs Home, Work, Talk and Profile, this part applies. What is marked “(reading)” is a detail the owner has not confirmed.*
+
+**Home** is what is going on for this person, and nothing else.
+
+1. **Waits for you:** what only they can move on, the most urgent first: a session that has begun, a log sheet that is open now, an election or a vote, an order, money to send or to confirm, a contract, a work to look at, people who want to come in. Four at first, the others behind one button *(reading)*.
+2. **Each community they are in,** under its name: their points there, what their work gave them in the last 7 days (decided works and finished contracts) *(reading)*, their widgets, works in review, contracts, orders on their way, sessions, new messages. A line is there only when there is something behind it.
+3. **Your own things:** what they made, wrote, sell or teach, as numbers, only when there are any.
+
+On the first day it shows the community, how many people are there, and one next step: say hello in the chat. An Admin who is alone is shown the link to invite people. There are no examples of widgets or of features on Home any more.
+
+**Explore** asks *What would you like to do?* and has a few big doors: read, learn, buy, earn points, see how your points grow, keep track of something. A door with nothing behind it is not shown *(reading)*. Below them: about this community, other communities, and one quiet line for makers.
+
+- **Earn points** goes in three short steps, from “Have you made or done something useful?” to what happens with it, with an example.
+- **I want to sell, teach, write or start a community** opens the whole path of each, step by step, with one worked example, before the form.
+
+**Chat** opens in the chat of the community. The Admin’s messages, your groups and public groups are beside it. It was called Talk.
+
+**Several communities.** In Explore and in Chat the name of the community stands on top; a tap on it lists the others, with what is new in each. The choice is the same in both and is kept on the device. Whoever is in one community only sees its name. On Home all communities are together.
+
+**An invitation** is the link of a community. It shows who invites, what the community is, how many people are in it, and asks *Do you want to be a part of it?* with *Yes, I want to join* and *Not now*. *What does joining mean?* tells the rules, which 21.50 and later parts want people to know before they join. *Look inside first* is there unless the community is private. Everyone who opens a community they are not in sees the same page *(reading)*. The Admin of a listed community has the link too.
+
+**Profile:** your communities, what you made, your orders, your log sheets, the fixed rules, your account.
+
+**Changed on the way:** someone who is the Admin of several communities now sees the discounts to send in all of them; before, only those of the first.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
