@@ -4816,7 +4816,7 @@ On the first day it shows the community, how many people are there, and one next
 1. **Nobody else may lose anything by it** *(reading)*. While something with another person is unfinished, the server says no and says what comes first: a contract with someone, an order that is not done, a discount that a seller still has to get or confirm (21.56), points held for someone’s session or test.
 2. **Gone:** its landing page, the Admin’s messages, its chat and groups, who was in it, who asked to come in, and all its points, also those of people who left earlier *(reading)*.
 3. **Kept for whoever they belong to:** works, blogs, log sheets with what is in them (closed), orders and reviews. Where these name the community they say “(deleted)”. A work reviewed there is free again for another community, without those points.
-4. **The discount pool.** The rupees were always with the Admin and never with VGC, so nothing is paid out: the Admin is free to use them again. This is the only way they stop being for discounts *(reading; 21.40 says that rupees in the pool never come out)*.
+4. **The discount pool.** The rupees were always with the Admin and never with VGC, so nothing is paid out: the Admin is free to use them again. This is the only way they stop being for discounts *(reading; 21.40 says that rupees in the pool never come out)*. **Confirmed by the owner on 28 December 2026: “Yes that’s right.”** In every other case 21.40 stays as it is.
 5. **The name is free again** *(reading)*. So a mistake in the name can be put right while one is alone: delete, and start again.
 6. The ledger stays on the server and nobody can open it.
 7. Whoever joins at the same moment comes first: the community then has a member and is not deleted.
