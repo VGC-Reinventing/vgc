@@ -208,6 +208,8 @@
 | 2.266 | 2026-12-28 | §21.56 (new) **The Admin sends the discount, the seller confirms it** (owner: a release “can’t happen on its own as admin of the community actually need to sent money to the seller. If it is marked, that money never reaches the seller”). When an order is settled, so the buyer has what they paid for and has no problem with it, the Admin sends the rupees of the discount to the seller by UPI or in cash and says so. **Only when the seller says “I got it” is it released** and do the points go to the common pool. “It did not arrive” gives it back to the Admin. After 7 days the Admin is reminded and the seller sees that it is late; nothing is ever marked as paid by itself. Several discounts of one seller go in one payment. Replaces the Release button of 2.265. |
 | 2.267 | 2026-12-28 | §21.57 (new) **When the Admin or the seller doesn’t answer about a discount** (owner). A discount that waits to be sent starts the same clock of 30 days as a work without an answer (21.50). After the Admin says “I have sent it”, the seller has 24 hours to say that it came; after that it counts as received. The seller can raise an issue with the Admin at any time, without a limit. Adds to 21.50 and replaces two points of 21.56. **Decided, not built yet:** the owner wants to talk about the look of the pages first. |
 | 2.268 | 2026-12-28 | §21.57 (added to) **A new Admin takes over what the last one left open** (owner: “even you need to bear the liabilities of the community … it is now you who needs to address”). Whoever becomes the Admin of an established community has its privileges and also its liabilities: discounts that sellers are still owed, the discount pool, and everything unanswered. They have the full 30 days to sort it out. Closes the open point of 21.57 and adds to 21.50. Decided, not built yet. |
+| 2.269 | 2026-12-28 | §21.58 (new) **One person can be the Admin of several communities** (owner: “A member can have multiple communities … Right now, a member is restricted only to start only one community. This should not be the case”). Someone who already runs a community can also stand when another one chooses its Admin. Changes one point of 21.50. Live on the private site. |
+| 2.270 | 2026-12-28 | §21.59 (new) **How the site should feel** (owner’s philosophy): Home shows only what a member already takes part in; everything they could do is in Explore; Chat stands alone; whoever is in several communities can change between them in Explore and in Chat; a simple member is guided step by step, a maker sees the whole picture with examples. **In discussion, not built.** |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -4709,6 +4711,35 @@ Per thing: how many rupees it took from the pool, how often and for how many poi
   - What the last Admin and the new one settle between themselves is their own matter *(reading)*.
 
   **An example.** Arun went silent. ₹110 are owed to Sneha, and ₹98 are in the discount pool. Meera sees both numbers before she stands. She wins. Within 30 days she sends Sneha the ₹110 from her own account, and from now on the discounts from the ₹98 are hers to pay too.
+
+### 21.58 One Person, Several Communities
+
+*Added 2026-12-28 (2.269). It replaces, in 21.50, “a person can be the Admin of only one”. What is Claude’s suggestion and not yet confirmed is marked “(reading)”. Live on the private site.*
+
+- A member can start as many communities as they like. There is no number that is the most *(reading)*.
+- Each one stands alone, as before: its own name, members, ledger, pools, rules for joining and marketplace. Each starts with its own 10,000 points in the Admin’s pool; they count only there.
+- The 30 days for an answer (21.50, 21.57) run in each community by themselves. Whoever takes on more than they can look after loses the one they neglect, and keeps the others.
+- Someone who already runs a community can stand when the members of another one choose their Admin.
+- What an Admin has to send to sellers is shown for each community apart.
+- **Checked** on the server with made-up people: two communities of one person, a name that is taken, what is owed in both, standing for a third one, and becoming its Admin.
+
+### 21.59 How the Site Should Feel
+
+*Added 2026-12-28 (2.270). The owner’s philosophy for the pages, in his words where they are in quotation marks. **In discussion, not built.** Until it is, the pages stay as they are.*
+
+**The idea:** *“Don’t bombard with endless possibilities. It’s super overwhelming … Instead, guide them like a form.”* Many members come because an Admin or a member invited them. They are not technical, and they have joined one community.
+
+| Page | What it is for |
+| --- | --- |
+| **Home** | *“the page which feels new by those activities in which the member is already engaged”.* A log sheet, a work in review, an order, a session: only when the member has one. No examples and no advertising of features. Things from all communities, each under its community. |
+| **Explore** | What the community has for the member and what they can do: library, marketplace, academy, common pool, how their points grow. *“things that he can do, the features that he need to explore, understand, and then start using”*, at their leisure. |
+| **Chat** | *“a standalone”.* One goes there and starts to talk. |
+| **Profile** | The member. |
+
+- **Several communities.** In Explore and in Chat one can *“just flip”* from one community to another. Whoever is in only one doesn’t see this *(reading)*. The choice is the same in both *(reading)*.
+- **A simple member** starts with one question: *“Do you want to be the part of this community?”* Then few things at a time, in sections.
+- **A maker,** such as a seller or someone who starts a community, is different: *“they should know the entire picture, with examples and all”*, so that they see what belongs in each field.
+- On the first day nothing is going on yet, so Home would be empty. It shows the community and one next step, such as saying hello *(reading)*.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
