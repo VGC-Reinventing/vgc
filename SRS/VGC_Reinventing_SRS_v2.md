@@ -212,6 +212,7 @@
 | 2.270 | 2026-12-28 | §21.59 (new) **How the site should feel** (owner’s philosophy): Home shows only what a member already takes part in; everything they could do is in Explore; Chat stands alone; whoever is in several communities can change between them in Explore and in Chat; a simple member is guided step by step, a maker sees the whole picture with examples. **In discussion, not built.** |
 | 2.271 | 2026-12-28 | §21.60 (new) **The pages as the owner sees them** (he approved seven sketches: “it’s looks better let’s see it in use”). Four tabs in his order: Home, Chat, Explore, Profile. Home shows only what someone already does; Explore has the rest as a few big doors, one community at a time; Chat opens at once; an invitation asks one question; makers see the whole path with an example. Changes “In discussion, not built” in 2.270 and 21.59. **Live on the private site.** |
 | 2.272 | 2026-12-28 | §21.61 (new) **The way in from a link or a QR code** (the owner: “the new visitor should go to the landing page that the owner of the community should have created”). The Admin makes a landing page with the rich editor. Anyone can open it. A new person makes an account there and joins with it; someone with an account signs in, comes back to the same page and is asked to join. QR code to save, and a preview in WhatsApp. New people wait for the owner’s word. Live on the private site. |
+| 2.273 | 2026-12-28 | §21.62 (new) **Deleting a community, and deleting a group** (the owner: “if … the admin is alone in his community, he should be able to, just delete the community”; and: “For groups that you copied from Baroda.app, vishal is not able to delete his own group”). An Admin who is alone deletes the community at once, as in 7.5; not while something with another person is unfinished. The button to delete a group is easy to find now, says “Delete”, and a deleted group is really erased (7.5). Live on the private site. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -4800,6 +4801,32 @@ On the first day it shows the community, how many people are there, and one next
 **New people: a switch, off.** Until the owner says so, only the four people of the private site come in. Others can read a landing page, and “Join” says that new people can come in soon; no account is made. When it is on, whoever joined a community through its link, or asked to, is let into the site, with a confirmed email address.
 
 **Before it is switched on:** people under 18. The original’s approval by an adult’s member ID is its own next step; the mails of the original lead to baroda.app.
+
+### 21.62 Deleting a Community or a Group
+
+*Added 2026-12-28 (2.273). The owner: “if a member is alone in his community, the admin is alone in his community, he should be able to, just delete the community.” And: “For groups that you copied from Baroda.app, vishal is not able to delete his own group.” **Live on the private site.** The rule is the original’s (7.5): “Admin is the only member: may delete the group directly without the 24-hour hold.”*
+
+**A community**
+
+| Who is in it | What the Admin can do |
+|---|---|
+| Only the Admin | Delete it, at once. It can’t be undone, so the Admin writes its name first *(reading)* |
+| Anyone else | Nothing here. A community with members is not deleted; its Admin can’t end it for others |
+
+1. **Nobody else may lose anything by it** *(reading)*. While something with another person is unfinished, the server says no and says what comes first: a contract with someone, an order that is not done, a discount that a seller still has to get or confirm (21.56), points held for someone’s session or test.
+2. **Gone:** its landing page, the Admin’s messages, its chat and groups, who was in it, who asked to come in, and all its points, also those of people who left earlier *(reading)*.
+3. **Kept for whoever they belong to:** works, blogs, log sheets with what is in them (closed), orders and reviews. Where these name the community they say “(deleted)”. A work reviewed there is free again for another community, without those points.
+4. **The discount pool.** The rupees were always with the Admin and never with VGC, so nothing is paid out: the Admin is free to use them again. This is the only way they stop being for discounts *(reading; 21.40 says that rupees in the pool never come out)*.
+5. **The name is free again** *(reading)*. So a mistake in the name can be put right while one is alone: delete, and start again.
+6. The ledger stays on the server and nobody can open it.
+7. Whoever joins at the same moment comes first: the community then has a member and is not deleted.
+
+**A group**
+
+1. Whoever runs a group finds *Manage* at the top of it, and *Delete this group* there. Before, the button stood behind the number of people and said “Close”.
+2. Alone in it: deleted at once. With others: 24 hours later, so that everyone can save what they need; until then the Admin can change their mind (7.5).
+3. Deleted means erased, with everything said in it (7.5: “permanently removed”). Before this change such a group was only hidden.
+4. The groups copied from baroda.app follow the same rule. The old group on baroda.app is not touched.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 

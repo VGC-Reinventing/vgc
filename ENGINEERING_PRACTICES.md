@@ -1127,6 +1127,21 @@ testing the blog sale, 2026-10-31. Used by declaration verify/reject and
 `blog-sale-offers/{id}/respond`; key them per operation
 (`decl_decide_<id>`, `blog_sale_<offer id>`).
 
+### In an object over several lines, a line that ends in a bare `0` swallows the next line.
+
+Found 2026-12-28 in `community_delete`. In `db.patch … data = { … }`, in `var` values and in `|push:{ … }`:
+
+```
+data = {
+  admin_id: 0          // becomes null
+  name    : $new_name  // is dropped, without an error
+}
+```
+
+`0` followed by a comma on one line is fine, and so are other numbers, `null`, `true`, `false` and `""`.
+`db.add`, `db.edit` and `function.run … input = { … }` are not affected (all tested). Put the 0 into a
+variable first, or write the object on one line. Always read the row back in the test.
+
 ### The comment-in-an-object trap recurred (§2) — check the live export.
 
 `session_cancel` had a `// comment` inside a `db.edit … data = { }` block; on
