@@ -4881,6 +4881,8 @@ On the first day it shows the community, how many people are there, and one next
 
 **Known limit.** An Admin who always answers in the chat but never really pays is not caught by this rule: an answer stops the clock, whatever it says. VGC can’t see bank accounts, so it can’t know who is right. The seller can take their things out of that community at any time (21.41).
 
+*(added 2026-12-28.)* **Confirmed by the owner the same day: “All five are fine.”** That is: practice orders never open a vote; an answer in the chat stops the Admin’s clock, and a new message of the seller starts it again; the three ways in which an issue ends; a new Admin can read the chat; the members are not told that it was about money.
+
 ## Appendix A — Standard Activity Table (Version 1.0)
 
 **Effective from:** Platform launch date
