@@ -216,6 +216,7 @@
 | 2.274 | 2026-12-28 | §21.63 (new) **The two rules of 21.57 are built** (the owner: “Yes, build these two rules now”). A discount that the Admin doesn’t send for 30 days counts as silence. After “I have sent it” the seller has 24 hours, then it counts as received. The seller can write to the Admin about it at any time. A new Admin takes over what is still open, has the full 30 days for it, and sees the sums before standing. Live on the private site. |
 | 2.275 | 2026-12-28 | §21.64 (new) **What people come for: two kinds of community, and what Explore shows first** (the owner: “INR driven communities can also fit in”; and: “Yes, Admin chooses at the start and can change it later”). In discussion; the choice of the Admin is decided, nothing is built yet. |
 | 2.276 | 2026-12-28 | §21.65 (new) **Explore with the real things, in the order of what people come for** (the owner: “Yes, build Explore this way on new.baroda.app”). One question for the Admin, two orders of Explore, the card of one’s points with its line, a review on the page of what was made, and no open form for “any work” any more. Live on the private site. |
+| 2.277 | 2026-12-28 | §21.66 (new) **Log sheets: each one sees only their own line** (the owner: “Yes, build the third choice for log sheets”). A parent sees only their own child’s days, the one whose sheet it is sees everyone’s. Live on the private site. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -4332,6 +4333,7 @@ When the members’ reports hide a message, its writer is told at once: **“You
 - Up to six columns: a number, one choice, several choices, yes or no, words, a day, a photo or file; also a heading or a picture between them. Without a column, people only sign.
 - Who writes in it: only the member, people they add, or every member of the community.
 - Who sees it: only those on it, or every member, like the paper on the door. **A private sheet is private from the Admin who sold it too.**
+  *(added 2026-12-28, 2.277: there is a third choice, “each one sees only their own line”, see 21.66.)*
 - Rows can be seen as a table with the sum of each number, day by day as in the original, and by person. Whoever got the sheet can strike a row out with a reason. It stays visible, crossed out, and no longer counts.
 - Later one can change the name, the people, who sees it and who writes in it, and close it or open it again. Days, times and columns stay as they were bought.
 - A member who has an open sheet in a community closes it before leaving *(reading)*.
@@ -4900,6 +4902,8 @@ On the first day it shows the community, how many people are there, and one next
 
 **Missing for a tuition:** a parent can’t see only their own child’s attendance yet, because a log sheet is open to those on it or to every member (21.51). Fees in rupees wait for real payments.
 
+*(added 2026-12-28, 2.277: the first of the two is built, see 21.66.)*
+
 *(added 2026-12-28, 2.276: the owner said yes to all of it, point 6 included, and it is built and live on the private site. How it works stands in 21.65.)*
 
 ### 21.65 Explore With the Real Things (Built)
@@ -4940,6 +4944,34 @@ On the first day it shows the community, how many people are there, and one next
 12. In a community with points only the marketplace works with points, so everything above holds there too.
 
 **Not part of it, to be talked about next:** a parent who sees only their own child’s attendance.
+
+### 21.66 Log Sheets: Each One Sees Only Their Own Line
+
+*Added 2026-12-28 (2.277). The owner, to the proposal made after 21.65: “Yes, build the third choice for log sheets”. It adds to 21.51. **Live on the private site.** What is Claude’s suggestion and not yet confirmed is marked “(reading)”.*
+
+**Why.** A log sheet was open either to everyone on it or to every member. A parent on the attendance sheet of a tuition therefore saw the other children too.
+
+**Who can see it? Three choices now**
+
+| Choice | Who sees what |
+| --- | --- |
+| Only we | Everyone on the sheet sees every line |
+| **Each one sees only their own line** | Each person sees what they wrote. The one whose sheet it is sees everyone’s |
+| Every member | Every member sees every line, like the paper on the door |
+
+**An example.** Vishal has a sheet “Class attendance” with twelve parents on it. Meena’s mother opens it and sees Meena’s days. She doesn’t see the other children, their names, or how many there are. Vishal sees all twelve.
+
+1. The other lines are **not sent to the phone at all**. The server leaves them out, with the names of the people and the number of lines.
+2. It holds for widgets too. A widget that adds up “everyone’s” shows such a person their own number. The widgets “how many signed” and “who signed” are only for the one whose sheet it is.
+3. Before writing, everyone reads: “Only you and Vishal see what you write here.” If a line is struck out, only its writer and the one whose sheet it is see the reason.
+4. As with every private sheet, the Admin of the community doesn’t see it, unless it is the Admin’s own sheet (21.51).
+5. **It can’t be undone behind people’s backs.** Once someone else has written in such a sheet, it can’t be opened to more eyes, because they wrote for one person alone. The other way is always possible: a sheet that everyone sees can be changed to this at any time, and from then on nobody sees the old lines of others either. *(reading)*
+6. It also works for a sheet in which every member can write, not only people who were added. *(reading)*
+7. The example “Attendance” begins with this choice. *(reading)*
+
+**Not decided:** in a log sheet each person signs for themselves. The one whose sheet it is can’t write a line for someone else, for example mark that Meena was there.
+
+**Checked** on the server with made-up people: a parent gets only their own lines and nobody’s name, the planner gets all, a member who is not on the sheet gets nothing, widgets show only one’s own number, the sheet can’t be opened after others have written, a sheet opened to all can be closed in this way later.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
