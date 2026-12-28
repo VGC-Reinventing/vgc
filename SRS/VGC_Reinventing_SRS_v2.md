@@ -211,6 +211,7 @@
 | 2.269 | 2026-12-28 | §21.58 (new) **One person can be the Admin of several communities** (owner: “A member can have multiple communities … Right now, a member is restricted only to start only one community. This should not be the case”). Someone who already runs a community can also stand when another one chooses its Admin. Changes one point of 21.50. Live on the private site. |
 | 2.270 | 2026-12-28 | §21.59 (new) **How the site should feel** (owner’s philosophy): Home shows only what a member already takes part in; everything they could do is in Explore; Chat stands alone; whoever is in several communities can change between them in Explore and in Chat; a simple member is guided step by step, a maker sees the whole picture with examples. **In discussion, not built.** |
 | 2.271 | 2026-12-28 | §21.60 (new) **The pages as the owner sees them** (he approved seven sketches: “it’s looks better let’s see it in use”). Four tabs in his order: Home, Chat, Explore, Profile. Home shows only what someone already does; Explore has the rest as a few big doors, one community at a time; Chat opens at once; an invitation asks one question; makers see the whole path with an example. Changes “In discussion, not built” in 2.270 and 21.59. **Live on the private site.** |
+| 2.272 | 2026-12-28 | §21.61 (new) **The way in from a link or a QR code** (the owner: “the new visitor should go to the landing page that the owner of the community should have created”). The Admin makes a landing page with the rich editor. Anyone can open it. A new person makes an account there and joins with it; someone with an account signs in, comes back to the same page and is asked to join. QR code to save, and a preview in WhatsApp. New people wait for the owner’s word. Live on the private site. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -4768,6 +4769,37 @@ On the first day it shows the community, how many people are there, and one next
 **Profile:** your communities, what you made, your orders, your log sheets, the fixed rules, your account.
 
 **Changed on the way:** someone who is the Admin of several communities now sees the discounts to send in all of them; before, only those of the first.
+
+### 21.61 The Way In: a Community’s Landing Page
+
+*Added 2026-12-28 (2.272). The owner: “They got a link on their whatsapp or a qr code they scanned on an advertisment … So, the new visitor should go to the landing page that the owner of the community should have created … Or join this community concent is part of sign up process. So member starts seeing vgc from that community’s member perceptive.” **Live on the private site.** The invitation page of 21.60 becomes this page. What is marked “(reading)” is a detail the owner has not confirmed.*
+
+**The page.** Each community has one address, `/c/{number}-{name}`. Anyone can open it, without an account. The Admin makes it with the rich editor of the original: a picture on top (optional), then words, pictures and videos. Name, place, description, Admin and number of members come on it by themselves. A community without a page of its own shows those, and who invites.
+
+**Who opens it**
+
+| Who | What the page asks |
+|---|---|
+| Someone new | **Join**, then a sign-up form that says: with this account you also become a member of this community |
+| Someone with an account, signed out | **I already have an account**, sign in, back to the same page |
+| Someone signed in, not a member | **Do you want to be a part of it?** Yes, not now, or look inside first |
+| A member | Open the community |
+| Its Admin | Open the community, or change the page |
+
+1. Whoever makes an account on this page is asked once only. When their email address is confirmed they are a member, and their Home shows that community.
+2. A private community: the same, but they ask to come in, and the Admin says yes or no. Until then Home says that nobody has answered yet.
+3. A community that is not on the list: its page opens only with the Admin’s link. Without the right end of the link the page says that the link doesn’t work.
+4. A community that is full says so.
+5. “What does joining mean?” stands on the page, with all fixed rules, before anyone joins (21.48).
+6. The page shows no points, no money and no names of members *(reading)*.
+
+**For the Admin.** On the community’s page, *Invite people*: make the landing page, see it, change it, send the link, and save the **QR code** for a poster or an advertisement. Three examples to start from (a place to learn, a shop or a service, a group of people); the words of an example can’t be saved unchanged *(reading)*. What is not saved yet is kept on the device. *See it as a visitor* shows the page before it is saved. Members can send the link of a listed community too *(reading)*.
+
+**In WhatsApp** the link shows the name, the description and the picture of the community. Search engines don’t list these pages while the site is private.
+
+**New people: a switch, off.** Until the owner says so, only the four people of the private site come in. Others can read a landing page, and “Join” says that new people can come in soon; no account is made. When it is on, whoever joined a community through its link, or asked to, is let into the site, with a confirmed email address.
+
+**Before it is switched on:** people under 18. The original’s approval by an adult’s member ID is its own next step; the mails of the original lead to baroda.app.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
