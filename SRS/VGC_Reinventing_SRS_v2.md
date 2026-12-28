@@ -215,6 +215,7 @@
 | 2.273 | 2026-12-28 | §21.62 (new) **Deleting a community, and deleting a group** (the owner: “if … the admin is alone in his community, he should be able to, just delete the community”; and: “For groups that you copied from Baroda.app, vishal is not able to delete his own group”). An Admin who is alone deletes the community at once, as in 7.5; not while something with another person is unfinished. The button to delete a group is easy to find now, says “Delete”, and a deleted group is really erased (7.5). Live on the private site. |
 | 2.274 | 2026-12-28 | §21.63 (new) **The two rules of 21.57 are built** (the owner: “Yes, build these two rules now”). A discount that the Admin doesn’t send for 30 days counts as silence. After “I have sent it” the seller has 24 hours, then it counts as received. The seller can write to the Admin about it at any time. A new Admin takes over what is still open, has the full 30 days for it, and sees the sums before standing. Live on the private site. |
 | 2.275 | 2026-12-28 | §21.64 (new) **What people come for: two kinds of community, and what Explore shows first** (the owner: “INR driven communities can also fit in”; and: “Yes, Admin chooses at the start and can change it later”). In discussion; the choice of the Admin is decided, nothing is built yet. |
+| 2.276 | 2026-12-28 | §21.65 (new) **Explore with the real things, in the order of what people come for** (the owner: “Yes, build Explore this way on new.baroda.app”). One question for the Admin, two orders of Explore, the card of one’s points with its line, a review on the page of what was made, and no open form for “any work” any more. Live on the private site. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -4898,6 +4899,47 @@ On the first day it shows the community, how many people are there, and one next
 6. Work is so different that no single form fits all of it. So what can be handed in for a review is what the site supports: a blog, a course, a thing on the marketplace *(as Claude understood the owner; to be confirmed)*.
 
 **Missing for a tuition:** a parent can’t see only their own child’s attendance yet, because a log sheet is open to those on it or to every member (21.51). Fees in rupees wait for real payments.
+
+*(added 2026-12-28, 2.276: the owner said yes to all of it, point 6 included, and it is built and live on the private site. How it works stands in 21.65.)*
+
+### 21.65 Explore With the Real Things (Built)
+
+*Added 2026-12-28 (2.276). The owner, to the five points that were put to him: “Yes, build Explore this way on new.baroda.app”. **Live on the private site.** What is Claude’s suggestion and was not among the five points is marked “(reading)”.*
+
+**What people come for**
+
+1. Whoever starts a community answers one question: **“What do people come here for?”** The answers are **to learn or buy** and **to share and earn points**, each with an example. It has to be answered. The Admin can change it at any time under “Change your choices”, and every change is written down for everyone to see.
+2. Communities that existed before have no answer. Their Admin sees the question on top of Explore and answers it with one tap. Until then the order is the one of sharing. Nobody else answers it for them.
+3. The answer decides only what stands first in Explore. It gives no right and takes none away.
+
+**Explore**
+
+| People come to learn or buy | People come to share and earn points |
+| --- | --- |
+| The next lesson, large, with its picture, day, place and a button for the seat; then two more dates | One’s points, with the line of how they grew |
+| Fees: what is paid again and again for a service (a subscription, an agreement, by the hour) | Contracts open now, those of the Admin first |
+| More to learn: courses that have no date yet | Make something, earn points: write, teach, sell |
+| Notes and chapters | Coming up: the next two dates |
+| Test yourself | New from the members: the six newest of everything, with ways to all of it |
+| For sale | Shops |
+
+4. What is empty is not shown. Sold out, hidden and closed things are not shown either. In a community with points only no rupees appear.
+5. Where people come to learn, points and contracts stand behind “About (the community)”. Its Admin also has the three buttons to add something; the others have one quiet line for it. *(reading)*
+6. A visitor who looks into a community sees the same page without the points and without the buttons to make something. *(reading)*
+
+**The points**
+
+7. The card shows what one has here, how much more or less that is than a week ago, and the line. On the page of points a finger on the line shows what one had on that day, and a table lists the days.
+8. For this the system notes each day on which a person’s points changed (table `community_point_days`, from 28 December 2026). Only the person themselves can see it. No member had points before that day, so nothing is missing.
+9. Below the number stands what it means in time: 12,000 points are as much as one hour of honest work. *(reading)*
+
+**What can be reviewed**
+
+10. The open form for “any work” is gone, on the pages and on the server. What a member made is a **blog**, a **course or test** in the Academy, or a **thing or service on the marketplace**; the button “Get it reviewed, for points” stands on its own page. A work that was handed in before stays as it is and can be opened and changed as before.
+11. The fixed rule “Any work can be submitted” therefore reads: **“What you made can be reviewed.** A blog, a course, a test, or a thing or service you offer in the marketplace: the button for it stands on its own page. You say how long it took, what should be looked at, and what skill it takes to judge it. The Admin chooses the committee by that.” The number of rules stays the same. *(This changes the wording of the rule in 21.36 for new works; the earlier text stays there as the history.)*
+12. In a community with points only the marketplace works with points, so everything above holds there too.
+
+**Not part of it, to be talked about next:** a parent who sees only their own child’s attendance.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
