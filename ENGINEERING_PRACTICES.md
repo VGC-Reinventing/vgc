@@ -1142,6 +1142,17 @@ data = {
 `db.add`, `db.edit` and `function.run … input = { … }` are not affected (all tested). Put the 0 into a
 variable first, or write the object on one line. Always read the row back in the test.
 
+### A ternary straight inside a `precondition` is always false.
+
+Found 2026-12-28 in `trade_issue_step`: `precondition (($step == "again") ? ($a) : ($b)) { … }` refused every
+call, with no error when it was pushed. Work it out in a `var` first, then `precondition ($may)`. The same
+expression in a `var` or a `conditional` is fine.
+
+### In a `catch`, `$error.message` is null when it is used directly inside `|push:{…}`.
+
+Found the same day in a server test that collected refusals. Put it in a `var` first (`var $said { value = $error.message }`),
+then push `$said`.
+
 ### The comment-in-an-object trap recurred (§2) — check the live export.
 
 `session_cancel` had a `// comment` inside a `db.edit … data = { }` block; on

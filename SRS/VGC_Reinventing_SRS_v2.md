@@ -213,6 +213,7 @@
 | 2.271 | 2026-12-28 | §21.60 (new) **The pages as the owner sees them** (he approved seven sketches: “it’s looks better let’s see it in use”). Four tabs in his order: Home, Chat, Explore, Profile. Home shows only what someone already does; Explore has the rest as a few big doors, one community at a time; Chat opens at once; an invitation asks one question; makers see the whole path with an example. Changes “In discussion, not built” in 2.270 and 21.59. **Live on the private site.** |
 | 2.272 | 2026-12-28 | §21.61 (new) **The way in from a link or a QR code** (the owner: “the new visitor should go to the landing page that the owner of the community should have created”). The Admin makes a landing page with the rich editor. Anyone can open it. A new person makes an account there and joins with it; someone with an account signs in, comes back to the same page and is asked to join. QR code to save, and a preview in WhatsApp. New people wait for the owner’s word. Live on the private site. |
 | 2.273 | 2026-12-28 | §21.62 (new) **Deleting a community, and deleting a group** (the owner: “if … the admin is alone in his community, he should be able to, just delete the community”; and: “For groups that you copied from Baroda.app, vishal is not able to delete his own group”). An Admin who is alone deletes the community at once, as in 7.5; not while something with another person is unfinished. The button to delete a group is easy to find now, says “Delete”, and a deleted group is really erased (7.5). Live on the private site. |
+| 2.274 | 2026-12-28 | §21.63 (new) **The two rules of 21.57 are built** (the owner: “Yes, build these two rules now”). A discount that the Admin doesn’t send for 30 days counts as silence. After “I have sent it” the seller has 24 hours, then it counts as received. The seller can write to the Admin about it at any time. A new Admin takes over what is still open, has the full 30 days for it, and sees the sums before standing. Live on the private site. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -4683,6 +4684,8 @@ Per thing: how many rupees it took from the pool, how often and for how many poi
 
 *Added 2026-12-28 (2.267). The owner’s answer to the two open cases of 21.56. Where the two differ, this section holds. What is Claude’s suggestion and not yet confirmed is marked “(reading)”. **Decided, not built yet.** Until it is built, the private site works as in 21.56.*
 
+*(added 2026-12-28, 2.274: it is built and live on the private site. How it works in detail stands in 21.63.)*
+
 **1. The Admin doesn’t send it**
 
 - A discount that waits to be sent is like a submitted work that waits for an answer: *“if there is a payment request and the admin is not processing, the 30 days clock starts”.* So there are two kinds of silence now, and the rest of 21.50 is the same for both: the warning 7 days before the end, the vote of 7 days, the most votes win.
@@ -4827,6 +4830,56 @@ On the first day it shows the community, how many people are there, and one next
 2. Alone in it: deleted at once. With others: 24 hours later, so that everyone can save what they need; until then the Admin can change their mind (7.5).
 3. Deleted means erased, with everything said in it (7.5: “permanently removed”). Before this change such a group was only hidden.
 4. The groups copied from baroda.app follow the same rule. The old group on baroda.app is not touched.
+
+### 21.63 The Two Rules of 21.57, Built
+
+*Added 2026-12-28 (2.274). The owner, to the two rules as they stand in 21.57: “Yes, build these two rules now”. **Live on the private site.** This section says how they work in detail; the rules themselves are in 21.57. What is Claude’s suggestion and not yet confirmed is marked “(reading)”.*
+
+**What the Admin has to answer within 30 days**
+
+| What waits | Since when | What stops the clock |
+|---|---|---|
+| A submitted work (21.50) | It was submitted | Choosing the reviewers, or sending it back |
+| A discount for a seller | The order was settled | “I have sent it” |
+| A seller who wrote that something is wrong | They wrote it | An answer in the chat, or sending it once more |
+
+1. The oldest of them counts. Everything else is as in 21.50: an email 7 days before the end, then the vote of 7 days.
+2. The Admin sees the day of the vote on the page as soon as a discount is late (after 7 days, 21.56).
+3. Taking back “I have sent it” wins no time: the discount waits since the day the order was settled.
+4. When the vote opens because of a discount, the members read only that something the Admin had to do waited 30 days. That it was about money is told to the last Admin only, because money is private (21.41) *(reading)*.
+
+**The 24 hours of the seller**
+
+1. When the Admin presses “I have sent it”, the seller gets an email. On the site they see until when they can look, with day and hour.
+2. “I got it” ends it at once. Saying nothing for 24 hours ends it too: it counts as received, and the points go to the common pool. Both pages then say that it was so.
+3. “Something is wrong” stops the 24 hours.
+
+**Something is wrong**
+
+1. The seller writes in their own words what is wrong: about one payment, also long after it counted as received, or about a discount that was not sent yet. There is one open issue for one payment.
+2. It has its own page: what was written, the payment with its day, its reference and where it went, whose turn it is and until when, and a chat of the two. Nobody else can read it. A new Admin can, because they take it over *(reading)*.
+3. An answer in the chat stops the Admin’s clock. When the seller writes again, it starts again, with 30 days.
+4. It is over when
+   - the seller says that all is well now; or
+   - the Admin sends it once more. That is a new payment, with its own 24 hours; or
+   - the seller doesn’t write for 30 days after the Admin’s answer *(reading)*. They can write again at any time.
+5. Points that already went to the common pool stay there, and they go there only once, however often a payment is sent again *(reading)*. The buyer has no part in it.
+
+**A new Admin takes over what is open**
+
+1. Before someone stands, they see what they would take over: what sellers are owed now and how many sellers that is, what may follow from orders that still run, the discount pool, the works without an answer, and the sellers who wrote. Only those who can stand get these sums, and only when they press “I want to be the Admin”.
+2. In a community with points only there are no sums (21.42).
+3. From the day they are chosen they have the full 30 days for all of it. The 24 hours of a seller go on as they were.
+4. If the new Admin is a seller themselves, what they were owed is on their own list to release, and what they wrote to the last Admin is closed *(reading)*.
+5. While the vote runs, nobody has to answer, so no clock runs out.
+
+**Practice.** Rupee orders are practice until the payments block. With them everything above can be tried, but they never open a vote and never send a warning: nobody loses a community over rupees that don’t exist *(reading)*.
+
+**Deleting (21.62).** While a seller still waits for an answer, the community can’t be deleted.
+
+**An example.** Wolfpack presses “I have sent it” for ₹110 on Monday at 10. Sneha gets an email and reads: “Without a word from you, it counts as received after tomorrow, 10:00 am.” On Tuesday at 9 she writes: “I looked in my bank account, and it is not there.” The 24 hours stop, and Wolfpack has 30 days to answer. Wolfpack writes the same day that the bank gave it back, and sends it once more. Sneha presses “I got it”. If Wolfpack had said nothing for 30 days, the members would choose an Admin, and whoever stood would first read: “₹110, 1 seller waits for it”.
+
+**Known limit.** An Admin who always answers in the chat but never really pays is not caught by this rule: an answer stops the clock, whatever it says. VGC can’t see bank accounts, so it can’t know who is right. The seller can take their things out of that community at any time (21.41).
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
