@@ -219,6 +219,7 @@
 | 2.277 | 2026-12-28 | §21.66 (new) **Log sheets: each one sees only their own line** (the owner: “Yes, build the third choice for log sheets”). A parent sees only their own child’s days, the one whose sheet it is sees everyone’s. Live on the private site. |
 | 2.278 | 2026-12-28 | §21.67 (new) **Log sheets: mark who was there** (the owner, asked whether Vishal should be able to mark who was there: “Yes.”). The one whose log sheet it is taps the names, as in the class register of the original (2.110), and each parent sees it on their Home. Live on the private site. |
 | 2.279 | 2026-12-28 | §21.68 (new) **The door is open: new members, one press to confirm, and a parent’s yes under 18** (the owner: “I think you can now let new members log in”). Everyone with a confirmed email address comes in. Someone under 18 comes in when a parent or guardian says yes, as in the original (2.1.2). The groups copied from baroda.app are only for their own people from now on. Live on the private site. |
+| 2.280 | 2026-12-30 | §21.69 (new) **The original VGC, kept alive at old.baroda.app** (the owner: “Yes, build the original at old.baroda.app this way”). The VGC of 2026-12-20 with tokens and points, on the same server under its own names (`old_…`), with its own copy of all members, wallets and records as of 2026-12-30. Only VGC Admin and Vishal can sign in; nobody joins and no emails go to members. Nothing done there touches baroda.app or new.baroda.app. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5048,6 +5049,30 @@ Someone who has an account from baroda.app uses the same one. The button works o
 - The Terms and the Privacy Policy that a new member agrees to describe the version at baroda.app. They have to be written for the new VGC.
 
 **Checked** on the server with made-up people, all deleted afterwards: a wrong, a too young and an unconfirmed parent are refused, asking twice is refused, someone else can’t answer for the parent, a yes makes the account and joins the community, a no leaves nothing, a child can’t come into a private group or start a community, a stranger doesn’t see the old groups. The button in the email and the link for a new password were pressed on the real site.
+
+### 21.69 The original VGC at old.baroda.app
+
+The owner, 29 December 2026: “Yes, build the original at old.baroda.app this way”, after “set up the original one too in its own glory days” and “similarly old.baroda.app can exist”.
+
+**What it is.** The VGC as it was on 20 December 2026, before the rupee model: tokens, points, the rate between them, contracts, gaming, elections, loans, investment, donations, the marketplace, courses, blogs, groups. Its rules are the earlier chapters of this document as they stood in 2.213. It is for the owner to look at and to try. It is not a third version for members.
+
+**Its own of everything**
+
+| | baroda.app | new.baroda.app | old.baroda.app |
+| --- | --- | --- | --- |
+| Accounts | the members | the same accounts | a copy, made on 30 December 2026 |
+| Wallets, tokens, points, records | its own | its own | a copy, made on 30 December 2026 |
+| Who can sign in | everyone | everyone | VGC Admin and Vishal |
+
+Example: Vishal sends 100 points to Sneha at old.baroda.app. In the copy his points go down and hers go up. Sneha’s real wallet doesn’t move and she hears nothing of it.
+
+- The copy is not kept up to date. What happens at baroda.app after that day is not there, and a password changed on one side stays the old one on the other.
+- Its own clocks run (contracts, elections, orders), but only inside the copy.
+- Joining, signing up a child, the emailed link for a new password and the public payment form are closed.
+- The one email that can still go out is VGC Admin’s own sign-in code, to VGC Admin. *(reading)*
+- Deleting an uploaded file there only makes the copy forget it, so that a file the live sites use can’t be lost. *(reading)*
+- Search engines are told not to list it.
+- All three sites share the speed of the one server.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
