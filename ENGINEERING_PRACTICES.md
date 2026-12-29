@@ -948,6 +948,16 @@ xano workspace push --dry-run -i "api/path/to/file.xs"
 xano workspace push --force --transaction -i "api/path/to/file.xs"
 ```
 
+> **Incident (2026-12-30):** a push of 12 documents at once (one new table among
+> them, 42.9 s) was followed at once by a test run. The database answered
+> `out of shared memory … max_locks_per_transaction`, and the whole instance,
+> baroda.app included, answered `503 Service temporarily unavailable` for about
+> two minutes. It came back by itself, with everything in place. The cause is
+> likely, not proven. So: push a new table alone first, then at most five or so
+> files at a time; after each push ask one public address for a 200 before
+> starting a test; keep a test function short. On a 503, stop and wait, never
+> push again into it.
+
 **Name every file, never a folder.** `-i api/leases/sub_uses/` (a folder, as
 `git status` prints for a new directory) silently skips the files inside it —
 the dry-run simply doesn't list them, and the endpoint never deploys (2026-12-18:
