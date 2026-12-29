@@ -220,6 +220,10 @@
 | 2.278 | 2026-12-28 | §21.67 (new) **Log sheets: mark who was there** (the owner, asked whether Vishal should be able to mark who was there: “Yes.”). The one whose log sheet it is taps the names, as in the class register of the original (2.110), and each parent sees it on their Home. Live on the private site. |
 | 2.279 | 2026-12-28 | §21.68 (new) **The door is open: new members, one press to confirm, and a parent’s yes under 18** (the owner: “I think you can now let new members log in”). Everyone with a confirmed email address comes in. Someone under 18 comes in when a parent or guardian says yes, as in the original (2.1.2). The groups copied from baroda.app are only for their own people from now on. Live on the private site. |
 | 2.280 | 2026-12-30 | §21.69 (new) **The original VGC, kept alive at old.baroda.app** (the owner: “Yes, build the original at old.baroda.app this way”). The VGC of 2026-12-20 with tokens and points, on the same server under its own names (`old_…`), with its own copy of all members, wallets and records as of 2026-12-30. Only VGC Admin and Vishal can sign in; nobody joins and no emails go to members. Nothing done there touches baroda.app or new.baroda.app. |
+| 2.281 | 2026-12-30 | §21.70 (new) **Home is the community one is in; Explore is only for finding others; writing comes first** (the owner: “that link gives the person experience that what we have for old.baroda.app. Like, because he is a user, he is not an explorer at the moment”). Home shows the parts of the community as large tiles, as in the original. Explore shows only other communities. A blog goes straight to the Library; a review is optional. Every member of a listed community can share its link and QR code. Live on the private site. |
+| 2.282 | 2026-12-30 | §21.71 (new) **The Admin designs the community: which parts it has, and who may do what** (the owner: “all this customizable… so that he can design his community appropriately for his intended members”). Library, Contracts, Marketplace, Academy and Log sheets can each be switched on or off; for each deed the Admin says everyone, only the Admin, or chosen people. Live on the private site. |
+| 2.283 | 2026-12-30 | §21.72 (new) **Questions to sellers: not asked at the start, and each can be removed** (the owner: “I found a bit confusing about the 5 questions… there is no way for doing any changes or removing”). Live on the private site. |
+| 2.284 | 2026-12-30 | §21.73 (new) **A percentage of what the Admin earns goes into the discount pool, if they want** (the owner: “from that net profit, how much he wants to, give it or contribute to the INR discount pool. So that is also customizable and optional”). Live on the private site; it moves something only once real payments run. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -4091,6 +4095,8 @@ The Admin chooses three things when the community starts, and can change each of
 
 **The Admin’s own questions to sellers, explained**
 
+*(added 2026-12-30, 2.283: they are not asked at the start any more, and each can be removed, see 21.72.)*
+
 The owner couldn’t see what the “up to 5 questions” of 21.41 are for. The page now shows it on three examples to tap:
 
 | Community | The Admin asks once | A seller answers, beside the thing |
@@ -4948,6 +4954,8 @@ On the first day it shows the community, how many people are there, and one next
 
 **Not part of it, to be talked about next:** a parent who sees only their own child’s attendance.
 
+*(added 2026-12-30, 2.281: what this chapter shows of one’s own community stands on Home now, and Explore shows only other communities, see 21.70.)*
+
 ### 21.66 Log Sheets: Each One Sees Only Their Own Line
 
 *Added 2026-12-28 (2.277). The owner, to the proposal made after 21.65: “Yes, build the third choice for log sheets”. It adds to 21.51. **Live on the private site.** What is Claude’s suggestion and not yet confirmed is marked “(reading)”.*
@@ -5073,6 +5081,74 @@ Example: Vishal sends 100 points to Sneha at old.baroda.app. In the copy his poi
 - Deleting an uploaded file there only makes the copy forget it, so that a file the live sites use can’t be lost. *(reading)*
 - Search engines are told not to list it.
 - All three sites share the speed of the one server.
+
+### 21.70 Home Is the Community One Is In
+
+*Added 2026-12-30 (2.281). The owner compared the three addresses and likes old.baroda.app most, for “the design, the UI, the simplicity”: there one sees at once that one can write blogs, that the system puts them on shelves, and that there are contracts, a marketplace, log sheets, points to send. He wants the same for whoever comes to a community by its link: “because he is a user, he is not an explorer at the moment”. It adds to 21.59, 21.60, 21.65 and 21.61. What is Claude’s suggestion is marked “(reading)”. **Live on the private site.***
+
+1. **Home** shows one community: on top who one is there (name, points, how much the points take off, members), then its parts as large tiles with one line each: Library, Contracts, Marketplace, Academy, Log sheets, Send points. Under them what is going on, and the ways to what is new, to invite someone and to read about the community.
+2. A tile says what this person can do there. Example: where only the Admin writes, the Library says “Read blogs”; where everyone does, “Read and write blogs”.
+3. Whoever is in several communities changes between them at the top of Home. Whoever is in one sees nothing of others there.
+4. **Explore** shows only communities one is not in, and the way to start one. *(This changes 21.65: what Explore showed of one’s own community stands on Home now, under “What is new here” or “What comes next”. The order of 21.65 stays.)*
+5. The pages of one’s community light up “Home” at the bottom, not “Explore”. *(reading)*
+6. **Writing comes first.** The page to write a blog has “Put it in the Library” and “Save it only for me”. After the first one says what the blog is about, and it stands on the right shelf by itself. A review for points stands below, marked “if you like”; a blog doesn’t need it.
+7. Contracts are between giver and taker, sales between seller and buyer, as before. No review comes in between.
+8. **The link and the QR code** of a listed community can be shared by every member, not only by the Admin. For a community that is not on the list only the Admin shares them. *(reading)*
+9. Whoever opens the link sees the tiles of that community before joining, exactly those a new member would have, and comes to its Home after joining.
+
+*In the long run what is at new.baroda.app is to stand at baroda.app, the address that Cashfree has approved (the owner, 30 December 2026). The day is not decided.*
+
+### 21.71 The Admin Designs the Community
+
+*Added 2026-12-30 (2.282). The owner: “what features the admin would like to… keep on for his community”, and “who can write blogs in his community, who can post items on marketplace, be it individual… or be it as a shop… If there are contracts, then who can be buyers, who can be sellers”. **Live on the private site.***
+
+| Part | What the Admin says about it |
+| --- | --- |
+| Library | on or off; who can write blogs |
+| Contracts | on or off; who can give work; who can take work |
+| Marketplace | on or off; who can sell single things; who can open a shop |
+| Academy | on or off; who can teach |
+| Log sheets | on or off; who can have a log sheet |
+
+1. For each “who” there are three answers: **everyone**, **only the Admin**, or **people the Admin chooses** from the members. The Admin can always do it, where the part is on.
+2. As long as the Admin says nothing, everything is on and for everyone. Nothing changed for the communities that existed on 30 December 2026.
+3. The page shows on top what the members will see on Home, and changes with every tap. It can start from an example: everything, a tuition, a bazaar, a writers’ club. After starting a community this page comes by itself; later it is under “Design your community”.
+4. **Switched off** means: nothing new begins there and it is no longer listed. Contracts, orders, lessons and log sheets that run go on to their end. Nothing is deleted, and switched on again it is all back. *(reading)*
+5. **The Marketplace can be switched off only while the Admin is alone** in the community, because the members’ points are worth something in it (21.42 said that an open one can’t be closed at all; being alone is the only exception). In a community with points only, rupees still need the vote of 75% (21.43). *(reading)*
+6. A change of “who” counts for what begins after it. Example: Sneha sells a cake, then the Admin says “only me”. The cake stays on sale; a second one she can’t add. *(reading)*
+7. Every change is written down for everyone (21.44). That people were chosen can be read there; who they are only the Admin sees. *(reading)*
+8. Whoever may not do something reads why, for example “Here only Vishal, the Admin, can write blogs.” The rule is checked on the server, not only on the page.
+9. While the members choose a new Admin (21.50), “only the Admin” means nobody. A new Admin finds the design as it is and can change it.
+
+### 21.72 Questions to Sellers
+
+*Added 2026-12-30 (2.283). It adds to 21.41 and 21.44. **Live on the private site.***
+
+1. The questions are not asked any more when a community is started. A community begins with none.
+2. The Admin finds them on the page of the community, on the page of the design and in the Marketplace, under “Questions to sellers”. Each one can be changed or removed at any time, or all at once.
+3. While a question stands, everyone who puts something on sale answers it. A new question counts for what is put on sale after it. Answers that were given stay beside the thing, also when the question is gone. *(reading)*
+
+### 21.73 A Part of the Admin’s Share for the Discount Pool
+
+*Added 2026-12-30 (2.284). The owner compares the Admin to a pilot who reads many gauges before acting, and asks for one more: which percentage of the net profit from the split goes into the ₹ discount pool. It adds to 21.29, 21.40 and 21.56. **Live on the private site.***
+
+1. The Admin sets two whole numbers: **what they put aside for tax and costs** (0 to 99%), and **how much of the rest goes into the pool** (0 to 100%). VGC can’t know the tax of a person, so the first number is the Admin’s own. *(reading)*
+2. Both begin at 0: nothing goes in by itself until the Admin wants it. They can be changed at any time and count for sales that end after the change.
+
+| Example: a sale of ₹400, the seller keeps 80% | ₹ |
+| --- | --- |
+| The Admin’s share, 20% | 80.00 |
+| For tax and costs, 30% of it | 24.00 |
+| Left | 56.00 |
+| Into the pool, 20% of what is left | 11.20 |
+| Stays with the Admin, besides the ₹24 | 44.80 |
+
+3. It is reckoned when the sale is over and stays: after the days for problems (21.54), not at the payment. If money goes back, nothing goes in. The sum is rounded down to the paisa.
+4. No money moves by this. It stays in the Admin’s account and the pool grows by the sum, as if they had added it themselves. What is in the pool can’t be taken out again; it leaves only as discounts (21.29).
+5. What the Admin sells themselves brings no share, so nothing goes in from it. *(reading)*
+6. **Practice orders move nothing.** Until real payments run, the page shows the reckoning with the practice sales of the last 30 days, or with ₹1,000 as an example.
+7. The page also shows what 1,000 points take off now, and what they would take off after one more month like this.
+8. Only the Admin sees this page and these numbers (21.41). The members see how much is in the pool, as before. A new Admin begins at 0. *(reading)*
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
