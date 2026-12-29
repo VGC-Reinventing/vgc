@@ -225,6 +225,7 @@
 | 2.283 | 2026-12-30 | §21.72 (new) **Questions to sellers: not asked at the start, and each can be removed** (the owner: “I found a bit confusing about the 5 questions… there is no way for doing any changes or removing”). Live on the private site. |
 | 2.284 | 2026-12-30 | §21.73 (new) **A percentage of what the Admin earns goes into the discount pool, if they want** (the owner: “from that net profit, how much he wants to, give it or contribute to the INR discount pool. So that is also customizable and optional”). Live on the private site; it moves something only once real payments run. |
 | 2.285 | 2026-12-30 | §21.74 (new), a note in §21.73 **The Admin has an INR wallet** (the owner: “there should be an inr wallet that shows his earnings. You know share of revenue he is getting. It will be easy for him to compare and verify it with his bank statement”). Live on the private site; practice sales until real payments run. |
+| 2.286 | 2026-12-30 | §21.75 (new), a note in §21.74 **Sellers have the INR wallet too, and the expense log of §10 is back** (the owner, asked whether sellers should get the wallet: “Yes that would be great. Also give expense log too”). All options of §10.2 to §10.5; the public ledger of outflows (§10.7) does not come back. New: whether an expense was for one’s work here, so that the wallet shows what is left. Live on the private site. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5176,6 +5177,40 @@ Example: Vishal sends 100 points to Sneha at old.baroda.app. In the copy his poi
 9. The card on Home shows an Admin their share of this month in that community. The wallet opens from there, from the community’s page and from Profile. Members who are no Admin don’t have it on their pages. *(reading)*
 10. **Practice sales are marked as practice and never added to real money.**
 11. *To come with the real payments:* the bank will often show several sales as one sum, a working day later, and with a reference of the payment company. Then the lines are to be grouped as they arrive, with that reference and the fee taken off. Whose part the fee comes from is still open.
+
+**Note (2.286, 2026-12-30):** sellers have this wallet too, see §21.75. Its headline is now everything a person earned: the share as an Admin, the part as a seller and the discounts got, less what was given back.
+
+### 21.75 The INR Wallet for Sellers, and the Expense Log
+
+**Who:** the wallet of §21.74 is there for whoever looks after a community with a marketplace, sells something for rupees, or once did. The expense log is there for every member. Both are seen only by the person themself; an Admin does not see a member’s.
+
+**The wallet of a seller.** Each sale stands with the seller’s part and how it was made, each discount got from an Admin with the way and the reference, and each refund on a line of its own. The headline is what was earned; below it stands what should be in the bank. Cash is named apart, because it is on no bank statement. If more was given back than earned, the number is below zero and the page says so. A refund is always the whole price (§21.43), so it is larger than the part the seller had got; the wallet shows both.
+
+*Example:* a cake for ₹400, the seller keeps 80%. +₹320. The order goes back: −₹400. The seller is ₹80 behind, and the Admin’s ₹80 stay.
+
+**The expense log** (§10, brought back with its options):
+
+| Asked | Choices |
+| --- | --- |
+| Amount, day of payment | 1 paisa to ₹1,00,00,000; not a day still to come |
+| For my work here, or personal | new |
+| What it was for | the 15 kinds of §10.4, each with its exact ones. New under Office & Business: Materials / Ingredients, Goods Bought to Sell, Packing, Rent of a Shop / Room |
+| How it was paid | the 10 ways of §10.3, with the app, bank or service, and the reference; both optional |
+| Something to remember | optional |
+
+An expense is **pending** until its writer marks it as settled, for example when a friend has paid their half back. Pending: it can be changed and deleted, and deleted means erased. Settled: it stays as it is for good, after a confirmation.
+
+**To look at:** month by month, or between two days; search in all words; filters for kind, way to pay, work or personal, pending or settled. The overview shows pending and settled, what it was for, how it was paid, and month by month.
+
+**What is left.** Under the wallet stands what was spent for one’s work in that month, and what is left. Personal expenses stay out. With practice sales it says “would be left, if these sales were real”. For one community alone nothing is taken off, because expenses are for all of a person’s work together. Nothing here moves money, and no expense changes a share, a percentage or the pool.
+
+*Example:* earned ₹320 with a cake, flour and box ₹120. ₹200 is left.
+
+**Not brought back:** the ledger of the platform’s own outflows (§10.7). It showed what VGC paid out of the money it held; here VGC holds none, and money is private.
+
+**Entrances:** the wallet from the card on Home, from Profile and from the orders one sells; the log from the wallet and from Profile.
+
+**Open:** the form for the deletion of an account (`process_erasure`) does not yet erase expenses; the person can delete the pending ones, not the settled ones. A photo of the bill is not offered, because uploaded pictures can be opened by anyone who has the address.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
