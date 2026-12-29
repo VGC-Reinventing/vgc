@@ -224,6 +224,7 @@
 | 2.282 | 2026-12-30 | §21.71 (new) **The Admin designs the community: which parts it has, and who may do what** (the owner: “all this customizable… so that he can design his community appropriately for his intended members”). Library, Contracts, Marketplace, Academy and Log sheets can each be switched on or off; for each deed the Admin says everyone, only the Admin, or chosen people. Live on the private site. |
 | 2.283 | 2026-12-30 | §21.72 (new) **Questions to sellers: not asked at the start, and each can be removed** (the owner: “I found a bit confusing about the 5 questions… there is no way for doing any changes or removing”). Live on the private site. |
 | 2.284 | 2026-12-30 | §21.73 (new) **A percentage of what the Admin earns goes into the discount pool, if they want** (the owner: “from that net profit, how much he wants to, give it or contribute to the INR discount pool. So that is also customizable and optional”). Live on the private site; it moves something only once real payments run. |
+| 2.285 | 2026-12-30 | §21.74 (new), a note in §21.73 **The Admin has an INR wallet** (the owner: “there should be an inr wallet that shows his earnings. You know share of revenue he is getting. It will be easy for him to compare and verify it with his bank statement”). Live on the private site; practice sales until real payments run. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5149,6 +5150,32 @@ Example: Vishal sends 100 points to Sneha at old.baroda.app. In the copy his poi
 6. **Practice orders move nothing.** Until real payments run, the page shows the reckoning with the practice sales of the last 30 days, or with ₹1,000 as an example.
 7. The page also shows what 1,000 points take off now, and what they would take off after one more month like this.
 8. Only the Admin sees this page and these numbers (21.41). The members see how much is in the pool, as before. A new Admin begins at 0. *(reading)*
+
+*Note, 2026-12-30 (2.285): point 3 said that nothing goes in if money goes back. That did not fit 21.43, where the seller gives back the whole price and the Admin’s share stays with the Admin. So the percentage counts for every sale whose days are over, also when the order went back. If the Admin has changed since the payment, nothing goes in, because the share went to the last one.*
+
+### 21.74 The Admin’s INR Wallet
+
+*Added 2026-12-30 (2.285). The owner: “To give a better understanding to admin he there should be an inr wallet that shows his earnings. You know share of revenue he is getting. It will be easy for him to compare and verify it with his bank statement.” The look is the original’s: its wallet card, and under it the passbook by day. **Live on the private site.***
+
+1. **It is a record, not a purse.** VGC holds no money (21.42). The Admin’s share goes straight to their own bank account, and the wallet lists what should be there. Nothing can be paid in or taken out.
+2. **One month at a time,** like a bank statement, with the days by the clock of India. On top stands the Admin’s share of all sales of that month.
+3. A line for every sale: the thing, the order number and the Admin’s share. A tap shows how it was made.
+
+| Example: order 49, a chocolate cake for ₹400 | ₹ |
+| --- | --- |
+| Points take off | 2.00 |
+| The buyer paid | 398.00 |
+| The seller’s part, 80% | 318.40 |
+| The Admin’s part, 20% | 79.60 |
+
+4. The bank account of a person is one, so the wallet is one for all their communities, with a choice between them. What else passes through the same account is there too, on lines of its own: what they sold themselves, discounts they sent to sellers with the reference number (21.56), discounts they got, and what they gave back as a seller. *(reading)*
+5. A discount given in cash is shown, and doesn’t count for the bank. One that the seller says never came is crossed out and doesn’t count. *(reading)*
+6. The share stands there from the moment the buyer pays, and it stays, also if the order goes back later (21.43).
+7. Every payment keeps who the Admin was at that moment. So a former Admin still finds what they earned, and a new one doesn’t see it.
+8. **Only that person sees it** (21.41). Who bought something is not said, also not to the Admin.
+9. The card on Home shows an Admin their share of this month in that community. The wallet opens from there, from the community’s page and from Profile. Members who are no Admin don’t have it on their pages. *(reading)*
+10. **Practice sales are marked as practice and never added to real money.**
+11. *To come with the real payments:* the bank will often show several sales as one sum, a working day later, and with a reference of the payment company. Then the lines are to be grouped as they arrive, with that reference and the fee taken off. Whose part the fee comes from is still open.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
