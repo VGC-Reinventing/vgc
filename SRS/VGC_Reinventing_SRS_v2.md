@@ -230,6 +230,7 @@
 | 2.288 | 2026-12-30 | §21.77 (new) **The VGC in communities stands at baroda.app** (the owner: “flip the addresses of Baroda.app and new.baroda.app so that people can now start using it officially. Then we will integrate cashfree too after this flip… nature of business is still a marketplace”). The rupee version made for Cashfree is at new.baroda.app. New: public pages for visitors with the open communities on the front page, own Terms, Privacy, Refunds and Prices, and a deletion of an account that covers the communities and the expense log. |
 | 2.289 | 2026-12-30 | §21.78 (new) **The public pages after the owner’s look, and whose part the payment company’s fee comes from.** The front page is a letter (the owner: “it should be a letter that welcomes people to use this platform”). The communities have a page of their own. WhatsApp comes first on Contact. Prices: taxes, a clearer list, what points take off, who pays for what. The fee comes out of the Admin’s part, which closes the open point of §21.55 and §21.74 *(reading)*. |
 | 2.290 | 2026-12-30 | §21.79 (new) **Three types of communities, and a clock for each community.** The owner: “there can be 3 types of communities”: points only, rupees only, or both. In a community with rupees only there are no points at all and no six-month clock, so a parent who only pays for a tuition stays for as long as they like. Where there are points, the clock counts for each community by itself, and whoever runs out of time loses only the place there, never the VGC account. What is missing can come later with 75% of the members. The type takes the place of the question “What do people come here for?” (§21.65). |
+| 2.291 | 2026-12-30 | §21.80 (new) **The common pool, for use.** The owner: “it’s a modified PTS… only in points, which it shows depositor. How much points they deposited and how much they will get in hand, if they withdraw it right now.” Members store points under their own code, see each day what they would get, and take them out whenever they like. Or they use points up, with the Admin’s yes, and hours come back: 24 hours for 12,000 points. A graph shows what 100 stored points were worth. A fulfilled contract gives its giver hours back too. Whoever runs out of time but has points stored is asleep instead of out. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5344,6 +5345,58 @@ The question of the owner: Ravi is the Admin of a community and sells something 
 **In the server:** `communities.no_points` and `points_from`; `community_members.zero_at`, `clock_next`, `clock_step`, `clock_out_at`. `community_clock_set` winds the clock after every change of a wallet, `community_clock_tick` does what time does whenever someone looks at Home or at the community, and `community_clock_end` ends the place. `POST communities/{id}/rupees_only` with `look` says what is in the way.
 
 **Not built yet:** hours given back (a contract, using up points) are not counted, and points can’t be stored in the common pool. Both come with the common pool view.
+
+### 21.80 The Common Pool, for Use
+
+*Added 2026-12-30 (2.291). The owner on 28 December: “It’s a modified PTS basically”, “only in points, which it shows depositor. How much points they deposited and how much they will get in hand, if they withdraw it right now.” On 30 December: “Ok go ahead and build the common pool feature for communities as we have discussed.” The rules are those he fixed on 21 and 22 December (the page “The common pool” of the fixed rules); none of them changed. What Claude decided while building is marked “(reading)”. Live at baroda.app.*
+
+**Where it is.** Every community with points has one, also a community with points only. With rupees only there is none. It has a tile on Home (“Common pool: You get 16,982 now”), a card on the page about points, a line on the community’s page, and its own page.
+
+**The page of the pool**
+
+1. On top: what one would get now for everything one has stored, and what one put in.
+2. The pool itself: all points in it, how many of them members have stored, how many were used up. Everyone in the community sees these three numbers. What one person has stored, only that person sees.
+3. Every deposit on its own, with its day and what it would bring now, and a button to take it out.
+4. A graph of what 100 stored points were worth: 7 days, 30 days, or all. It is level until the next change, as the rate graph of the original PTS page. It goes up when points are used up and down when points are stored, and never falls below 100.
+5. What one did here before, with the row of the ledger, and the Admin’s words when they said no.
+
+**Storing**
+
+6. 2.5% are shared equally among the other active members, and what can’t be shared equally goes to the Admin’s pool. The rest stands under a code of its own and leaves the wallet.
+7. Before the yes, the page says: how many are shared, how one’s points per hour change, what one would get by taking them straight out again, and how many are always one’s own. If the points per hour fall to 0, it says that six months begin.
+8. A code is taken out whole, at any time. It brings the stored points × all points in the pool ÷ all stored points, less 2.5% for the others again.
+
+**Using up**
+
+9. 24 hours come back for 12,000 points, rounded to the nearest whole hour. So it begins with 251 points. The points leave the wallet only when the Admin says yes, and never come back.
+10. The Admin sees with each question: the wallet and the points per hour before and after, since when the member is here, how many works were reviewed, and how much was used up before. Not what the member has stored. They answer yes or no, and can say why. *(what is shown: reading)*
+11. One question at a time. The member can take it back until it is answered.
+12. At least one hour always counts. Whoever would get back more hours than have passed gets all but one, and the page says so before. *(reading)*
+13. Below 500 points per hour, using up lowers the rate instead of raising it. The page says so.
+14. Points used for a discount go into the pool as before, but give no hours back: they already took something off a price. *(reading)*
+
+**Contracts**
+
+15. When a contract is fulfilled, its giver gets hours back, so that their points per hour stay about the same: points given × own hours ÷ points in the wallet before. This was in the fixed rules from the start and now really happens. The contract’s page says how many hours it was, only to the giver.
+
+**A place that sleeps**
+
+16. Whoever is at 0 points per hour for six months loses the place (21.79). With points stored, the place sleeps instead: the wallet is shared out, the stored points stay under their code.
+17. Taking them out wakes it, and so do points that someone sends. The hours then begin anew. Home and the community’s page say so to the one it is about, and the members see it when they send points.
+
+**The Admin**
+
+18. The Admin can neither store nor use up, also not from the own wallet. What someone had stored before becoming Admin they can take out. *(second sentence: reading)*
+
+**When someone goes**
+
+19. Whoever leaves on their own keeps what they stored; to take it out, they join again. *(reading)*
+20. When an account is deleted, its stored points count as used up, so they belong to everyone who stores. *(reading)*
+21. A community can’t be deleted while someone’s place there sleeps with stored points. *(reading)*
+
+> **Example.** Asha has 20,000 points and stores 10,000. 250 are shared with the others, 9,750 stand under her code. The pool then holds 1,33,750 points, 89,750 of them stored. Leela uses up 12,000 with the Admin’s yes, and 24 hours come back to her. The pool holds 1,45,750. Asha takes hers out: 9,750 × 1,45,750 ÷ 89,750 = 15,833. 395 are shared, and 15,438 arrive in her wallet.
+
+**Checked on the server** with made-up members in a community that erased itself: the example to the last point, also with 40 members sharing; very large numbers; an empty pool; a second tap on every button; every refusal; sleeping and waking; a change of the Admin; a deleted account. All points together stayed the same each time, and the chain of the ledger had no break.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 

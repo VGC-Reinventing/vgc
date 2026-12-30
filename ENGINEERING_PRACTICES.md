@@ -956,6 +956,35 @@ needs a login) into a function run first.
 
 ---
 
+**One `db.add` or `db.patch` takes about a second on this server; the bulk
+forms write many rows at once.** Found 2026-12-30: sharing a fee among 40
+members, one `db.add` each, took 42 seconds; with bulk writes the whole request
+takes 3 to 6. For a write per person, collect the rows first:
+
+```xanoscript
+db.bulk.add community_point_days {
+  allow_id_field = false
+  items = $new_rows
+} as $added
+
+db.bulk.patch community_points {
+  items = $changed   // [{id, points}, …]
+} as $written
+```
+
+`function/community_points_share.xs` is the example, and the one place that
+gives points to many members at once.
+
+**Made-up people for server tests.** A user id that belongs to nobody (9900xx)
+works as a member in every `community_*` and `common_*` function, so no account
+is created. The Admin of the test community has to exist, because
+`community_ledger_code` refuses an empty name: use test member 34. Let the test
+delete by its own exact ids at the end.
+
+**Ask `api:blocks/front` whether the site is well, not the page of one
+community.** On 2026-12-30 `landing/4` answered 404 right after a push. The push
+was fine: the community had been deleted by its Admin two minutes earlier.
+
 ## 3. Xano sync discipline
 
 Live workspace is the source of truth; the `XANO/` tree mirrors it.
