@@ -229,6 +229,7 @@
 | 2.287 | 2026-12-30 | §21.76 (new) **The expense log is only a record** (the owner: “the expense is more like a record… It just track expense. It doesn’t do any deduction or anything”; his mother could not write hers down in the original, because her INR wallet was empty). No balance is asked, nothing is refused for want of money. Date and time; category, subcategory, remark. Whoever has an INR wallet may choose, for each expense, to have it taken off there; at first it is just an entry. The overview shows the subcategories. Changes parts of §21.75. Live on the private site. |
 | 2.288 | 2026-12-30 | §21.77 (new) **The VGC in communities stands at baroda.app** (the owner: “flip the addresses of Baroda.app and new.baroda.app so that people can now start using it officially. Then we will integrate cashfree too after this flip… nature of business is still a marketplace”). The rupee version made for Cashfree is at new.baroda.app. New: public pages for visitors with the open communities on the front page, own Terms, Privacy, Refunds and Prices, and a deletion of an account that covers the communities and the expense log. |
 | 2.289 | 2026-12-30 | §21.78 (new) **The public pages after the owner’s look, and whose part the payment company’s fee comes from.** The front page is a letter (the owner: “it should be a letter that welcomes people to use this platform”). The communities have a page of their own. WhatsApp comes first on Contact. Prices: taxes, a clearer list, what points take off, who pays for what. The fee comes out of the Admin’s part, which closes the open point of §21.55 and §21.74 *(reading)*. |
+| 2.290 | 2026-12-30 | §21.79 (new) **Three types of communities, and a clock for each community.** The owner: “there can be 3 types of communities”: points only, rupees only, or both. In a community with rupees only there are no points at all and no six-month clock, so a parent who only pays for a tuition stays for as long as they like. Where there are points, the clock counts for each community by itself, and whoever runs out of time loses only the place there, never the VGC account. What is missing can come later with 75% of the members. The type takes the place of the question “What do people come here for?” (§21.65). |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5294,6 +5295,55 @@ The question of the owner: Ravi is the Admin of a community and sells something 
 **Open:** Cashfree has to confirm that the platform’s part may be exactly the fee, and who answers when a buyer’s bank takes a payment back after it was divided: by their pages it is taken from the balance of the platform first.
 
 *Note, 2026-12-30: point 9 is confirmed. The owner: “Yes, the fee comes out of the Admin's part.” Points 10 and 11 were explained to him in the same message, and he had nothing against them.*
+
+### 21.79 Three Types of Communities, and a Clock for Each
+
+*Added 2026-12-30 (2.290). The owner: “Let me fix some community rules. You see there can be 3 types of communities.” His reason: in a community that works with rupees only, everyone stays at 0 points per hour, so after six months they would all be closed: “I think for such communities, leaving vgc is not acceptable for sure.” He said yes to the proposal the same day (“Yes I agree with your all thoughts”). It changes what 21.23 and the fixed rules said about losing the account, and takes the place of the question “What do people come here for?” of 21.65. What Claude decided while building is marked “(reading)”. Live at baroda.app.*
+
+**The three types**
+
+| | Points only | Rupees only | Points and rupees |
+| --- | --- | --- | --- |
+| Things are | free, or cost points | free, or cost rupees | free, or cost points or rupees |
+| Points take a part off a price | no | no | yes |
+| Contracts and reviewed work | yes | no: a job is bought as a service | yes |
+| Common pool | yes | no | yes |
+| First on Home | reviewed work and contracts | lessons, things for sale, notes | your own points and what they bring in the common pool |
+| Clock of six months | runs | never | runs |
+
+1. The Admin chooses the type at the start. Nothing is chosen beforehand, and each type has an example and says who can stay.
+2. In a community with rupees only, the word “points” appears nowhere: no wallet, no ledger, no pools, no discount, no sending. Its addresses for these lead to its own page. A test there gives marks.
+3. A thing can stand in several communities. In each it has only what that community knows: its price in rupees in one, its price in points in another. A thing that would have no price in a community can’t be put there.
+4. The type stands on the page of the community, on its landing page and in the list, so people know it before they join.
+
+**The clock**
+
+5. It counts for each community by itself: points in the wallet there ÷ the hours since joining there, rounded. When that is 0, 4,380 hours begin, half a year. Anything that lifts it above 0 stops the clock, also a gift. The next time it starts from the beginning.
+6. A new member starts at 0, so the first points have to come within six months. This is said before anyone joins.
+7. Two emails only: when it starts, with the day it ends, and 7 days before that day. In the last 30 days a line stands on Home too.
+8. **Whoever runs out of time loses the place in that community only. The VGC account and all other communities stay.** The points left there are shared equally among the members whose own rate is above 0. What can’t be shared equally goes to the Admin’s pool.
+9. Whoever comes back starts fresh, with 0 points and the full six months. *(reading)*
+10. A contract, an order, a seat or a subscription that still runs goes to its end first. *(reading)*
+11. The Admin of a community has no clock there. *(reading)*
+12. With points and rupees, someone who only buys is also out after six months at 0. The form and the vote say so. So a tuition is better off with rupees only.
+
+> **Example.** Meena’s mother pays for a tuition in a community with rupees only. She never earns a point there, and she stays for years. She also joined a community with points and rupees and did nothing there: after six months at 0 she is out of that one. The tuition and her account stay as they are.
+
+**Changing the type**
+
+| From | To | How |
+| --- | --- | --- |
+| Points only | Points and rupees | 75% of all members say yes (21.46) |
+| Rupees only | Points and rupees | 75% of all members say yes. Everyone’s clock starts that day with the full six months, and the hours count from that day |
+| Points and rupees | Rupees only | The Admin alone, but only while nobody there would lose a point: nobody has any, no contract is open, no work waits for its review, nothing that was paid with points still runs, and nothing there costs only points. The page says what is in the way |
+
+13. Both votes work like the one of 21.46: they open by themselves at 75%, or the Admin closes them for good.
+14. When a community becomes rupees only, what is left in the ₹ discount pool is the Admin’s own again. It never left their account. *(reading)*
+15. A community that existed before counts as before: points only without a marketplace in rupees, both with one.
+
+**In the server:** `communities.no_points` and `points_from`; `community_members.zero_at`, `clock_next`, `clock_step`, `clock_out_at`. `community_clock_set` winds the clock after every change of a wallet, `community_clock_tick` does what time does whenever someone looks at Home or at the community, and `community_clock_end` ends the place. `POST communities/{id}/rupees_only` with `look` says what is in the way.
+
+**Not built yet:** hours given back (a contract, using up points) are not counted, and points can’t be stored in the common pool. Both come with the common pool view.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 

@@ -787,6 +787,18 @@ writes the key. Two safe patterns: filter in the stack
 or write the null explicitly on every insert. Prefer the stack filter — it
 cannot be broken by the next `db.add` that forgets the field.
 
+### `output` on a query with `paging` needs the `items.` prefix.
+Because the answer is a wrapper, write `output = ["itemsTotal", "items.id", "items.title"]`.
+Without the prefix the rows come back empty, and nothing complains.
+
+### A line inside `data = {…}` that ends in a bare `0` is stored as null.
+Put the zero in a variable first (`var $nothing { value = 0 }`) and use that.
+Seen 2026-12-30 while a community changed its type (`community_points_off.xs`).
+
+### Two source files may not differ only in upper and lower case.
+macOS treats `Kinds.tsx` and `kinds.ts` as one module path, and TypeScript stops
+with TS1149. Give the screen a name of its own (`KindPick.tsx`).
+
 ### A bare `now` in a comparison that is stored as a value is always true.
 
 `value = ($t < now)` gave `true` for a date in the future. In an `if`, a
