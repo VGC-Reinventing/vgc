@@ -233,6 +233,7 @@
 | 2.291 | 2026-12-30 | §21.80 (new) **The common pool, for use.** The owner: “it’s a modified PTS… only in points, which it shows depositor. How much points they deposited and how much they will get in hand, if they withdraw it right now.” Members store points under their own code, see each day what they would get, and take them out whenever they like. Or they use points up, with the Admin’s yes, and hours come back: 24 hours for 12,000 points. A graph shows what 100 stored points were worth. A fulfilled contract gives its giver hours back too. Whoever runs out of time but has points stored is asleep instead of out. |
 | 2.292 | 2026-12-31 | §21.81 (new) **One flow after a blog, a place of one’s own, and the link of a thing.** The owner tried the site without any community: a blog leads nowhere, its four uses are separate paths, Profile has too many tiles. “These 4 things should be a single flow and not seperate paths.” Now one page asks where a blog may go, with four switches. Every member over 18 is “by default admin of his own unlisted community”, so nothing they make ends in nothing. What stands somewhere has a link that opens without an account. Profile shows four things with their numbers; Home without a community shows what one made. |
 | 2.293 | 2026-12-31 | §21.82 (new) **Young members in your care.** The owner: “use a better vocabulary instead of your children where existing members act as parent or guardian for helping members below 18 to get registered.” The page and its row on Profile are now called “Young members in your care”; the adult is always “parent or guardian”. Only words changed, no rule. |
+| 2.294 | 2026-12-31 | §21.83 (new) **The seller sets how long a delivery takes.** The owner: “There is a 30 days cap … every single time it is not possible to meet this strict 30 days thing”; the seller “should fill in … maximum number of days a product may take to be delivered once an order is placed … instead of the strict 30 days policy.” In the communities the number is now the seller’s own, 1 to 365, and the buyer sees the last day before ordering. Replaces the 30 days of 21.54. Open: how a thing that takes longer than 30 days is paid in real rupees, because the payment company holds a payment for 45 days at most (21.10). |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5470,6 +5471,29 @@ Whoever says yes for a member under 18 can be a guardian, not only a parent. So 
 | Privacy | Children; a parent sees… | Members under 18; the parent or guardian sees… |
 
 “Parent or guardian” stands wherever the adult is meant, as in the original (2.1.2). Examples about a family, such as Meena’s mother and the attendance sheet, stay as they are.
+
+### 21.83 The Seller Sets How Long a Delivery Takes
+
+*Added 2026-12-31 (2.294). The owner, after trying to sell something: “There is a 30 days cap … there can be some products, where you have to actually take an order and then manufacture it, then ship it, and in shipment there can be delays because the distance is too much … So every single time it is not possible to meet this strict 30 days thing … he should fill in the approximate, or say on the safe side, maximum number of days a product may take to be delivered once an order is placed … The seller needs to do calculation on his own, and … he specified that number instead of the strict 30 days policy.” What Claude decided while building is marked “(reading)”. Live at baroda.app.*
+
+This replaces “It comes: 30 days at most” in the table of 21.54. The original had the same idea with 1 to 90 days (2.20). The earlier version at new.baroda.app keeps its 30 days (21.10).
+
+1. For everything that is delivered or done once (a thing to keep, a thing to borrow, a digital thing, access for always, a job), the seller must say how many days it takes at most, from the order until the buyer has it. Without this number it can’t be put on sale.
+2. The number is the seller’s own: 1 to 365. *(a year at most: reading)*
+3. The form says what to count: buying the material, making it, packing, the way there, and some days for delays. It shows on which day someone who orders today has it.
+4. The buyer reads “It comes within 35 days” on the page of the thing, and “With you by Thu, 4 Feb at the latest” before ordering. *(the second line: reading)*
+5. When the seller says yes to an order, they name the day. It can be sooner than the number says, never later.
+6. The rest stays: when the promised day is over and nothing came, the buyer can cancel at once; 7 days later it goes back by itself, and the whole price comes back.
+7. If the seller changes the number later, orders that run already keep theirs.
+8. The day of a ticket stays within 30 days of the order, and a pass within 31.
+
+**Real rupees: still open**
+
+The payment company holds a payment for 45 days at most. After that the money goes to VGC and not to the seller (21.10). That is where the 30 days came from. Points and free things don’t need the limit. As long as orders in rupees are practice, nothing can go wrong. When real payments begin, the server refuses a payment in rupees at the order for something that takes longer than 30 days, until it is decided how it is paid instead.
+
+> **Example.** Meena carves chairs after they are ordered: 20 days to make one, 10 on the way, 5 to be safe. She writes 35. Ravi reads on 31 December that it is with him by 4 February at the latest, and orders. Meena says yes and names 30 January. On 31 January nothing has come: Ravi can wait, or cancel and get everything back.
+
+**Checked on the server** with test members, undone at the end: no number and 366 days are refused; an order over 60 days runs with points; a day later than the listing is refused; a real payment that has waited 50 days can’t be “put right” any more, a practice order can.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
