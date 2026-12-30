@@ -5293,6 +5293,8 @@ The question of the owner: Ravi is the Admin of a community and sells something 
 
 **Open:** Cashfree has to confirm that the platform’s part may be exactly the fee, and who answers when a buyer’s bank takes a payment back after it was divided: by their pages it is taken from the balance of the platform first.
 
+*Note, 2026-12-30: point 9 is confirmed. The owner: “Yes, the fee comes out of the Admin's part.” Points 10 and 11 were explained to him in the same message, and he had nothing against them.*
+
 ## Appendix A — Standard Activity Table (Version 1.0)
 
 **Effective from:** Platform launch date
