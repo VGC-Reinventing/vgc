@@ -5503,7 +5503,7 @@ The payment company holds a payment for 45 days at most. After that the money go
 **The seller’s choice**
 
 1. For everything that is delivered or done once, the seller chooses when the buyer pays: all of it with the order, or in two parts. In two parts they write two prices: with the order, and when it is ready. The page shows both together. It works in rupees, in points, and with both.
-2. How big the advance is, is the seller’s own decision. There is no upper limit; each part is at least ₹1 or 1 point.
+2. How big the advance is, is the seller’s own decision. There is no upper limit; each part is at least ₹1 or 1 point. *(Confirmed by the owner on 2026-12-31: “No limit, the seller decides how much she wants.”)*
 3. A price in rupees for something that takes longer than 30 days is always in two parts, because the payment company holds a payment for 45 days at most (21.10). With points the seller is free. *(reading)*
 4. The buyer sees both amounts on the page of the thing and before paying.
 
