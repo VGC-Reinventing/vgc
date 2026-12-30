@@ -985,6 +985,23 @@ delete by its own exact ids at the end.
 community.** On 2026-12-30 `landing/4` answered 404 right after a push. The push
 was fine: the community had been deleted by its Admin two minutes earlier.
 
+**A server test that undoes itself: one `db.transaction` around the whole test,
+with a `throw` as its last step.** Found 2026-12-31. Everything written inside is
+taken back, also what called functions wrote in their own transactions, and the
+variables set inside are still there in the outer `catch`, so the test can report
+what it saw. Nothing has to be deleted afterwards. Check once that the tables are
+as before.
+
+**Whoever lists communities goes through `community_near`, not the table.** Since
+SRS 2.292 every adult can have an own place (`communities.is_own`), which is no
+community for anyone else. `community_near` leaves out the own places of others.
+
+**The link of one thing is `/r/{offer id}`** (`work_look`, public). `/s/…` belongs
+to the earlier versions and is redirected to new.baroda.app. `work_look_place`
+alone decides who may see what; what it does not allow answers `{"state": ""}`,
+never “not found”, so that nobody learns what exists. A new field there needs the
+question: may a stranger know this?
+
 ## 3. Xano sync discipline
 
 Live workspace is the source of truth; the `XANO/` tree mirrors it.

@@ -231,6 +231,7 @@
 | 2.289 | 2026-12-30 | §21.78 (new) **The public pages after the owner’s look, and whose part the payment company’s fee comes from.** The front page is a letter (the owner: “it should be a letter that welcomes people to use this platform”). The communities have a page of their own. WhatsApp comes first on Contact. Prices: taxes, a clearer list, what points take off, who pays for what. The fee comes out of the Admin’s part, which closes the open point of §21.55 and §21.74 *(reading)*. |
 | 2.290 | 2026-12-30 | §21.79 (new) **Three types of communities, and a clock for each community.** The owner: “there can be 3 types of communities”: points only, rupees only, or both. In a community with rupees only there are no points at all and no six-month clock, so a parent who only pays for a tuition stays for as long as they like. Where there are points, the clock counts for each community by itself, and whoever runs out of time loses only the place there, never the VGC account. What is missing can come later with 75% of the members. The type takes the place of the question “What do people come here for?” (§21.65). |
 | 2.291 | 2026-12-30 | §21.80 (new) **The common pool, for use.** The owner: “it’s a modified PTS… only in points, which it shows depositor. How much points they deposited and how much they will get in hand, if they withdraw it right now.” Members store points under their own code, see each day what they would get, and take them out whenever they like. Or they use points up, with the Admin’s yes, and hours come back: 24 hours for 12,000 points. A graph shows what 100 stored points were worth. A fulfilled contract gives its giver hours back too. Whoever runs out of time but has points stored is asleep instead of out. |
+| 2.292 | 2026-12-31 | §21.81 (new) **One flow after a blog, a place of one’s own, and the link of a thing.** The owner tried the site without any community: a blog leads nowhere, its four uses are separate paths, Profile has too many tiles. “These 4 things should be a single flow and not seperate paths.” Now one page asks where a blog may go, with four switches. Every member over 18 is “by default admin of his own unlisted community”, so nothing they make ends in nothing. What stands somewhere has a link that opens without an account. Profile shows four things with their numbers; Home without a community shows what one made. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5397,6 +5398,60 @@ The question of the owner: Ravi is the Admin of a community and sells something 
 > **Example.** Asha has 20,000 points and stores 10,000. 250 are shared with the others, 9,750 stand under her code. The pool then holds 1,33,750 points, 89,750 of them stored. Leela uses up 12,000 with the Admin’s yes, and 24 hours come back to her. The pool holds 1,45,750. Asha takes hers out: 9,750 × 1,45,750 ÷ 89,750 = 15,833. 395 are shared, and 15,438 arrive in her wallet.
 
 **Checked on the server** with made-up members in a community that erased itself: the example to the last point, also with 40 members sharing; very large numbers; an empty pool; a second tap on every button; every refusal; sleeping and waking; a change of the Admin; a deleted account. All points together stayed the same each time, and the chain of the ledger had no break.
+
+### 21.81 One Flow After a Blog, a Place of One’s Own, and the Link of a Thing
+
+*Added 2026-12-31 (2.292). The owner deleted both communities on purpose, to see “what all things can take place and where they lead to”. He found: “Member may end up spending hours writing a blog but at the end feels bit disappointed as that blog or any item can't be shared with others as it is not linked to a community”; “a warning would have been better”; “These 4 things should be a single flow and not seperate paths”; Profile has “too many tiles and they are not very decorative or appealing”. To Claude’s sketch he said: “Yes, build all four parts including the link but even as an independent member without a community sharing is fine but then selling that involves money or/and points need will be same as what happens when it's a part of a community. Only the member is by default admin of his own unlisted community.” What Claude decided while building is marked “(reading)”. Live at baroda.app.*
+
+**A place of one’s own**
+
+1. Every member over 18 has a small community of their own, with themselves as its Admin. It is made the first time they need one: when they put something there. Until then it is only shown as a choice, “Your own place”. *(when it is made: reading)*
+2. It is on no list, open to whoever has its link, and has points and rupees. All rules are those of any community. Its Admin’s pool begins with 10,000 points, as everywhere.
+3. What its member sells there needs nobody’s yes, and there is no share to agree on, because the Admin and the seller are the same person.
+4. While nobody else is in it, it does not appear in Chat, and Home shows the member’s own things instead of an empty community. In the lists it stands after every other community. *(reading)*
+5. Nobody reviews there while its member is alone, because a committee needs others. *(follows from the rules)*
+6. It is called “Asha’s place”. Its Admin can give it a real name once; from then on the name stays, as in every community, and it can go on the list. Everything in it stays, and the ledger says what it was called before. *(reading)* The fixed rule about names says so now.
+7. Someone under 18 has none, because they can’t run a community. What they choose is kept until they join one.
+8. When an account is deleted, its own place goes with it. If others are in it, it stays, without the person’s name in its name.
+
+**Where may it go? One page after a blog**
+
+9. After a blog is saved, one page opens with four switches: people read it, members review it, sell it as a thing, teach from it. As many as one likes. “People read it” is on from the start.
+10. The community is asked once, for all four. One can also choose one that one joins with this.
+11. Reading (shelf, price or free, a line about it, tags, comments) and the review (how long it took, what to look at, who can judge) are filled in right there. Selling and teaching have longer forms, which open next, one after the other, with the title filled in.
+12. One button publishes everything: “Publish: 3 of 4”. Or “Not yet, keep it for me”: the choices are kept with the blog, and it shows as ready on Home and on Profile.
+13. Where a community does not let a member write, sell or teach, that switch says who can.
+14. A review can’t be in a community where the writer is the Admin. Then another community reviews it, or the wish is kept until there is one.
+15. What it does already stands there as done, with a way to change it.
+16. Volumes, and works from before, keep their own pages. *(reading)*
+
+**Told before, not after**
+
+17. Whoever is in no community with others reads this before writing, selling or teaching: what works now, and what comes only with a community.
+
+**The link of a thing**
+
+18. A blog, a volume, a thing on sale, a shop, a course and a test each have a link at baroda.app/r/…. Its maker finds it on the page of the thing.
+19. It opens without an account. What is free to read is there in full. Of a paid text one sees the beginning; of everything else what it is, what it costs, its pictures and its next dates.
+20. Never shown: who bought or read it, a phone number, an email address, an address or the link of a lesson. The maker’s name is not shown if they are under 18.
+21. In a private community only its members can open it; the link then says only that. What is not on the list opens only with the complete link, which carries a key.
+22. In an open community on the list, an account is enough to buy, at the full price (21.39). To like and to comment, and in every place that is not on the list, one joins it first, through its own page with the rules. After signing up or joining one comes back to the thing.
+23. WhatsApp shows its title, a line and its picture. Search engines are asked not to list it. *(second sentence: reading)*
+24. Each page has a way to tell VGC that something is wrong with it.
+
+**Profile**
+
+25. On top the photo, the name and the Member ID. Then four coloured tiles with real numbers: what you made, the expenses of this month, your orders, communities.
+26. The INR wallet, log sheets and children stand below them, only for those who have them.
+27. Settings (password, delete my data, sign out) and About VGC (fixed rules, prices, terms, contact) are one line each.
+
+**Home without a community**
+
+28. What is ready to go out, the four newest things one made, this month’s expenses, and one quiet line to find a community.
+
+> **Example.** Asha is in no community. She writes “How I learned to swim at forty” and reads before it that whoever gets her link can read it. After saving, she switches on “People read it”, chooses the shelf and leaves it free, and switches on “Members review it”: two hours. She taps Publish. Her blog now stands in Asha’s place, and she sends its link to five friends, who read it without an account. The review waits. A week later she joins a community and submits it there with what she had chosen.
+
+**Checked on the server** with made-up members, each time undone at the end: the place is made once and not twice; refused are a second name, a list without a name, and a place for someone under 18; others don’t see it; the ledger has no break after it gets its name; choices are kept and removed; a link without its key, or with a wrong one, shows nothing; a paid blog shows only its beginning; a deleted account takes its place with it. On the pages: the whole way from the four switches to the form for selling, as a visitor, as a member, and as someone under 18.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
