@@ -228,6 +228,7 @@
 | 2.286 | 2026-12-30 | §21.75 (new), a note in §21.74 **Sellers have the INR wallet too, and the expense log of §10 is back** (the owner, asked whether sellers should get the wallet: “Yes that would be great. Also give expense log too”). All options of §10.2 to §10.5; the public ledger of outflows (§10.7) does not come back. New: whether an expense was for one’s work here, so that the wallet shows what is left. Live on the private site. |
 | 2.287 | 2026-12-30 | §21.76 (new) **The expense log is only a record** (the owner: “the expense is more like a record… It just track expense. It doesn’t do any deduction or anything”; his mother could not write hers down in the original, because her INR wallet was empty). No balance is asked, nothing is refused for want of money. Date and time; category, subcategory, remark. Whoever has an INR wallet may choose, for each expense, to have it taken off there; at first it is just an entry. The overview shows the subcategories. Changes parts of §21.75. Live on the private site. |
 | 2.288 | 2026-12-30 | §21.77 (new) **The VGC in communities stands at baroda.app** (the owner: “flip the addresses of Baroda.app and new.baroda.app so that people can now start using it officially. Then we will integrate cashfree too after this flip… nature of business is still a marketplace”). The rupee version made for Cashfree is at new.baroda.app. New: public pages for visitors with the open communities on the front page, own Terms, Privacy, Refunds and Prices, and a deletion of an account that covers the communities and the expense log. |
+| 2.289 | 2026-12-30 | §21.78 (new) **The public pages after the owner’s look, and whose part the payment company’s fee comes from.** The front page is a letter (the owner: “it should be a letter that welcomes people to use this platform”). The communities have a page of their own. WhatsApp comes first on Contact. Prices: taxes, a clearer list, what points take off, who pays for what. The fee comes out of the Admin’s part, which closes the open point of §21.55 and §21.74 *(reading)*. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5252,6 +5253,45 @@ Where an earlier section of §21 says “new.baroda.app” or “the private sit
 **What must never come in at this address without Cashfree’s yes,** because it would change the nature of the business: selling points for money, gaming, investment, lending, donations.
 
 *Example:* a mother opens the link of Learn Maths that Vishal sent her in December, with new.baroda.app in it. She arrives at the same page at baroda.app, taps “Join Learn Maths” and signs up.
+
+### 21.78 The Public Pages After the Owner’s Look, and the Payment Company’s Fee
+
+*Added 2026-12-30 (2.289). On the day of the move the owner read baroda.app as a visitor, from Contact back to Home, and said what he saw. It changes points 4 and 5 of 21.77 and closes an open point of 21.55 and 21.74. What is Claude’s suggestion and not yet confirmed is marked “(reading)”. Live at baroda.app.*
+
+**The pages**
+
+1. **Home is a letter.** The owner: a list of courses, things and blogs would soon be cluttered, and choosing some of them would offend the others. So nothing that somebody offers stands there. The letter welcomes the reader, says what people can do together (a marketplace, teaching, writing, tests, contracts, points as a thank-you for good work, talking, and what they think of next), and leads to two buttons: join a community, or start one.
+2. **The communities that can be joined have their own page,** `/join`, behind the first button. Everyone is on it, as before: only listed ones, at most 24. The order is mixed anew every few minutes, so that nobody is always first. *(reading)*
+3. **WhatsApp comes first on Contact,** on the same number, and stands at the foot of every page. The owner: the people who will use this are used to WhatsApp and not to email. Complaints and questions about personal details can come by WhatsApp too.
+4. **About:** the line that the owner also teaches and sells is gone, here and in the Terms, because the roles are clear without it. New in the table: the members of a community, who “take part in what the community has to offer, under the leadership of its Admin”.
+5. **How VGC may earn later** is not written anywhere: the owner wishes it so. Prices says at present that VGC takes nothing, and any change will stand there before anyone is charged.
+
+**Prices**
+
+6. **Taxes may apply,** depending on what is sold and who sells it. The seller works them out and puts them into the price, so the price a buyer sees is what they pay.
+7. The list of what members sell shows three things that look different: the kind, examples, and how it is priced.
+8. **Points give a discount because a certain number of them takes ₹1 off.** Each community has its own number, shown before the order. How the number comes about is not explained there. Example: 100 points take ₹1 off, so 2,000 points take ₹20 off, and a cake for ₹400 costs ₹380.
+
+**Whose part the payment company’s fee comes from** *(reading; the owner asked Claude to settle it)*
+
+The question of the owner: Ravi is the Admin of a community and sells something there. The money is divided between Ravi and the seller, but the payment company charges the holder of the account, who is Vishal Gorana.
+
+9. **The fee comes out of the Admin’s part.** So the seller’s percentage is what the seller gets. The Admin counts it among their costs, like the discounts and their own taxes.
+10. If the Admin’s part is smaller than the fee, the rest comes out of the seller’s part. A seller may keep up to 100%.
+11. An Admin who sells something in their own community gets both parts, and the fee comes out of what they get. So Ravi pays it, not Vishal.
+12. **How:** of each payment, exactly the fee stays with the account of the platform, and the payment company takes it from there. The seller and the Admin get the rest. So the platform neither pays nor earns anything. The buyer never pays the fee on top.
+
+| A cake for ₹400, the seller gets 80% | Without points | With 2,000 points |
+| --- | --- | --- |
+| The buyer pays | ₹400 | ₹380 |
+| The seller gets | ₹320 | ₹304, and ₹20 from the Admin |
+| The Admin’s part | ₹80 | ₹76 |
+| Of this the fee, about ₹2.50 of every ₹100 paid | about ₹10 | about ₹10 |
+
+13. It stands where a seller and an Admin agree on their split, before either of them says yes; in “Who does what?”; and in the INR wallet, because a little less arrives in the bank than the share shows.
+14. **Not chosen: the payment goes to an account or a UPI ID of the Admin.** Then the seller’s part would lie with the Admin, who would have to pass it on by hand, and nobody could see whether the buyer has paid. *(reading)*
+
+**Open:** Cashfree has to confirm that the platform’s part may be exactly the fee, and who answers when a buyer’s bank takes a payment back after it was divided: by their pages it is taken from the balance of the platform first.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 

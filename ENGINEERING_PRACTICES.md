@@ -98,7 +98,7 @@ Two consequences:
 
 **`publish:blocks` now publishes to the official address, for everyone.** A push to `main` reaches only the earlier VGC at `new.baroda.app`; where this file says that a push to `main` reaches `baroda.app`, it was written before the change.
 
-- `baroda.app/` is a redirect to `/welcome`, a plain page without the app's bundle. To see which build is live, ask `/home`: `curl -s https://baroda.app/home | grep -o 'index-[A-Za-z0-9_-]*\.js'`.
+- `baroda.app/` is a redirect to `/welcome`, a plain page without the app's bundle. The words of the public pages are in `FrontEnd/site/pages-vgc.mjs`; after a change run `node site/build.mjs --vgc` before the build. `/welcome` is a fixed letter; the list of communities is `/join`, made by `front.mjs` and kept for five minutes (SRS 2.289). To see which build is live, ask `/home`: `curl -s https://baroda.app/home | grep -o 'index-[A-Za-z0-9_-]*\.js'`.
 - The public pages of `baroda.app`: words in `FrontEnd/site/pages-vgc.mjs`, then `node site/build.mjs --vgc`, commit `site/vgc/`. `src/blocks/place.mjs` puts them into the build and writes its `vercel.json` (redirects, headers, what search engines may see). A new public page has to be named there, or it is `noindex`.
 - Emails of the VGC take their address from `XANO/function/blocks_site.xs`.
 - **The way back** (a minute, no data involved): move the two domains back, `POST /v1/projects/{from}/domains/{domain}/move?teamId=…` with `{"projectId": "{to}"}`, through `vercel api`. Moving `baroda.app` takes `www.` and both `vadodara.app` names along. Then put `new.baroda.app` back into `blocks_site.xs`, and take the host rules out of `vercel.json` of `main`.
