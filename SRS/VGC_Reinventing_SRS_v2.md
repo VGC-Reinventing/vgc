@@ -235,6 +235,8 @@
 | 2.293 | 2026-12-31 | §21.82 (new) **Young members in your care.** The owner: “use a better vocabulary instead of your children where existing members act as parent or guardian for helping members below 18 to get registered.” The page and its row on Profile are now called “Young members in your care”; the adult is always “parent or guardian”. Only words changed, no rule. |
 | 2.294 | 2026-12-31 | §21.83 (new) **The seller sets how long a delivery takes.** The owner: “There is a 30 days cap … every single time it is not possible to meet this strict 30 days thing”; the seller “should fill in … maximum number of days a product may take to be delivered once an order is placed … instead of the strict 30 days policy.” In the communities the number is now the seller’s own, 1 to 365, and the buyer sees the last day before ordering. Replaces the 30 days of 21.54. Open: how a thing that takes longer than 30 days is paid in real rupees, because the payment company holds a payment for 45 days at most (21.10). |
 | 2.295 | 2026-12-31 | §21.84 (new) **Two prices: an advance with the order, the rest when it is ready.** The owner: “Meena needs to specify how much is the down payment she wants for the job to start, because without money, it is she who is vulnerable … we need to protect our creators … she should be able to put two prices. So buyer pays once when he is placing the order, and second when the product is ready.” The seller chooses it for each thing; in rupees it is always so when a delivery takes longer than 30 days. This answers the question left open in 21.83. |
+| 2.296 | 2026-12-31 | §21.85 (new) **The buyer can pay everything with the order.** The owner: “Even buyer can have a choice to pay everything upfront itself.” For something in two parts the buyer chooses while ordering: in two parts, or everything now. They stay two payments, so paying early costs the buyer nothing: if they stop after the seller’s yes and before it is sent, only the advance stays, and the rest comes back. |
+| 2.297 | 2026-12-31 | §21.86 (new) **The seller splits the price in percent.** The owner: “the seller can split part one and part two in percentage of the original payment rather than in the numbers. Like what percentage out of the 100% needs upfront, and the remaining part goes in the second thing.” One price and one slider take the place of the two price fields of 21.84. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5538,6 +5540,46 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 > - Or the wood breaks, and Meena can’t do it: Ravi gets his ₹300 back.
 
 **Checked on the server** with test members, undone at the end: every row of the table, in points; in practice rupees the good way, a discount on the rest, a payment five days after it was ready, and a buyer who stops; 60 of 90 points when only two of three pieces come; the pieces that were not sold can be sold again.
+
+### 21.85 The Buyer Can Pay Everything With the Order
+
+*Added 2026-12-31 (2.296). The owner, about 21.84: “Even buyer can have a choice to pay everything upfront itself.” What Claude decided while building is marked “(reading)”. Live at baroda.app.*
+
+1. When something is paid in two parts, the buyer is asked while ordering: “When do you want to pay?” In two parts, or everything now. In two parts is chosen at first. *(reading)*
+2. Everything now is still two payments, the advance and the rest, made at the same moment. So all rules of 21.84 stay, and the buyer loses nothing by paying early. *(reading)*
+3. The seller doesn’t have to say that it is ready and doesn’t wait for a payment. They prepare it and send it.
+4. Points for a discount can be used at once. They take something off the rest, never off the advance, as in 21.84. *(reading)*
+5. With several things in one purchase the choice counts for all of them that are paid in two parts. *(reading)*
+
+| When everything was paid with the order | What follows |
+|---|---|
+| The buyer cancels before the seller’s yes | Everything comes back. |
+| The buyer stops after the yes, before it is sent | The advance stays with the seller, and the rest comes back. *(reading)* |
+| It is on its way or has come | The buyer can’t stop it any more. If something is wrong, 21.54 counts, for the whole price. |
+| The seller can’t do it, or it is late | Everything comes back. |
+| The seller can bring only a part of what was ordered | Both payments become smaller, and the difference comes back. |
+
+6. **More than 30 days, in rupees.** The payment company holds a payment for 45 days at most. So with real payments both parts go to the seller when they say yes, and if the seller can’t do it, they give everything back. The buyer reads this before choosing. Orders in rupees are practice for now. *(reading)*
+
+> **Example.** Meena’s chair costs ₹1,000: ₹300 with the order and ₹700 when it is ready. Ravi pays the ₹1,000 at once.
+> - Meena says yes, carves it and sends it. Ravi has nothing more to pay.
+> - Or Ravi stops while she is still carving: ₹300 stay with Meena, and ₹700 come back to him.
+> - Or the wood breaks, and Meena can’t do it: ₹1,000 come back to him.
+
+**Checked on the server** with test members, undone at the end: every row of the table and the good way, in points; in practice rupees with a discount on the rest, the good way and a buyer who stops; paying in two parts works as before, and for something with one price the choice changes nothing.
+
+### 21.86 The Seller Splits the Price in Percent
+
+*Added 2026-12-31 (2.297). The owner: “for any item, the seller can split part one and part two in percentage of the original payment rather than in the numbers. Like what percentage out of the 100% needs upfront, and the remaining part goes in the second thing.” Live at baroda.app.*
+
+1. The seller writes one price, as for everything else. With “In two parts” a slider appears: how many percent of the price come with the order, from 1% to 99%. The rest comes when it is ready. This takes the place of the two price fields in 21.84, point 1.
+2. Both amounts stand above the slider and change with it, so nobody has to calculate. The slider begins at 30%. *(reading)*
+3. With a price in rupees and one in points, the same percentage counts for both. *(reading)*
+4. The advance is rounded down, to the paisa or to the whole point, and each part is at least ₹1 or 1 point. So the price is at least ₹2 or 2 points. *(reading)*
+5. The buyer sees the amounts, not the percentage. *(reading)*
+6. What was put up for sale before keeps its amounts until the seller changes it. Then the slider stands at the nearest percentage.
+
+> **Example.** Meena writes ₹1,000 and moves the slider to 30%: ₹300 with the order, ₹700 when it is ready. At 50% it would be ₹500 and ₹500. If she raises the price to ₹1,200 and leaves the slider at 30%, it becomes ₹360 and ₹840 by itself.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
