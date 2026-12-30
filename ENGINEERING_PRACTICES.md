@@ -1818,3 +1818,10 @@ service. Verify with `git check-ignore -v .local-archive/SESSION_START.md`.
 - **Both parts with the order (SRS 2.296):** the line key `whole` of `trade_buy` writes both bills at once, no 1 `advance` and no 2 `rest`. So "all paid" no longer means "it was ready": look at `ready_at` too (`$early` in `trade_deal_step`, `early` in `twoOf`). A deal can now have two held bills before the yes: loop over them, and end the advance before the rest when the advance stays (`trade_undo` sorts by `no`). With real payments and more than 30 days, the seller's `take` must release both.
 - **Percent (SRS 2.297):** only the form knows it (`pct`, `advanceOf` in `trade.ts`). The server keeps the amounts `advance_inr` and `advance_points`, so an order never changes because of rounding.
 - Right after `vercel deploy --prod` the address can still answer with the old version for some seconds. Check the bundle name again before saying that it is live.
+
+## What a visitor without an account may get (SRS 2.298)
+
+- The link of a thing: `look/{id}` answers with `work_look_door` only (kind, title, maker). The content is behind `look/{id}/all`, which needs a sign-in. Never add a field to `work_look_door` that a member can fill with a picture or free words: a QR code or a UPI ID fits into it.
+- The same for the preview in WhatsApp (`preview.mjs`, `ofThing`): no picture, no words of the maker.
+- `landing/{id}` is open for communities. For a place of one's own (`is_own`) it leaves out photo and words; signed in, the pages ask `landing/{id}/all`. The form of the landing page must use the second one, or an owner would save an empty page over their own.
+- Pages first, then the open addresses: when an open answer gets smaller, publish the pages that can handle both answers before the server changes.
