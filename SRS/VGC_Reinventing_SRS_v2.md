@@ -227,6 +227,7 @@
 | 2.285 | 2026-12-30 | §21.74 (new), a note in §21.73 **The Admin has an INR wallet** (the owner: “there should be an inr wallet that shows his earnings. You know share of revenue he is getting. It will be easy for him to compare and verify it with his bank statement”). Live on the private site; practice sales until real payments run. |
 | 2.286 | 2026-12-30 | §21.75 (new), a note in §21.74 **Sellers have the INR wallet too, and the expense log of §10 is back** (the owner, asked whether sellers should get the wallet: “Yes that would be great. Also give expense log too”). All options of §10.2 to §10.5; the public ledger of outflows (§10.7) does not come back. New: whether an expense was for one’s work here, so that the wallet shows what is left. Live on the private site. |
 | 2.287 | 2026-12-30 | §21.76 (new) **The expense log is only a record** (the owner: “the expense is more like a record… It just track expense. It doesn’t do any deduction or anything”; his mother could not write hers down in the original, because her INR wallet was empty). No balance is asked, nothing is refused for want of money. Date and time; category, subcategory, remark. Whoever has an INR wallet may choose, for each expense, to have it taken off there; at first it is just an entry. The overview shows the subcategories. Changes parts of §21.75. Live on the private site. |
+| 2.288 | 2026-12-30 | §21.77 (new) **The VGC in communities stands at baroda.app** (the owner: “flip the addresses of Baroda.app and new.baroda.app so that people can now start using it officially. Then we will integrate cashfree too after this flip… nature of business is still a marketplace”). The rupee version made for Cashfree is at new.baroda.app. New: public pages for visitors with the open communities on the front page, own Terms, Privacy, Refunds and Prices, and a deletion of an account that covers the communities and the expense log. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5225,6 +5226,32 @@ An expense is **pending** until its writer marks it as settled, for example when
 6. Whoever has no INR wallet reads nothing about wallets in the log.
 
 *Example:* a member without any rupees in VGC buys vegetables for ₹450. Food & Dining, Groceries / Vegetables, today 6:30 pm. It is saved. At the end of December: Food & Dining ₹892, 34% of everything; in it Groceries ₹830 and Beverages ₹62.
+
+### 21.77 The VGC in Communities Stands at baroda.app
+
+**Why:** the version with rupees only was made so that Cashfree could look at it. The owner on 30 December 2026: “Now what I want is flip the addresses of Baroda.app and new.baroda.app so that people can now start using it officially. Then we will integrate cashfree too after this flip… as things are really sorted and vgc hold no money we can actually replace baroda.app with new.baroda.app… as nature of business is still a marketplace.” Done the same day.
+
+| Address | What stands there |
+| --- | --- |
+| baroda.app (also www.baroda.app, vadodara.app, www.vadodara.app) | The VGC in communities, for everyone |
+| new.baroda.app | The earlier VGC: rupees only, made for Cashfree. VGC Admin’s own tools are here too |
+| old.baroda.app | The original with tokens and points (§21.69), for VGC Admin and Vishal |
+
+Where an earlier section of §21 says “new.baroda.app” or “the private site” for the VGC in communities, it means baroda.app from this day on.
+
+1. **One account for both.** Name, email address and password are the same. Each address asks for the sign-in once.
+2. **Nothing was moved from one version to the other.** On that day the earlier VGC had no open orders, no student fees and no rents, only one paused subscription between Vishal and Wolfpack, and 12 things on sale, 3 shops and 4 courses. They stay there. Whoever wants them in a community puts them up there.
+3. **Links that were already sent keep working.** Invitation links of new.baroda.app lead to the same page at baroda.app. Links to single things of the earlier VGC (`/s/…`) lead to new.baroda.app. On the earlier VGC a line says where the VGC is now, with a button.
+4. **A visitor without an account** sees at baroda.app: what VGC is, the communities that can be joined (only listed ones, never private or deleted ones, at most 24), prices, how it works, contact, Terms, Privacy, Refunds and the fixed rules. Whoever is signed in goes straight to Home. Single things on sale need a free account. *(reading)*
+5. **Terms, Privacy, Refunds and Prices are new**, because the old ones described the earlier VGC. They say what §21.55 to §21.68 say: the seller gives the money back, always the whole price; the days are fixed; points can’t be bought and never become money; VGC takes no part of a sale at present; under 18 only with a parent’s yes.
+6. **Only the public pages can be found by search engines.** Everything inside, and the earlier VGC, is kept out.
+7. **The deletion of an account** by VGC Admin now also covers the communities: the expense log, widgets, saved things, drafts nobody else has seen, answers given to sellers in finished orders, the UPI ID, and the memberships. Where something with another person is unfinished, the community is named and the person stays in it until it is done. This closes the open point of §21.75.
+8. **The way back:** the two addresses can be changed back in a minute; no data was changed for the move.
+
+**Payments** are still practice. They become real only with Cashfree’s keys and the steps in the plan for it.
+**What must never come in at this address without Cashfree’s yes,** because it would change the nature of the business: selling points for money, gaming, investment, lending, donations.
+
+*Example:* a mother opens the link of Learn Maths that Vishal sent her in December, with new.baroda.app in it. She arrives at the same page at baroda.app, taps “Join Learn Maths” and signs up.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 

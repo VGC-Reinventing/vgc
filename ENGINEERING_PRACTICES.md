@@ -4,7 +4,7 @@ Hard-won rules for working on this project. Each one exists because breaking it
 cost real time or shipped a real defect — the incident is cited so the rule can
 be re-evaluated rather than followed blindly.
 
-Scope: `FrontEnd/` (Vite + React + TS, deployed to Vercel at **baroda.app**) and
+Scope: `FrontEnd/` (Vite + React + TS, deployed to Vercel; which address serves what is written under "Which address serves what") and
 `XANO/` (XanoScript backend, workspace `161992`, instance
 `x8ki-letl-twmt.n7.xano.io`).
 
@@ -74,8 +74,8 @@ Two consequences:
    wrote ("avoids that wait"), and confirm the bundle name changed:
 
    ```bash
-   f=$(curl -s https://baroda.app/ | grep -o 'assets/index-[^"]*\.js' | head -1)
-   curl -s "https://baroda.app/$f" | grep -c "<phrase only this commit adds>"
+   f=$(curl -s https://new.baroda.app/browse | grep -o 'assets/index-[^"]*\.js' | head -1)   # baroda.app: ask /home
+   curl -s "https://new.baroda.app/$f" | grep -c "<phrase only this commit adds>"
    ```
 
    The main chunk is `assets/index-*.js`; lazily loaded screens live in other
@@ -88,9 +88,26 @@ Two consequences:
    the hook is the test gate, so keep it enabled (`git config core.hooksPath
    .githooks`).
 
-### `baroda.app` is the only serving origin. Everything else 308s to it.
+### Which address serves what (changed 2026-12-30, SRS 21.77)
 
-Four hostnames point at the Vercel project. Exactly one returns content:
+| hostname | Vercel project | code | published by |
+|---|---|---|---|
+| `baroda.app` | `vgc-private` (no git connection) | `FrontEnd` branch `blocks` | `npm run publish:blocks` |
+| `new.baroda.app` | `frontend` (built from `main`) | `FrontEnd` branch `version-1-rupees` | `GO_LIVE=1 git push origin HEAD:main` |
+| `old.baroda.app` | `vgc-old` (no git connection) | branch `original`, only on the owner's computer | by hand |
+
+**`publish:blocks` now publishes to the official address, for everyone.** A push to `main` reaches only the earlier VGC at `new.baroda.app`; where this file says that a push to `main` reaches `baroda.app`, it was written before the change.
+
+- `baroda.app/` is a redirect to `/welcome`, a plain page without the app's bundle. To see which build is live, ask `/home`: `curl -s https://baroda.app/home | grep -o 'index-[A-Za-z0-9_-]*\.js'`.
+- The public pages of `baroda.app`: words in `FrontEnd/site/pages-vgc.mjs`, then `node site/build.mjs --vgc`, commit `site/vgc/`. `src/blocks/place.mjs` puts them into the build and writes its `vercel.json` (redirects, headers, what search engines may see). A new public page has to be named there, or it is `noindex`.
+- Emails of the VGC take their address from `XANO/function/blocks_site.xs`.
+- **The way back** (a minute, no data involved): move the two domains back, `POST /v1/projects/{from}/domains/{domain}/move?teamId=…` with `{"projectId": "{to}"}`, through `vercel api`. Moving `baroda.app` takes `www.` and both `vadodara.app` names along. Then put `new.baroda.app` back into `blocks_site.xs`, and take the host rules out of `vercel.json` of `main`.
+- **Rehearse a change of address before doing it.** The installed app keeps an old build and an old service worker per address. On 2026-12-30 both live builds were rebuilt (same file names), served locally, opened, and then swapped underneath the open browser. `public/sw-take-over-once.js` needs a new `TOOK_OVER` name whenever an address gets a different app.
+- A picture at double density shows embedded pages (`embed.html`) at half their width. That is Playwright's emulation, not the site: `innerWidth` in the frame is the true one divided by the density. Check with a real Chrome (`--force-device-scale-factor=2 --screenshot`).
+
+### `baroda.app` is the only front door of the VGC. Its other names 308 to it.
+
+Four hostnames point at the Vercel project of the VGC (`vgc-private`). Exactly one returns content:
 
 | hostname | behaviour |
 |---|---|
@@ -1680,9 +1697,9 @@ Two separate switches; change each in **both** repos, and only on the owner's wo
 
 ---
 
-## Version 1 in rupees (live since 2026-12-21)
+## Version 1 in rupees (live since 2026-12-21, at new.baroda.app since 2026-12-30)
 
-One code base builds two VGCs. **`npm run build` makes version 1**, the one live on `baroda.app`; `npm run build:v2` makes the smaller VGC; plain `npm run dev` is still version 2, `npm run dev:v1` version 1. Going back to version 2 means all three: `build` in `package.json`, `$on` false in `vgc_rupees.xs`, `$off` true in `parts_gate.xs`. The two switches:
+One code base builds two VGCs. **`npm run build` makes version 1**, live on `new.baroda.app` since 2026-12-30 (before that on `baroda.app`); `npm run build:v2` makes the smaller VGC; plain `npm run dev` is still version 2, `npm run dev:v1` version 1. Going back to version 2 means all three: `build` in `package.json`, `$on` false in `vgc_rupees.xs`, `$off` true in `parts_gate.xs`. The two switches:
 
 1. Front end: build with `VITE_VGC_VERSION=1` (`src/lib/edition.ts`). Locally `npm run dev:v1` or `npm run build:v1` (goes to `dist-v1`).
 2. Server: `$on` in `XANO/function/vgc_rupees.xs`.
@@ -1699,7 +1716,7 @@ Sign-in (`platformClosed.ts`, `platform_gate.xs`) and the closed parts (`openPar
 - **For the payments part:** orders made from the basket get no `delivery_deadline_at` (only `orders_POST` sets it), so a buyer could not report a late delivery. Set it when checkout is rewritten.
 - **Version 1's website pages:** words in `FrontEnd/site/pages-v1.mjs`; run `node site/build.mjs --v1` and commit `site/v1/`. `site/place.mjs` puts them into the build only when `VITE_VGC_VERSION=1`.
 - **Inviting a reviewer** while the platform is closed: add the user id to `$guests` in `platform_gate.xs`; take it out after. The sign-in page opens only in version 1.
-- **The private site (new.baroda.app, owner 2026-12-24, SRS 21.21).** Its code is `FrontEnd` branch `blocks`, folder `src/blocks`; `src/blocks/router.tsx` holds every address it has. Publish with `npm run publish:blocks` (tests, build with `VITE_VGC_VERSION=blocks`, then a deploy to its own Vercel project `vgc-private`, which has no git connection). baroda.app is frozen: branch `version-1-rupees` is its code, for urgent faults only, and the pre-push hook on `blocks` refuses `main` unless `GO_LIVE=1`. The server is shared, so there only ADD: new calls go in the `Blocks` group and start with `blocks_gate`, which also holds the list of people and the main account. Put the work of a call in a function that takes `user_id` (like `community_start`), so it can be tested live with test members 34 and 35 through "run function"; remove the test rows after. The fixed rules live only in `src/blocks/rules.ts`; never store them or take one as an input.
+- **The VGC in communities (baroda.app since 2026-12-30, before that the private site new.baroda.app; owner 2026-12-24, SRS 21.21 and 21.77).** Its code is `FrontEnd` branch `blocks`, folder `src/blocks`; `src/blocks/router.tsx` holds every address it has. Publish with `npm run publish:blocks` (tests, build with `VITE_VGC_VERSION=blocks`, then a deploy to its own Vercel project `vgc-private`, which has no git connection). The earlier VGC at new.baroda.app is frozen: branch `version-1-rupees` is its code, for urgent faults only, and the pre-push hook on `blocks` refuses `main` unless `GO_LIVE=1`. The server is shared, so there only ADD: new calls go in the `Blocks` group and start with `blocks_gate`, which also holds the list of people and the main account. Put the work of a call in a function that takes `user_id` (like `community_start`), so it can be tested live with test members 34 and 35 through "run function"; remove the test rows after. The fixed rules live only in `src/blocks/rules.ts`; never store them or take one as an input.
 - **The original (old.baroda.app, owner 2026-12-29, SRS 21.69).** The VGC of tag `original-vgc-2026-12-20` stands in the same Xano workspace as 157 tables, 139 functions and 33 API groups named `old_…` / `Old …` (addresses `api:old-…`), with its own hidden ids (guids). Nothing else may use them, and they use nothing else. The code is branch `original` of XANO and FrontEnd, only on the owner's computer (`.local-archive/original-vgc/`): never push it to GitHub (Vercel would build it under baroda.app's project) and never send XANO's own `table/ function/ api/` of that branch to the server: they carry the live names. Change a source file there, run `scripts/beside.py` (writes the renamed copy to `../server`), `scripts/beside-check.py <a fresh pull>`, then send with `scripts/beside-push.py`, which sends only what the preview calls CREATE. The pages are Vercel project `vgc-old` (no git connection).
 - **Two traps found while copying a server beside itself (2026-12-29).** An endpoint whose API group doesn't exist yet is matched by name and verb alone, so the preview says UPDATE on the LIVE endpoint: create groups first and never send a preview line that isn't what you expect. A copied file keeps its `guid`: give the copy a new one, or it is taken for the original. Also: Xano now refuses two addresses in one group that can answer the same call (`blog/{id}` beside `blog/library`), and `includes` outside a `where` (use `|icontains:`); the live ones from before that rule still work, but can't be created again.
 - **The original VGC** (tokens, points, INR, loans, investment, all open) is tagged `original-vgc-2026-12-20` in all three repos. Never move or delete that tag. Database changes must stay add-only, or that version stops working.
