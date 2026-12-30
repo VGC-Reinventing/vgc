@@ -1808,3 +1808,10 @@ audit, image generators, and a table-name → id map).
 All of `.local-archive/` is gitignored and machine-local — **never commit it**,
 and never paste its contents into a commit message, issue, PR, or any external
 service. Verify with `git check-ignore -v .local-archive/SESSION_START.md`.
+
+## Two payments for one order (SRS 2.295)
+
+- `trade_bills.part` is `advance`, `rest` or empty (the whole price). `trade_bill_end` ends the rest and its advance together; `trade_undo` with `keep: true` gives the advance to the seller and is only for a buyer who stops or doesn't pay.
+- There is no own status for "ready": the deal stays `making`, with `ready_at` set and a `due` bill with part `rest`. So lists of open statuses need nothing new.
+- `trade_charge` refuses a real rupee payment at the order for anything over 30 days that has no advance. It is a safety stop, keep it.
+- **To build with the real payments:** on the seller's `take`, release the advance at the payment company (it holds a payment 45 days at most), and take a later refund of it from the seller.

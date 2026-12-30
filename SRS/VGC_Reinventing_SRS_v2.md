@@ -234,6 +234,7 @@
 | 2.292 | 2026-12-31 | §21.81 (new) **One flow after a blog, a place of one’s own, and the link of a thing.** The owner tried the site without any community: a blog leads nowhere, its four uses are separate paths, Profile has too many tiles. “These 4 things should be a single flow and not seperate paths.” Now one page asks where a blog may go, with four switches. Every member over 18 is “by default admin of his own unlisted community”, so nothing they make ends in nothing. What stands somewhere has a link that opens without an account. Profile shows four things with their numbers; Home without a community shows what one made. |
 | 2.293 | 2026-12-31 | §21.82 (new) **Young members in your care.** The owner: “use a better vocabulary instead of your children where existing members act as parent or guardian for helping members below 18 to get registered.” The page and its row on Profile are now called “Young members in your care”; the adult is always “parent or guardian”. Only words changed, no rule. |
 | 2.294 | 2026-12-31 | §21.83 (new) **The seller sets how long a delivery takes.** The owner: “There is a 30 days cap … every single time it is not possible to meet this strict 30 days thing”; the seller “should fill in … maximum number of days a product may take to be delivered once an order is placed … instead of the strict 30 days policy.” In the communities the number is now the seller’s own, 1 to 365, and the buyer sees the last day before ordering. Replaces the 30 days of 21.54. Open: how a thing that takes longer than 30 days is paid in real rupees, because the payment company holds a payment for 45 days at most (21.10). |
+| 2.295 | 2026-12-31 | §21.84 (new) **Two prices: an advance with the order, the rest when it is ready.** The owner: “Meena needs to specify how much is the down payment she wants for the job to start, because without money, it is she who is vulnerable … we need to protect our creators … she should be able to put two prices. So buyer pays once when he is placing the order, and second when the product is ready.” The seller chooses it for each thing; in rupees it is always so when a delivery takes longer than 30 days. This answers the question left open in 21.83. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5494,6 +5495,49 @@ The payment company holds a payment for 45 days at most. After that the money go
 > **Example.** Meena carves chairs after they are ordered: 20 days to make one, 10 on the way, 5 to be safe. She writes 35. Ravi reads on 31 December that it is with him by 4 February at the latest, and orders. Meena says yes and names 30 January. On 31 January nothing has come: Ravi can wait, or cancel and get everything back.
 
 **Checked on the server** with test members, undone at the end: no number and 366 days are refused; an order over 60 days runs with points; a day later than the listing is refused; a real payment that has waited 50 days can’t be “put right” any more, a practice order can.
+
+### 21.84 Two Prices: an Advance With the Order, the Rest When It Is Ready
+
+*Added 2026-12-31 (2.295). The owner, asked how something that takes longer than 30 days is paid: “Meena needs to specify how much is the down payment she wants for the job to start, because without money, it is she who is vulnerable. Okay, and we need to protect our creators, because buyers, they keep changing sites, so she needs to decide. Okay, if the product is going to take longer, she may keep an upfront advance sort of thing, or part A of the thing, and part B comes when the product is ready … she should be able to put two prices. So buyer pays once when he is placing the order, and second when the product is ready, to be shipped or to be delivered or whatever.” What Claude decided while building is marked “(reading)”. Live at baroda.app.*
+
+**The seller’s choice**
+
+1. For everything that is delivered or done once, the seller chooses when the buyer pays: all of it with the order, or in two parts. In two parts they write two prices: with the order, and when it is ready. The page shows both together. It works in rupees, in points, and with both.
+2. How big the advance is, is the seller’s own decision. There is no upper limit; each part is at least ₹1 or 1 point.
+3. A price in rupees for something that takes longer than 30 days is always in two parts, because the payment company holds a payment for 45 days at most (21.10). With points the seller is free. *(reading)*
+4. The buyer sees both amounts on the page of the thing and before paying.
+
+**What happens**
+
+| When | What follows |
+|---|---|
+| The order | The buyer pays the advance. Until the seller says yes (7 days at most), the buyer can cancel and gets it back. |
+| The seller says yes | They begin. From now on the advance is safe for them. |
+| The buyer changes their mind after that | They can stop until they have paid the rest. The advance stays with the seller, and nothing more is due. *(reading)* |
+| It is ready | The seller says so and shows it with a picture, a link or a few words. The buyer has 7 days to pay the rest. *(7 days: reading)* |
+| The rest is not paid in 7 days | The order is over, and the advance stays with the seller. *(reading)* |
+| The rest is paid | Now it is sent or handed over. The promised day moves by the days the seller waited for the payment, but is never more than 30 days after the payment. *(reading)* |
+| The seller can’t do it after all, or the promised day is over before it was ready | Everything goes back, the advance too. *(reading)* |
+| It came, and something is wrong | As before (21.54), and the whole price goes back: both parts. |
+
+5. Nothing can be sent before the rest is paid.
+6. Points for a discount are used when the rest is paid. The advance is always paid in full. *(reading)*
+7. If the seller can bring only a part of what was ordered, both prices become smaller, as long as it isn’t ready yet.
+8. An advance in points waits like every price in points (21.55): after the yes the buyer can’t take it back, but the seller gets it into their wallet together with the rest, or when the buyer stops. *(reading)*
+9. An advance in rupees is divided between the seller and the Admin like every payment in rupees (21.55). With real payments it goes to the seller when they say yes.
+
+**Before real rupees begin**
+
+Orders in rupees are practice for now. When paying is built, two things belong to it: the seller’s yes must send the advance on at the payment company, so that it doesn’t wait longer than 45 days; and when an advance has to come back later, it comes from the seller, as every refund does.
+
+A correction to 2.264 on the way: an order that didn’t come goes back by itself 7 days after the **promised** day, as the pages always said. The server had counted from the last day the listing allows.
+
+> **Example.** Meena carves a chair in 50 days. She writes ₹300 with the order and ₹700 when it is ready. Ravi orders on 1 January and pays ₹300. Meena says yes and names 20 February.
+> - Ravi finds another chair on 10 January and stops: the ₹300 stay with Meena.
+> - Or the chair is ready on 15 February: Meena shows a picture, Ravi pays ₹700 within 7 days, and she sends it.
+> - Or the wood breaks, and Meena can’t do it: Ravi gets his ₹300 back.
+
+**Checked on the server** with test members, undone at the end: every row of the table, in points; in practice rupees the good way, a discount on the rest, a payment five days after it was ready, and a buyer who stops; 60 of 90 points when only two of three pieces come; the pieces that were not sold can be sold again.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
