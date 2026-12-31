@@ -245,6 +245,7 @@
 | 2.303 | 2026-12-31 | §21.92 (new) **Buying straight from a link, without joining.** Signed in, the owner had to look at the thing, go to the seller’s place, join it, and only then found how to buy: “This is not a good experience.” Now the link opens the page of the thing with “How many?” and “Buy it”. Replaces the second half of point 22 of 21.81. |
 | 2.304 | 2026-12-31 | §21.93 (new) **Unpublish, and send it back to your blogs.** A writer could not take a blog back: the way was called “Take it off” and stood under the comments, and a page in the Academy made from a blog could only be thrown away. Now “Unpublish” stands where the writer looks, and such a page goes back to Your blogs. |
 | 2.305 | 2026-12-31 | §21.94 (new) **Home for a member without a community, and the same way in every feature.** Someone who had just signed up, with no community and no link to one, saw almost nothing on Home. Now everything they can do stands there on big coloured tiles: Blogs, Marketplace, Sessions, Test papers, Expense tracker. Inside each: make it, say what you want in return, choose where it goes (people with the link, a community of one’s own, or one that is there). |
+| 2.306 | 2026-12-31 | §21.95 (new) **Articles, Live Sessions, Tests & Quizzes: three features, each complete in itself.** The Academy is no longer one page for sessions and tests together. Each has its own tile and its own page with four parts: find, one’s own, saved, and what one bought, booked or took. The Admin has one switch for sessions and one for tests. The Marketplace is not changed. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5705,6 +5706,27 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 8. **Under 18** there is no own place and no own community (21.81): their tiles are the same, and the third step is a community they join.
 
 **No change on the server.** Checked on screen as a new member with and without a community on the list, with an own place, under 18, as a member of a community (nothing changes there), on a narrow phone and on a computer.
+
+### 21.95 Articles, Live Sessions, Tests & Quizzes: Three Features, Each Complete in Itself
+
+*Added 2026-12-31 (2.306). The owner: “Everything about blog stays in the blog … Similarly, session should also be a standalone … it’s all either online or offline thing that you are conducting … Blog is something that once written it stays there, whereas session is … something that you conduct, and the third one, the test, should also be like blog and this session … the current academy, what we have, should be actually be placed like this.” He left the words to Claude. Live at baroda.app.*
+
+| Feature | What it is | Its four parts |
+|---|---|---|
+| **Articles** (earlier: Blogs) | Something written, which stays | Library · Your articles · Saved · Bought |
+| **Live Sessions** (earlier: in the Academy) | Something one conducts, online or in person | What’s on · You host · Saved · Your seats |
+| **Tests & Quizzes** (earlier: in the Academy) | Questions one sets, and others answer | Take one · Your papers · Saved · Your results |
+
+1. **The word “Academy” is no longer used** for members. A poem, a story or a guide is still called that; “article” is the word for all of them together. On the tile the word “blog” stays, because people know it.
+2. **Each page holds everything about its feature.** What waits (a seat somebody asks for, a paper to mark) and what is new stand in the part they belong to, with a number on it. “I have seen it” on the one page does not touch the news of the other.
+3. **You host** shows the next dates, everything one offers, who came, and the points from sessions. **Your papers** shows the tests one has set and their own points. Before, both were one sum.
+4. **The Admin** has one switch for Live Sessions and one for Tests & Quizzes, and says for each who may do it: everyone, only the Admin, or chosen people. What an Admin had said about the Academy before counts for both, until they change one of them. Each change is written down for all members, as before.
+5. A community that switches tests off keeps its sessions, and the other way round. What runs already goes on to its end.
+6. **Own colours:** sessions pink, tests amber, articles violet, marketplace green, everywhere the same.
+7. “Take it off” on one’s own test is now called **“Unpublish”**, as with articles and sessions (21.93).
+8. **Links sent before keep working:** pages of sessions and tests keep their address, and the old address of the Academy leads to the right one of the two.
+
+**Server:** part `tests` and deed `test` in the design of a community; sums and news apart. Checked on the server with a made-up community, undone at the end: an older design counts for both; one switched off without the other; a test refused where tests are off, a session refused where only the Admin may hold them; news seen apart; points apart. Checked on screen: with and without things there, as a member, as the Admin, under 18, in communities with only rupees and only points, on a narrow phone and on a computer.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 

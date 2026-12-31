@@ -1852,3 +1852,10 @@ service. Verify with `git check-ignore -v .local-archive/SESSION_START.md`.
 - Pages where one looks around use `lookAt` (one’s own quiet place counts as no place, so everything shows together). Forms use `placeAt` (one’s own place is the default).
 - `PlacesField` changes into the three cards (`Where.tsx`) by itself when `choosesDest` is true. Forms pass `naming` from `useNaming()` and go to `naming.then(path)` after saving. `/communities/own/name?then=` accepts only paths of this site (`insideOnly`).
 - On a computer the site stands in a phone frame about 370px wide: never use `@media (min-width)` for the layout of a page, it measures the window and not the frame.
+
+## Three features instead of the Academy (SRS 2.306)
+
+- The names people see live in `FrontEnd/src/blocks/names.ts` (`NAMES`). Never write “Articles”, “Live Sessions” or “Tests & Quizzes” by hand on a page; `names.test.ts` also fails when “Academy” comes back in a sentence.
+- In code, tables and addresses the old words stay: `academy`, `learn_*`, `/academy/programmes/…`, `/academy/tests/…`. Sent links depend on them. `/academy` itself only leads on (`academyTo`).
+- `halfOf(items, 'sessions' | 'tests')` splits to-dos and news. `library_news` takes `of`, so that seeing the one leaves the other.
+- In a community’s design, `tests` and `who.test` follow `academy` and `who.teach` where nothing is stored (`community_parts`, `community_without`, and `hasPart`/`mayDo` in `parts.ts`). A new part that grows out of an older one needs the same fallback in all of these.
