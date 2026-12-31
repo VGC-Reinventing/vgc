@@ -1893,3 +1893,9 @@ service. Verify with `git check-ignore -v .local-archive/SESSION_START.md`.
 - Never ask someone to type a name exactly: VGC writes ’ and phones type '. Compare with `typedName`.
 - Rules of a type: `typeRules.ts` (`bookOf`, `rulesPath`). The book `inr` may not contain the word “points” (tested); the general book `rules.ts` may not name rupees (tested). A new rule goes into every book it holds for.
 - Don’t name a file only by capitals different from another one (`books.ts` and `Books.tsx`): the disk takes them for the same.
+
+## The page of a community (SRS 2.311)
+
+- Its tiles come from `tiles.ts` (`settingsOf`, `insideOf`) and are drawn by `CommunityTiles.tsx` with `FxTile`, the tile of Home. A new setting is one entry there; don’t put a `RowGroup` between the colour cards again.
+- `community_parts` answers `others_sell`; the client has the same rule in `othersSell(c)`. The card sends `market_asks: []` and `asks_rest` while only the Admin sells, so no form has to know about it. Code that reads `communities.market_asks` from the table itself must ask `others_sell` first.
+- A page that turns away by what the Admin has set must wait while its answer is being fetched again (`q.isFetching`), or it turns away right after the change.
