@@ -1899,3 +1899,10 @@ service. Verify with `git check-ignore -v .local-archive/SESSION_START.md`.
 - Its tiles come from `tiles.ts` (`settingsOf`, `insideOf`) and are drawn by `CommunityTiles.tsx` with `FxTile`, the tile of Home. A new setting is one entry there; don’t put a `RowGroup` between the colour cards again.
 - `community_parts` answers `others_sell`; the client has the same rule in `othersSell(c)`. The card sends `market_asks: []` and `asks_rest` while only the Admin sells, so no form has to know about it. Code that reads `communities.market_asks` from the table itself must ask `others_sell` first.
 - A page that turns away by what the Admin has set must wait while its answer is being fetched again (`q.isFetching`), or it turns away right after the change.
+
+## On one’s own, as a member of a community (SRS 2.312)
+
+- `?community=-1` (`OWN_ID`) in an address means “not about my community, about me”. It is the only signal. `lookAt` then answers nothing (everything together), `beginsHere` puts the three steps first, `placeAt` finds the own place whether it exists already (its real number) or is still only a choice (`-1`), and `tabAt` lights “Explore”.
+- Every page and form that leads further must carry it: `withPlace(path, at)`. A form that loses it falls back to the community chosen last, where its member may not be allowed to do anything.
+- `FrontTiles` draws the tiles for both Home of someone alone and Explore. A new feature for individuals is one entry in `FRONTS`.
+- In the picture scripts, BSD `sed` knows no `\\b`; use `perl -pi -e` to rename a helper.
