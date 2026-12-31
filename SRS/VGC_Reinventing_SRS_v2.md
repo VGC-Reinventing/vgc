@@ -246,6 +246,7 @@
 | 2.304 | 2026-12-31 | §21.93 (new) **Unpublish, and send it back to your blogs.** A writer could not take a blog back: the way was called “Take it off” and stood under the comments, and a page in the Academy made from a blog could only be thrown away. Now “Unpublish” stands where the writer looks, and such a page goes back to Your blogs. |
 | 2.305 | 2026-12-31 | §21.94 (new) **Home for a member without a community, and the same way in every feature.** Someone who had just signed up, with no community and no link to one, saw almost nothing on Home. Now everything they can do stands there on big coloured tiles: Blogs, Marketplace, Sessions, Test papers, Expense tracker. Inside each: make it, say what you want in return, choose where it goes (people with the link, a community of one’s own, or one that is there). |
 | 2.306 | 2026-12-31 | §21.95 (new) **Articles, Live Sessions, Tests & Quizzes: three features, each complete in itself.** The Academy is no longer one page for sessions and tests together. Each has its own tile and its own page with four parts: find, one’s own, saved, and what one bought, booked or took. The Admin has one switch for sessions and one for tests. The Marketplace is not changed. |
+| 2.307 | 2026-12-31 | §21.96 (new) **The Marketplace and Contracts, each in four parts.** Buyers and sellers no longer meet on the same page: Browse, Your items, Sales, Purchases. Contracts: Find work, You hire, Applied, Your work. The two people of a contract are now called the client (earlier: giver) and the contractor (earlier: taker). No rule changes. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5727,6 +5728,28 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 8. **Links sent before keep working:** pages of sessions and tests keep their address, and the old address of the Academy leads to the right one of the two.
 
 **Server:** part `tests` and deed `test` in the design of a community; sums and news apart. Checked on the server with a made-up community, undone at the end: an older design counts for both; one switched off without the other; a test refused where tests are off, a session refused where only the Admin may hold them; news seen apart; points apart. Checked on screen: with and without things there, as a member, as the Admin, under 18, in communities with only rupees and only points, on a narrow phone and on a computer.
+
+### 21.96 The Marketplace and Contracts, Each in Four Parts
+
+*Added 2026-12-31 (2.307). The owner: “the browse window is where buyers will be browsing, searching, filtering … there should be a second tab within the marketplace that shows … if you want to post your item, and then there should be a third tab that handles … orders for the seller, and … the fourth one … is your previous order for the buyers … Similarly, for contracts … there are givers and takers … by vocabulary it can be improved.” He left the words to be chosen.*
+
+| Feature | Its four parts |
+|---|---|
+| **Marketplace** | Browse · Your items · Sales · Purchases |
+| **Contracts** | Find work · You hire · Applied · Your work |
+
+1. **Browse** is only for buying: search, shelves, shops, filters, saved things, the cart. Nothing of one’s own work as a seller stands there.
+2. **Your items** is where one puts something on sale (one thing, a shop, or something in one’s shop) and sees all that one has on sale.
+3. **Sales** holds the orders one has to answer, the discounts that come from the Admin, the INR wallet, and what runs and what is over. **Purchases** holds what one ordered, what one has to say by which day, and what is over.
+4. What waits stands in the part it belongs to, with a number on it. “I have seen it” in the one part does not touch the news of the others.
+5. **The client** is who needs something done and gives the points (in earlier parts of this document: the giver). **The contractor** is who does it and gets the points (earlier: the taker). Every rule of contracts (21.32 and after) stays exactly as it is; only the two words change. The first of the fixed rules explains both.
+6. **Find work** shows what is open, with search, the kinds of work, and the order (closes first, most points, fewest points). **You hire** shows one’s own contracts by what they need: waits for you, being done, open for proposals, not published yet, over. **Applied** shows where one asked or sent a proposal. **Your work** shows what one does now and what one did.
+7. Whoever is not a member of a community sees only Find work there.
+8. **Own colours:** marketplace green, contracts blue, everywhere the same.
+9. An item that was taken off has a button “Put it on sale again” on the page of the work.
+10. **Links sent before keep working:** the old page of orders leads to Sales or Purchases, whichever waits.
+
+**Server:** news of the Marketplace can be seen per part (`library_news`, `trade/seen` with `of`); the sentences of contracts say client and contractor; the letter to a seller leads to Sales. Checked on the server with made-up rows, undone at the end: news seen apart, and everything at once without a part, as before. Checked on screen with made-up members: full and empty, without a community, with a young member in one’s care, the Admin, someone from outside, a community where only chosen people may do contracts, points only and rupees only, a small phone, a computer.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 

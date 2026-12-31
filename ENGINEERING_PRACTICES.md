@@ -1859,3 +1859,11 @@ service. Verify with `git check-ignore -v .local-archive/SESSION_START.md`.
 - In code, tables and addresses the old words stay: `academy`, `learn_*`, `/academy/programmes/…`, `/academy/tests/…`. Sent links depend on them. `/academy` itself only leads on (`academyTo`).
 - `halfOf(items, 'sessions' | 'tests')` splits to-dos and news. `library_news` takes `of`, so that seeing the one leaves the other.
 - In a community’s design, `tests` and `who.test` follow `academy` and `who.teach` where nothing is stored (`community_parts`, `community_without`, and `hasPart`/`mayDo` in `parts.ts`). A new part that grows out of an older one needs the same fallback in all of these.
+
+## The Marketplace and Contracts in four parts (SRS 2.307)
+
+- Links into the Marketplace go through `marketTo(tab, community)` and `ordersTo(params, busy)` in `names.ts`; `withPlace` adds `?community=` to an address that already has a question mark. Never write `/market?tab=…` by hand. `/market/orders` only leads on.
+- `library_news` with `market: true` takes `of`: `items` (no deal), `sales` (my own work), `purchases` (somebody else’s work). Without `of` everything counts as seen, as before.
+- In sentences: client and contractor, never giver and taker (`names.test.ts` looks for it). Fields, tables and addresses keep `giver_…`, `taker`, `as_giver`, `as_taker`.
+- Contracts: which group and which line a card gets is decided in `features/contracts/workLines.ts` (tested), not in the page.
+- `.ac-row` wraps its children. A price beside the text squeezes the text into one letter per line on a phone: put it under the text, and look at lists with real lengths, not only at empty ones.
