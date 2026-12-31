@@ -241,6 +241,7 @@
 | 2.299 | 2026-12-31 | §21.88 (new) **Three parts of a payment, by design.** The owner: “any payment that goes through cash free, that payment will be splitted in three parts … One goes to the VGC, that is the registered entity. The second goes to the admin of the community. And the third goes to the seller … at the moment, VGC is not charging anything.” Written down for the building of real payments; nothing changes for members now. |
 | 2.300 | 2026-12-31 | §21.89 (new) **What stands in a community opens for everyone.** The owner: “If that thing belongs to a community, the page should be openable, like the content of the page can be viewed … But if that page belongs only to the individual and it is not linked to any community in VGC, then what you have said is fine.” This narrows 21.87, points 1 to 3 and 5, to things that stand only in a place of one’s own. |
 | 2.301 | 2026-12-31 | §21.90 (new) **Sign out is on Profile again, and there is no Settings page.** The owner: “Sign out button should be on profile page as it was and not part of setting page. Also setting page is actually doing nothing other than change password as edit profile is already accessible from profile page itself.” This changes 21.81, point 27. |
+| 2.302 | 2026-12-31 | §21.91 (new) **The page of a link draws a description as its maker designed it.** The owner opened the link of his bicycle: “it was very unpleasant as the page is full of some unrendered thing.” The full description was printed as code. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5644,6 +5645,14 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 2. The Settings page is gone. Its old address leads to Profile.
 3. “Change password” and “Delete my data” are one line each on Profile, as they were before 21.81. “About VGC” stays a line of its own.
 4. “Edit profile” is only the pencil on the card at the top. The email address, which only Settings still showed, stands on that card again. *(reading)*
+
+### 21.91 A Description Is Drawn on the Page of a Link, Never Printed as Code
+
+*Added 2026-12-31 (2.302). The owner opened the link of his bicycle (21.81): “it was very unpleasant as the page is full of some unrendered thing.” Live at baroda.app.*
+
+1. The full description of a thing, of a shop and of a test is drawn on the page of its link as on its page inside: headings, lists, pictures, and an HTML block as the small page it is.
+2. Until then it was printed as it is stored, so an HTML block filled the page with code. An empty description showed its empty code too; now it shows nothing.
+3. Who sees the description at all stays as in 21.89.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 

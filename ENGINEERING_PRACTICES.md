@@ -1826,3 +1826,8 @@ service. Verify with `git check-ignore -v .local-archive/SESSION_START.md`.
 - The same for the preview in WhatsApp (`preview.mjs`, `ofThing`): picture and words only for what stands in a community.
 - `landing/{id}` is open for communities. For a place of one's own (`is_own`) it leaves out photo and words; signed in, the pages ask `landing/{id}/all`. The form of the landing page must use the second one, or an owner would save an empty page over their own.
 - Pages first, then the open addresses: when an open answer gets smaller, publish the pages that can handle both answers before the server changes.
+
+## Words from the editor (SRS 2.302)
+
+- `details` of a thing or a shop, `what` of a test and the body of a work come from the rich editor. Show them with `BlogWords` or `RichContent` after `isBlankRich`, never as `{text}` in a paragraph. A test in `src/blocks/own.test.ts` looks for `details` printed plainly. Test pages with a real description that holds an HTML block, not only with plain sentences.
+- Pictures of an HTML block taken with an emulated `deviceScaleFactor: 2` show the frame half as wide and cut off. That is the picture tool: take them with 1.
