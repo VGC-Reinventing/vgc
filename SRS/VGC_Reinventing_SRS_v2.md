@@ -243,6 +243,7 @@
 | 2.301 | 2026-12-31 | §21.90 (new) **Sign out is on Profile again, and there is no Settings page.** The owner: “Sign out button should be on profile page as it was and not part of setting page. Also setting page is actually doing nothing other than change password as edit profile is already accessible from profile page itself.” This changes 21.81, point 27. |
 | 2.302 | 2026-12-31 | §21.91 (new) **The page of a link draws a description as its maker designed it.** The owner opened the link of his bicycle: “it was very unpleasant as the page is full of some unrendered thing.” The full description was printed as code. |
 | 2.303 | 2026-12-31 | §21.92 (new) **Buying straight from a link, without joining.** Signed in, the owner had to look at the thing, go to the seller’s place, join it, and only then found how to buy: “This is not a good experience.” Now the link opens the page of the thing with “How many?” and “Buy it”. Replaces the second half of point 22 of 21.81. |
+| 2.304 | 2026-12-31 | §21.93 (new) **Unpublish, and send it back to your blogs.** A writer could not take a blog back: the way was called “Take it off” and stood under the comments, and a page in the Academy made from a blog could only be thrown away. Now “Unpublish” stands where the writer looks, and such a page goes back to Your blogs. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5670,6 +5671,22 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 9. What this replaces: point 22 of 21.81 asked people to join every place that is not on the list first. That was a reading of the assistant, not a wish of the owner.
 
 **Checked on the server** with a made-up seller and buyer, undone at the end: no link, a wrong one, the right one, opened twice, a new key, a named community not on the list, a private one, one on the list, a thing taken off; paying in rupees works, paying in points is refused until one joins, and the Marketplace doesn’t list it. **On screen** with made-up answers of the server: from the link to the order in three taps. Nobody has bought from a link with a real account yet.
+
+### 21.93 Unpublish, and Send It Back to Your Blogs
+
+*Added 2026-12-31 (2.304). The owner, about a blog of Vishal’s: “when [he] is trying to unpublish it or send it back to my blog, right now he is not able to do that.” Live at baroda.app.*
+
+**What was wrong.** Two things. A blog in the Library could be taken off, but only on its page there, under the comments, and it was called “Take it off”. And whoever chose “teach from it” got a second page with the same name in the Academy; that page could only be thrown away, “gone for good”, and nothing said that the blog itself was still in Your blogs.
+
+1. **Unpublish** stands on the page of one’s own blog, in the card “The Library”, and on its page in the Library right under the title. Volumes have it too.
+2. Before it happens, the page says what follows: it leaves the Library, only its writer sees it, it is back in Your blogs with its likes and comments, and it can be published again. Whoever paid for it can still read it. Links that were sent stop working; published again, it has a new link.
+3. A page in the Academy that is published has **Unpublish** under its title. Dates still to come have to be cancelled first, as before (21.53).
+4. A page in the Academy that nobody else sees has **Send it back to your blogs**. When the blog it was made from is still there, only the page in the Academy goes, and the writer lands on the blog. Otherwise the page itself becomes a blog that only its writer sees.
+5. When people booked a date of it, the page stays for them, and nobody new sees it. Courses of the earlier VGC stay in the Academy with their lessons.
+6. From now on a page in the Academy remembers which blog it was made from. For older pages it is the writer’s blog with the same name.
+7. “Throw it away” stays for a page without a blog. With its blog there, sending it back is the same thing, so there is only one button.
+
+**Checked on the server** with made-up works of a test member, undone at the end: made from a blog, an older one found by its name, one without a blog, someone else’s, twice, while it is published, after a date was held, with only a cancelled date; publishing, unpublishing and publishing again. **On screen** with made-up answers of the server, all four ways. Vishal’s own page was only read, not changed: he sends it back himself.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 

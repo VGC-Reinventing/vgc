@@ -1838,3 +1838,10 @@ service. Verify with `git check-ignore -v .local-archive/SESSION_START.md`.
 - `work_offer_homes` is the one place that lets a guest in, and marks such a home with `guest: true` and its `key`. **Every list must leave these out** (`academy_list`, `work_offers_list` do; `trade_lines` gives them only with `by_link: true`, for the page of one thing). `mine` stays false for a guest, so points, likes and comments stay for members.
 - In the pages, use `doorOf(home)` for the way to a community and `guestLink` for a link to copy: `/communities/{id}` and `/inr/{id}` don’t open for the next person.
 - Server tests use made-up offers only. Never patch a member’s real row, not even in a transaction that is undone.
+
+## Taking a blog back (SRS 2.304)
+
+- `Unpublish.tsx` is the one place for “Unpublish” (`/inr/{id}/off`) and “Send it back to your blogs” (`academy/programmes/{id}/back`, `learn_programme_back`). The word is the one members look for: don’t call it “Take it off” for things to read or to learn.
+- “Teach from it” makes a second row in `member_works` (form `programme`); `made_from` holds the blog. `learn_programme_blog` finds it, by the same title for rows from before.
+- Publishing again makes a new row in `work_offers`, so the link changes. Likes, comments and readers hang on the work and stay.
+- What a member did before they wrote to us is in the request history (`searchApiRequestHistory` with `xdo|@>` and their id). Here it showed that nobody had ever pressed the button: it was not found.
