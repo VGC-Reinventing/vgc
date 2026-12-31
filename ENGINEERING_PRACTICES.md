@@ -1831,3 +1831,10 @@ service. Verify with `git check-ignore -v .local-archive/SESSION_START.md`.
 
 - `details` of a thing or a shop, `what` of a test and the body of a work come from the rich editor. Show them with `BlogWords` or `RichContent` after `isBlankRich`, never as `{text}` in a paragraph. A test in `src/blocks/own.test.ts` looks for `details` printed plainly. Test pages with a real description that holds an HTML block, not only with plain sentences.
 - Pictures of an HTML block taken with an emulated `deviceScaleFactor: 2` show the frame half as wide and cut off. That is the picture tool: take them with 1.
+
+## Guests by a link (SRS 2.303)
+
+- `community_guests` holds who has the link of a place that is on no list. `community_guest` alone writes it, when `look/{id}/all` is opened with the right key. A row counts only while its `link_key` is the one of the community, and never for a private one.
+- `work_offer_homes` is the one place that lets a guest in, and marks such a home with `guest: true` and its `key`. **Every list must leave these out** (`academy_list`, `work_offers_list` do; `trade_lines` gives them only with `by_link: true`, for the page of one thing). `mine` stays false for a guest, so points, likes and comments stay for members.
+- In the pages, use `doorOf(home)` for the way to a community and `guestLink` for a link to copy: `/communities/{id}` and `/inr/{id}` don’t open for the next person.
+- Server tests use made-up offers only. Never patch a member’s real row, not even in a transaction that is undone.

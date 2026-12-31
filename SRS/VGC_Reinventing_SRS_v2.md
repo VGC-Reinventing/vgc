@@ -242,6 +242,7 @@
 | 2.300 | 2026-12-31 | §21.89 (new) **What stands in a community opens for everyone.** The owner: “If that thing belongs to a community, the page should be openable, like the content of the page can be viewed … But if that page belongs only to the individual and it is not linked to any community in VGC, then what you have said is fine.” This narrows 21.87, points 1 to 3 and 5, to things that stand only in a place of one’s own. |
 | 2.301 | 2026-12-31 | §21.90 (new) **Sign out is on Profile again, and there is no Settings page.** The owner: “Sign out button should be on profile page as it was and not part of setting page. Also setting page is actually doing nothing other than change password as edit profile is already accessible from profile page itself.” This changes 21.81, point 27. |
 | 2.302 | 2026-12-31 | §21.91 (new) **The page of a link draws a description as its maker designed it.** The owner opened the link of his bicycle: “it was very unpleasant as the page is full of some unrendered thing.” The full description was printed as code. |
+| 2.303 | 2026-12-31 | §21.92 (new) **Buying straight from a link, without joining.** Signed in, the owner had to look at the thing, go to the seller’s place, join it, and only then found how to buy: “This is not a good experience.” Now the link opens the page of the thing with “How many?” and “Buy it”. Replaces the second half of point 22 of 21.81. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5653,6 +5654,22 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 1. The full description of a thing, of a shop and of a test is drawn on the page of its link as on its page inside: headings, lists, pictures, and an HTML block as the small page it is.
 2. Until then it was printed as it is stored, so an HTML block filled the page with code. An empty description showed its empty code too; now it shows nothing.
 3. Who sees the description at all stays as in 21.89.
+
+### 21.92 Buying Straight from a Link, Without Joining
+
+*Added 2026-12-31 (2.303). The owner looked at the link of his bicycle (21.81) twice. Not signed in, it asks for an account: “So that’s right.” Signed in, it showed the bicycle, then led to the seller’s place, which had to be joined before the button to choose how many and to buy appeared: “This is not a good experience.” Live at baroda.app.*
+
+1. Whoever is signed in and opens the link of a thing comes straight to its own page. There they choose how many and buy, or put it in the cart. A course opens with its dates, a test with its page, a blog with all of it that is free.
+2. They pay the full price in rupees and join nothing. This holds for a member’s own place and for a community that is not on the list. For a community on the list it was so already (21.39).
+3. Joining stays for what belongs to members: points, for paying and for a discount, likes and comments.
+4. A private community stays for its members only, also with the link.
+5. The link is what lets someone in. The server keeps that this person has it, so that the page opens again without the link. When the community gets a new link, the old one lets nobody in any more. Nobody is shown who opened a link, not the Admin either. The rows go with the account and with the community. The privacy page says so.
+6. What someone sees only by a link is in no list, neither in the Marketplace nor in the Academy. So there is no “Save” on it, and “Copy link” copies the complete link.
+7. Its maker, who opens their own link, sees it as others do and reads: “This is yours. Other people can buy it here.”
+8. On the page of a thing, buying now stands right under the price, and for a buyer the description is open instead of folded.
+9. What this replaces: point 22 of 21.81 asked people to join every place that is not on the list first. That was a reading of the assistant, not a wish of the owner.
+
+**Checked on the server** with a made-up seller and buyer, undone at the end: no link, a wrong one, the right one, opened twice, a new key, a named community not on the list, a private one, one on the list, a thing taken off; paying in rupees works, paying in points is refused until one joins, and the Marketplace doesn’t list it. **On screen** with made-up answers of the server: from the link to the order in three taps. Nobody has bought from a link with a real account yet.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
