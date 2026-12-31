@@ -239,6 +239,7 @@
 | 2.297 | 2026-12-31 | §21.86 (new) **The seller splits the price in percent.** The owner: “the seller can split part one and part two in percentage of the original payment rather than in the numbers. Like what percentage out of the 100% needs upfront, and the remaining part goes in the second thing.” One price and one slider take the place of the two price fields of 21.84. |
 | 2.298 | 2026-12-31 | §21.87 (new) **Who opens the link of a thing signs in first.** The owner: “to view the content of the link, a member must log in his account … if you want to see something, you must log in. Then only you can see the content … However, if you are a community and the link is being shared as a community, at that time you can see, because the landing page should always be visible.” Before signing in: only what it is, its title and its maker’s name. This changes 21.81, points 19 and 23, and for a place of one’s own 21.61. |
 | 2.299 | 2026-12-31 | §21.88 (new) **Three parts of a payment, by design.** The owner: “any payment that goes through cash free, that payment will be splitted in three parts … One goes to the VGC, that is the registered entity. The second goes to the admin of the community. And the third goes to the seller … at the moment, VGC is not charging anything.” Written down for the building of real payments; nothing changes for members now. |
+| 2.300 | 2026-12-31 | §21.89 (new) **What stands in a community opens for everyone.** The owner: “If that thing belongs to a community, the page should be openable, like the content of the page can be viewed … But if that page belongs only to the individual and it is not linked to any community in VGC, then what you have said is fine.” This narrows 21.87, points 1 to 3 and 5, to things that stand only in a place of one’s own. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5611,6 +5612,28 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 5. The public pages stay as they are until then (21.78): they say what is true today, that VGC keeps nothing of a sale.
 
 **Open, for the time when VGC is registered:** how large VGC’s part is; whether it comes out of the Admin’s part, the seller’s or both; what starting a community costs, and whether that counts for communities that exist already. Everyone is told before anything changes.
+
+### 21.89 What Stands in a Community Opens for Everyone
+
+*Added 2026-12-31 (2.300), some hours after 21.87. The owner: “whenever there is a selling, be it a blog or whatever … can be in points … rupee, whatever … If that thing belongs to a community, the page should be openable, like the content of the page can be viewed. But if that page belongs only to the individual and it is not linked to any community in VGC, then what you have said is fine.” What Claude decided while building is marked “(reading)”. Live at baroda.app. 21.87 now counts only for things that stand in nobody’s community.*
+
+| Where the thing stands | Who sees its page |
+|---|---|
+| In a community | Everyone who has the link, also without an account |
+| In a private community | Only its members, as before (21.61) |
+| Only in the maker’s own place | Its title and maker for everyone, the rest after signing in (21.87) |
+
+1. It makes no difference whether it is free or is sold for points, for rupees or for both, nor what it is: a blog, a volume, a thing, a shop, a course or a test.
+2. What a paid text shows is still only its beginning. The address of a session and the phone number or email address of its maker are never shown, and a maker under 18 is not named. *(as in 21.81)*
+3. To buy, to take a place or to take a test one needs an account; to like or comment one joins the community. *(as in 21.81)*
+4. WhatsApp shows the picture and the first words again when the thing stands in a community. *(reading)*
+5. A thing that stands in a community and in its maker’s own place counts as the community’s. *(reading)*
+6. A community that is not on the list still needs its own link, the one with the key. *(reading)*
+7. Whoever gives their own place a real name has a community (21.81), and what stands there opens for everyone from then on, also while they are alone in it. *(follows from 21.87, point 7)*
+
+> **Example.** Meena puts her birthday cake into Kosmo Unlimited and sends the link to Ravi, who has no account. He sees the photo, ₹400 and what Meena wrote, and makes an account when he wants to buy. Vishal sells his bicycle only from his own place. Ravi sees “Bicycle, by Vishal”, and the photo and the price after signing in.
+
+**Checked on the server** with a made-up seller, undone at the end: the same bicycle only in the own place, in a named community that is not on the list (with and without its key), in one on the list, in a private one, and in a community and the own place together. On the live site a real thing in an own place still tells only its title and maker. There was no community on the live site that day, so the open page was seen only with made-up data.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
