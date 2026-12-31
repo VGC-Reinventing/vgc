@@ -248,6 +248,7 @@
 | 2.306 | 2026-12-31 | §21.95 (new) **Articles, Live Sessions, Tests & Quizzes: three features, each complete in itself.** The Academy is no longer one page for sessions and tests together. Each has its own tile and its own page with four parts: find, one’s own, saved, and what one bought, booked or took. The Admin has one switch for sessions and one for tests. The Marketplace is not changed. |
 | 2.307 | 2026-12-31 | §21.96 (new) **The Marketplace and Contracts, each in four parts.** Buyers and sellers no longer meet on the same page: Browse, Your items, Sales, Purchases. Contracts: Find work, You hire, Applied, Your work. The two people of a contract are now called the client (earlier: giver) and the contractor (earlier: taker). No rule changes. |
 | 2.308 | 2026-12-31 | §21.97 (new) **A button for money: Wallet. And what someone alone has, and has not.** A fifth button on the bar at the bottom: points, INR wallet and expense log, each only for whoever has it. Points, discounts by points, contracts, the common chat, log sheets and widgets exist only in communities; someone alone has links that stand by themselves, private groups, and the expense log. Changes 21.81, point “own place”: it has no points any more. |
+| 2.309 | 2027-01-01 | §21.98 (new) **Everyone can sell on their own, each thing with its own link.** Also a member or the Admin of a community, because a young community has few buyers. On one's own, a thing is found only with its link, and the link leads to nothing else of its seller. In a community it stands on the Marketplace for every member. One thing can do both. A shop is possible on one's own too. Answers the open question of 21.97. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5791,6 +5792,30 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 **Checked on the server** with made-up rows, undone at the end: an own place without points, contracts, chat, log sheets and landing page; naming with and without points; private groups by Member ID with every refusal; no INR wallet before a sale, for a buyer, or for an Admin without a share; the right sum for a seller and for an Admin with a share; no message to followers for a thing that stands only behind a link. **On screen** with made-up members: in no community, in an own place, a buyer in a community with rupees only, points only, several communities, a seller, an Admin, a sleeping place, under 18, a small phone, a computer.
 
 **Not decided yet:** whether someone alone may have a shop, which is one link that shows several things. Until then shops stay as they are.
+
+### 21.98 Selling on One’s Own, With a Link for Each Thing
+
+*Added 2027-01-01 (2.309). The question was whether a shop should be only for communities. The owner: “No, I don’t think. Stuff can be even for individual … if someone is in a community or starts a community, okay, but there are very few people. So he feels disappointed that he’s not getting sales … even as individual he can post his item and … share the link to the item … people need to sign up first to see the product listing and its details and place an order.” And: “individual seller, without a community, will have share link to each of his products individually. Whereas in community products will be listed on marketplace of the community thereby can be seen by all members of the community.”*
+
+| | On one’s own | In a community |
+|---|---|---|
+| Who finds it | Whoever got its link | Every member, on the Marketplace |
+| Before signing in | Its name and who sells it, nothing more | The whole page |
+| After signing in | The listing with its details, and the order. Nobody has to join anything | The same |
+| What counts | Rupees, or free | What counts there: points, rupees or both |
+| Whose is the price | All of it the seller’s (the fee of the payment company and a later share of VGC aside) | Shared with the Admin, as agreed |
+
+1. **Everyone over 18 has this choice**, also a member of a community and an Admin. Before this day whoever was Admin of any community had no place of their own.
+2. **Where it is chosen.** Every form asks “Where does it go?”. The communities one is in stand first, then **“On my own, with a link”**. Both can be chosen for the same thing. This holds for articles, live sessions and tests too.
+3. **Each thing has its own link**, and it leads to nothing else of its seller: no “from the shop”, no list of other things, nobody to follow. The seller sees all of them under “Your items”.
+4. **A shop on one’s own** is possible as well. It has a link that shows everything in it, and each thing in it still has a link of its own for people who should see only that.
+5. **Where a community doesn’t let someone sell**, the page says who can, and offers selling on one’s own at the same place.
+6. **A community with points only** shows no rupees, as before. What someone sells on their own beside it stands behind one line, “2 things on your own”, seen only by them.
+7. **One thing in both places.** The link of its maker opens where the reader can really buy: for a thing that costs rupees and stands in a community with points only, that is the maker’s own place.
+8. **Words.** A person’s own place is never called a community there. Its maker reads “Only with its link”; a buyer reads nothing about it.
+9. Under 18 there is no own place, as before.
+
+**Checked on the server** with made-up things of a test member, undone at the end: an Admin of a small community also gets a place of their own; a shop with two things; what a visitor sees before and after signing in; an order without joining; which place a link opens, in six cases. **On screen** with made-up members: an Admin, a member, a member who may not sell there, a community with points only, someone alone, a buyer, a visitor, under 18, a small phone; one product put on sale from the first step to the last, three times. Not checked: a real member’s sale.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 

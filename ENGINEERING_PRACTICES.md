@@ -1876,3 +1876,11 @@ service. Verify with `git check-ignore -v .local-archive/SESSION_START.md`.
 - In forms use `payFor(chosen, places)`, not `payWays(chosen)`, where nothing is chosen yet: `payWays([])` offers everything, also points to someone who could never use them.
 - A group with `community_id` 0 is either one of the copied ones (`old_id`) or a private group by Member ID (`by_id`). Never show a list of people for the second kind, and give one answer for every reason why somebody can’t be invited.
 - `standsAlone(homes)` hides “Follow” where a thing stands only behind its link.
+
+## Selling on one’s own (SRS 2.309)
+
+- `communities_GET` says `own: true` until the person has an own place, also when they run communities. `placesFor` then adds `OWN_PLACE` (id -1); saving makes the real one first (`/own_place`).
+- In lists of places use `nearFirst` (own communities, then the own place) and `placeName(c)`, never `c.name`: an own place reads “On my own, with a link”. Where something stands is `homesText(homes)`; it needs `is_own` in what the server sends.
+- `standsAlone(homes)`: what one sees through such a link leads to nothing else of its seller. A new card on the page of a thing has to ask this first.
+- `work_look_place` chooses which place a maker’s link opens. A place where nothing can be bought for rupees comes after the own place when the thing costs rupees.
+- The maker’s link stands once per page (`SendLink`); `Tools copy={false}` leaves the second copy button out.
