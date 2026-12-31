@@ -1845,3 +1845,10 @@ service. Verify with `git check-ignore -v .local-archive/SESSION_START.md`.
 - “Teach from it” makes a second row in `member_works` (form `programme`); `made_from` holds the blog. `learn_programme_blog` finds it, by the same title for rows from before.
 - Publishing again makes a new row in `work_offers`, so the link changes. Likes, comments and readers hang on the work and stay.
 - What a member did before they wrote to us is in the request history (`searchApiRequestHistory` with `xdo|@>` and their id). Here it showed that nobody had ever pressed the button: it was not found.
+
+## A member without a community (SRS 2.305)
+
+- `fronts.ts` holds the features (tile, first card, three steps) and the choice “Where does it go?” (`choosesDest`, `destOf`, `pickPlace`, `afterSave`). A new feature that works alone gets a line in `FRONTS`; one that needs others goes into `TOGETHER`.
+- Pages where one looks around use `lookAt` (one’s own quiet place counts as no place, so everything shows together). Forms use `placeAt` (one’s own place is the default).
+- `PlacesField` changes into the three cards (`Where.tsx`) by itself when `choosesDest` is true. Forms pass `naming` from `useNaming()` and go to `naming.then(path)` after saving. `/communities/own/name?then=` accepts only paths of this site (`insideOnly`).
+- On a computer the site stands in a phone frame about 370px wide: never use `@media (min-width)` for the layout of a page, it measures the window and not the frame.
