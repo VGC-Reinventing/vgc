@@ -247,6 +247,7 @@
 | 2.305 | 2026-12-31 | §21.94 (new) **Home for a member without a community, and the same way in every feature.** Someone who had just signed up, with no community and no link to one, saw almost nothing on Home. Now everything they can do stands there on big coloured tiles: Blogs, Marketplace, Sessions, Test papers, Expense tracker. Inside each: make it, say what you want in return, choose where it goes (people with the link, a community of one’s own, or one that is there). |
 | 2.306 | 2026-12-31 | §21.95 (new) **Articles, Live Sessions, Tests & Quizzes: three features, each complete in itself.** The Academy is no longer one page for sessions and tests together. Each has its own tile and its own page with four parts: find, one’s own, saved, and what one bought, booked or took. The Admin has one switch for sessions and one for tests. The Marketplace is not changed. |
 | 2.307 | 2026-12-31 | §21.96 (new) **The Marketplace and Contracts, each in four parts.** Buyers and sellers no longer meet on the same page: Browse, Your items, Sales, Purchases. Contracts: Find work, You hire, Applied, Your work. The two people of a contract are now called the client (earlier: giver) and the contractor (earlier: taker). No rule changes. |
+| 2.308 | 2026-12-31 | §21.97 (new) **A button for money: Wallet. And what someone alone has, and has not.** A fifth button on the bar at the bottom: points, INR wallet and expense log, each only for whoever has it. Points, discounts by points, contracts, the common chat, log sheets and widgets exist only in communities; someone alone has links that stand by themselves, private groups, and the expense log. Changes 21.81, point “own place”: it has no points any more. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5750,6 +5751,46 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 10. **Links sent before keep working:** the old page of orders leads to Sales or Purchases, whichever waits.
 
 **Server:** news of the Marketplace can be seen per part (`library_news`, `trade/seen` with `of`); the sentences of contracts say client and contractor; the letter to a seller leads to Sales. Checked on the server with made-up rows, undone at the end: news seen apart, and everything at once without a part, as before. Checked on screen with made-up members: full and empty, without a community, with a young member in one’s care, the Admin, someone from outside, a community where only chosen people may do contracts, points only and rupees only, a small phone, a computer.
+
+### 21.97 The Button Wallet, and What Someone Alone Has
+
+*Added 2026-12-31 (2.308). The owner: “expense, INR, and points … these three things are related with finance. So I think there should be one more tab about finance … a proper navigation button.” And: “when a member is operating in his individual capacity … certain features he just can’t access … Point ecosystem exists only for communities … the log sheet and the widgets, that is also for communities only.” He left the name of the button to be chosen.*
+
+**A. The button Wallet** (Home · Chat · Explore · **Wallet** · Profile)
+
+| What stands there | For whom |
+|---|---|
+| **Your points** | Whoever is in at least one community with points. In several, one chooses on the card whose points stand there, and that choice stays |
+| **INR wallet** | Whoever has sold something for rupees, or has a share in such a sale as an Admin. Not for whoever only buys, and not for an Admin without any sale |
+| **Expense log** | Everyone. A tile below the two wallets. Where there is no wallet it stands alone, large |
+
+1. Someone in communities with rupees only never sees a points wallet. As soon as they are in one with points too, it is there.
+2. The points card shows what the points take off when buying, what is stored in the common pool, what waits in escrow, and until when a place is open, each only when there is something to show. The Admin also reads there what they look after.
+3. Practice is never added to real money. While payments are practice, the INR wallet says so.
+4. Whoever is in no community reads there that points come with one.
+5. INR wallet and expense log are no longer on Profile. Profile has three tiles: what you made, your orders, communities.
+
+**B. Someone alone, in no community**
+
+| They have | They don’t have |
+|---|---|
+| Articles, things to sell, live sessions, tests: free or for rupees | Points of any kind, a price in points |
+| A link for each thing, to send | A discount by points |
+| Private groups | A common chat, messages of an Admin |
+| The expense log | Contracts, reviews for points, a common pool |
+| Orders, and the INR wallet once they sold something | Log sheets and widgets |
+
+1. **Every link stands by itself.** Whoever buys the first article of a member is not told that there is a second one. Nothing on the page leads to the other things of that member, there is nobody to follow, and what is new is not announced. In a community its members find everything by themselves.
+2. **The own place** (21.81) is no community. Only its owner sees it. It has no points, no contracts, no chat, no log sheets, no landing page, and nobody can join it, also not with its key.
+3. **With a name it becomes a community.** The owner then chooses what counts there: points and rupees, or rupees only. With points the Admin gets the 10,000 points that every new community gets. What stands there stays, and its links keep working.
+4. **Private groups without a community.** Any member over 18 can start one. It is always private. People come in by invitation, by their Member ID (such as VGC51); nobody is shown a list of who is on VGC. Until they say yes only their Member ID stands there, not their name. To a Member ID that can’t be invited the answer is always the same sentence, whatever the reason. Under 18 there is none, as before.
+5. **The common chat** is only in communities: what one writes there every member can read without being invited, until it is hidden after reports (21.48).
+
+**The two places that were there already** (their owners’ own, both with 0 points and nothing running) follow the same rule since this day. One line in the ledger of each says so. Nobody lost anything.
+
+**Checked on the server** with made-up rows, undone at the end: an own place without points, contracts, chat, log sheets and landing page; naming with and without points; private groups by Member ID with every refusal; no INR wallet before a sale, for a buyer, or for an Admin without a share; the right sum for a seller and for an Admin with a share; no message to followers for a thing that stands only behind a link. **On screen** with made-up members: in no community, in an own place, a buyer in a community with rupees only, points only, several communities, a seller, an Admin, a sleeping place, under 18, a small phone, a computer.
+
+**Not decided yet:** whether someone alone may have a shop, which is one link that shows several things. Until then shops stay as they are.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 

@@ -1867,3 +1867,12 @@ service. Verify with `git check-ignore -v .local-archive/SESSION_START.md`.
 - In sentences: client and contractor, never giver and taker (`names.test.ts` looks for it). Fields, tables and addresses keep `giver_…`, `taker`, `as_giver`, `as_taker`.
 - Contracts: which group and which line a card gets is decided in `features/contracts/workLines.ts` (tested), not in the page.
 - `.ac-row` wraps its children. A price beside the text squeezes the text into one letter per line on a phone: put it under the text, and look at lists with real lengths, not only at empty ones.
+
+## Wallet, and someone alone (SRS 2.308)
+
+- `purse.ts` decides which wallets stand on `/wallet` (`pointPlaces`, `purseOf`, `earnedNow`). The INR wallet itself is `/wallet/inr`. `wallet_open` comes from `trade_wallet_home.xs`: only with a real sale as a seller, or a share as an Admin.
+- An own place (`is_own`) has `no_points: true` and is no community. `community_door`, `community_may`, `talk_room`, `community_landing_view` and the settings functions refuse it one by one. A new feature for communities has to refuse it too; a new page for communities sends its owner back to `/communities/{id}`.
+- `community_name` turns it into a community; `points` (default true) says whether points count there.
+- In forms use `payFor(chosen, places)`, not `payWays(chosen)`, where nothing is chosen yet: `payWays([])` offers everything, also points to someone who could never use them.
+- A group with `community_id` 0 is either one of the copied ones (`old_id`) or a private group by Member ID (`by_id`). Never show a list of people for the second kind, and give one answer for every reason why somebody can’t be invited.
+- `standsAlone(homes)` hides “Follow” where a thing stands only behind its link.
