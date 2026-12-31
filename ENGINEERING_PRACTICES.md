@@ -1884,3 +1884,12 @@ service. Verify with `git check-ignore -v .local-archive/SESSION_START.md`.
 - `standsAlone(homes)`: what one sees through such a link leads to nothing else of its seller. A new card on the page of a thing has to ask this first.
 - `work_look_place` chooses which place a maker’s link opens. A place where nothing can be bought for rupees comes after the own place when the thing costs rupees.
 - The maker’s link stands once per page (`SendLink`); `Tools copy={false}` leaves the second copy button out.
+
+## Drafts, deleting, and the books of rules (SRS 2.310)
+
+- Goods with `work_offers.off_at` are drafts of their seller; with `gone_at` they are deleted (orders still need the row, so it is never removed). `trade_things.draft` holds the form of a half-filled one. Every new list or page of goods has to leave `gone_at` out.
+- Unpublish from the page sets the status `hidden` and keeps the places, so one tap brings it back. `isDraft` in `trade.ts` covers both kinds.
+- `/market/:id/change` must also open for things that are off sale (`?go=1` jumps to the last step). A redirect there made “Put it on sale” do nothing; only the walk on screen found it.
+- Never ask someone to type a name exactly: VGC writes ’ and phones type '. Compare with `typedName`.
+- Rules of a type: `typeRules.ts` (`bookOf`, `rulesPath`). The book `inr` may not contain the word “points” (tested); the general book `rules.ts` may not name rupees (tested). A new rule goes into every book it holds for.
+- Don’t name a file only by capitals different from another one (`books.ts` and `Books.tsx`): the disk takes them for the same.

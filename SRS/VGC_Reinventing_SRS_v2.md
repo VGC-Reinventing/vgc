@@ -249,6 +249,7 @@
 | 2.307 | 2026-12-31 | §21.96 (new) **The Marketplace and Contracts, each in four parts.** Buyers and sellers no longer meet on the same page: Browse, Your items, Sales, Purchases. Contracts: Find work, You hire, Applied, Your work. The two people of a contract are now called the client (earlier: giver) and the contractor (earlier: taker). No rule changes. |
 | 2.308 | 2026-12-31 | §21.97 (new) **A button for money: Wallet. And what someone alone has, and has not.** A fifth button on the bar at the bottom: points, INR wallet and expense log, each only for whoever has it. Points, discounts by points, contracts, the common chat, log sheets and widgets exist only in communities; someone alone has links that stand by themselves, private groups, and the expense log. Changes 21.81, point “own place”: it has no points any more. |
 | 2.309 | 2027-01-01 | §21.98 (new) **Everyone can sell on their own, each thing with its own link.** Also a member or the Admin of a community, because a young community has few buyers. On one's own, a thing is found only with its link, and the link leads to nothing else of its seller. In a community it stands on the Marketplace for every member. One thing can do both. A shop is possible on one's own too. Answers the open question of 21.97. |
+| 2.310 | 2027-01-01 | §21.99 (new) **Edit, draft and delete; an own place that can be deleted; fixed rules that fit the type.** What someone sells carries Edit, Unpublish and Delete on top of its page; what is off sale is a draft, kept with everything in it. An own place is deleted with two taps, without typing its name. The fixed rules shown are those of the type of community: points only 68, rupees only 19 (no word about points), both 70. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5816,6 +5817,41 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 9. Under 18 there is no own place, as before.
 
 **Checked on the server** with made-up things of a test member, undone at the end: an Admin of a small community also gets a place of their own; a shop with two things; what a visitor sees before and after signing in; an order without joining; which place a link opens, in six cases. **On screen** with made-up members: an Admin, a member, a member who may not sell there, a community with points only, someone alone, a buyer, a visitor, under 18, a small phone; one product put on sale from the first step to the last, three times. Not checked: a real member’s sale.
+
+### 21.99 Edit, Draft and Delete; Fixed Rules That Fit the Type
+
+*Added 2027-01-01 (2.310). Three messages of the owner on one day.*
+
+**A. A thing on the Marketplace.** *“There is an item, a kid’s bicycle … there’s no way to edit it, delete it, save it as draft.”* The bicycle had been taken off sale the day before. A thing off sale had no buttons, and it didn’t stand under “Your items” either. Nothing was lost.
+
+1. **On top of one’s own thing** stand the words people look for: **Edit**, **Unpublish**, **Delete**. The same words are now used for articles, live sessions and tests.
+2. **Unpublish** makes it a **draft**: “Draft. Only you see it”. Everything written stays, and its link opens for nobody else. Orders that run go on.
+3. **Put it on sale** shows what people will see, asks for the seller’s promise again, and puts it back.
+4. **Save as draft** stands in the form itself, as soon as the thing has a name. A draft may be half filled. Drafts stand under “Your items” in a part of their own. At most 100.
+5. **Delete** is for good, after one question. While an order of it runs it is refused, with the number of orders, as in the original. Orders that are done stay in the lists of buyer and seller. While a community looks at the work, it has to be taken back from them first.
+6. **A shop** has Edit and Delete too; deleting it deletes the things in it.
+7. What is only unpublished no longer keeps a member from leaving a community.
+
+**B. A place of one’s own.** *“I’m not able to delete that community … see the reason why it is happening, so that if it’s a bug you can fix it.”* It was a mistake of VGC: the page asked to type the name exactly, and VGC itself had written the name with a curved ’, which phones don’t type. The button could never be pressed.
+
+1. **An own place asks once, without typing.** The page says what goes (the place, and the links of what stands only there) and what stays (what was made, articles, orders). A new one is made by itself when its owner next sends something with a link.
+2. **A community** still asks for its name, but only letters and numbers are compared.
+3. The line about the own place on Home is shown only while something stands there.
+
+**C. The fixed rules.** *“If it’s a rupee only community, how does the point concern him? … keep 3 copies of fixed rules, like depending on which type of community is selected. Based on that, the rules are shown.”*
+
+| Type | Rules | What is in them |
+|---|---|---|
+| Points only | 68 | The book of VGC Points, and what is special without rupees |
+| Rupees only | 19 | Your place here (4), Buying and selling (8), Running a community (7). The word “points” appears nowhere |
+| Points and rupees | 70 | The book of VGC Points, buying and selling, running a community |
+
+1. **While starting a community** the rules appear only after the type is chosen: “I accept the fixed rules for rupees only”, “Read the 19 fixed rules”. Choosing another type takes the tick away, because other rules are accepted then.
+2. **A member, and a visitor on the page of a community,** read the rules of that community’s type.
+3. The general book of VGC Points (62 rules) stays as it is.
+4. **An open point.** The rule about an Admin who goes silent counts from work and discounts that wait for them, and both exist only with points. A community with rupees only has no such rule, and its book doesn’t promise one.
+
+**Checked on the server** with made-up things of test members, undone at the end: a draft without a name refused; saved twice, still one; seen, changed and deleted by nobody else; on sale with the same number; unpublished and back; deleting refused while an order runs; a shop with two things and a draft; own place deleted while things stood in it, and those things on sale again in the new one; leaving a community with something unpublished; an account with a draft erased. **On screen** with made-up members: a thing on sale and off sale, all questions, a half-filled draft, the form, a shop, deleting an own place, the start form with each type, every part of the rules for rupees only, a small phone. Not checked: the real bicycle and the real place; both are left to their owner.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
