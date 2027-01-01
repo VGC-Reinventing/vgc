@@ -264,6 +264,7 @@
 | 2.322 | 2027-01-01 | §21.111 (new) **What is good to know stands only on the page of the order, before one pays; “Who does what?” and “What if something is wrong?” are two buttons side by side and open over the page.** Replaces §21.109 and point 1 of §21.110. |
 | 2.323 | 2027-01-01 | §21.112 (new) **What needs an answer on the page of the order has a bright frame until it is answered**, “Who is it for?” first; the button to pay goes back to what is missing. |
 | 2.324 | 2027-01-01 | §21.113 (new) **Everything that opens and closes has the same round violet arrow**: it moves a few times when it comes into view, and turns when it is tapped. |
+| 2.325 | 2027-01-01 | §21.114 (new) **The button that leads to an order or pays is bright green with a round arrow that moves**, one on each page; on the order page it moves only once everything is answered. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -6034,6 +6035,17 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 3. It is violet on purpose: a yellow frame means that an answer is needed (§21.112).
 4. Where it stands: “Everything about it” and “About this shop”, the parts of an item and of an order, “What happens to the points”, “Make something of your own”, publishing an article, the lines of the INR wallet, of the expense log and of the ledger, “People and payments”, the people of a session, the papers of a test, “Day by day”, “What does joining mean?”, “What if the Admin goes silent?”, the fixed rules while starting a community, the columns of a log sheet, long messages, and “more” on Home and in the chat.
 5. Whoever has switched off movement on their phone sees the same arrow without movement.
+
+### 21.114 The Button That Leads to an Order, or Pays
+
+*Added 2027-01-01 (2.325). The owner: “I really liked it, can you do something like that to action button like subscribe button that leads to order page and pay buttons too?”*
+
+1. The button that leads to an order, and the button that pays, are **bright green like the price**, larger than other buttons, with a round arrow at the right end. When the button comes into view, the arrow moves and the button glows **three times**. Then it rests.
+2. There is **one such button in each place where something is bought**. Whatever stands next to it, such as “Put it in the cart” or “Go back”, stays quiet.
+3. On the page of the order it **stays still as long as something needs an answer**, because the yellow frame comes first (§21.112). It moves once everything is answered.
+4. After the tap it says “One moment…”, the arrow becomes a turning circle, and a second tap does nothing.
+5. Where it stands: Subscribe, Buy it, Take it, Ask for this agreement, Ask to use it and Book on the page of an item; Pay on the page of the order and in the cart; “Pay it” and “Pay the rest” for a later payment; a seat in a session; a paid article, and buying an article from its owner; a test with a price; a log sheet.
+6. So each colour has one meaning: **green leads to an order or pays, yellow needs an answer, violet with an arrow opens and closes** (§21.113).
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
