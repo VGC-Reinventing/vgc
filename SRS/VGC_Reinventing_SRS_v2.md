@@ -259,6 +259,7 @@
 | 2.317 | 2027-01-01 | §21.106 (new) **The link of a shop: “About” opens and closes there too.** On the page that opens with the link, the long description is closed until someone taps it, as inside the shop. This replaces point 4 of §21.105. |
 | 2.318 | 2027-01-01 | §21.107 (new) **Pictures keep their shape.** On the page of a thing, on the page of its link and on the landing page of a community, a picture is shown whole, in the shape it was made in: 1:1, 16:9 or another. The banner of a shop is always 3:1, a logo always 1:1. Lists show squares. |
 | 2.319 | 2027-01-01 | §21.108 (new) **The page of an item: first what it is, then the button to pay.** Picture, name, short summary, price, “Everything about it” (opens with a tap), the details, and only then “Subscribe”, “Buy it” or the choice of sessions. Replaces point 8 of §21.92 and point 3 of §21.106. |
+| 2.320 | 2027-01-01 | §21.109 (new) **“Good to know” stands right under the button to pay**, above the tiles of the shop, the seller and the community. Replaces point 3 of §21.108. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5987,6 +5988,13 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 3. Under the button: the shop it comes from, what buyers say, what is good to know, and who the seller is.
 4. The seller sees the same order on their own page and while they write it.
 5. On the page of the link, before signing in, “Everything about it” opens and closes with a tap too. The buttons for an account stay at the foot of that page.
+
+### 21.109 “Good to Know” Stands Right Under the Button to Pay
+
+*Added 2027-01-01 (2.320). The owner: “Even the good to know part should be just below the actual pay button, like subscribe button, above … community tile.” Replaces point 3 of §21.108.*
+
+1. Under the button on the page of an item, from top to bottom: **“Good to know”** (paying, leaving, what comes back); who answers for it (“You get it from …”); “What if something is wrong?”; the shop it comes from; what buyers say; the seller; “Save” and “Copy link”; the community it stands in.
+2. What belongs to paying stands together, next to the button. The tiles that lead somewhere else come after it.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
