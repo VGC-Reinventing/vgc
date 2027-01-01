@@ -269,6 +269,7 @@
 | 2.327 | 2027-01-01 | §21.116 (new) **Articles, seats in live sessions and tests can be paid in rupees**, as practice until real payments start, by everyone who can see them; the sale stands in the INR wallet of the seller and of the Admin. |
 | 2.328 | 2027-01-01 | §21.117 (new) **An article made only of HTML is an article**: a block of HTML, a picture, a video, a table or a button alone fills the field, on the page and on the server; typed code is kept without “Apply”; the words inside count for the first lines and the reading time; HTML without a background of its own is shown in light words |
 | 2.329 | 2027-01-02 | §21.118 (new) **Marks or points, chosen for each question**: a right answer always counts as marks; where there are points, its maker chooses for each question whether it also gives as many points; in a rupees-only community, and on one’s own, only marks are spoken of; the review for points is not offered there any more; a paper written in the wrong account of the same person was handed over once |
+| 2.330 | 2027-01-02 | §21.119 (new) **A log sheet can be deleted** by the one who got it, open or closed; only what others signed in it themselves keeps it; the form for a new sheet shows the table with a made-up row, and says what a sheet without columns can’t do and that study material belongs in an article |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -6098,6 +6099,18 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 6. The days chosen for a test stay when it is unpublished, as long as they are still to come, and stand there again when it is published.
 7. “Get it reviewed, for points” is offered only to someone in a community with points.
 8. **Once, by hand.** The owner had written a paper of 14 questions in the account Wolfpack instead of Vishal’s, and asked to hand it over. Nobody had paid for it, begun it or saved it. It was unpublished there and belongs to Vishal now, unpublished, with everything in it. This is no feature for members.
+
+### 21.119 Deleting a Log Sheet, and Seeing It Before It Is Made
+
+*Added 2027-01-02 (2.330). The owner, after Vishal had made a sheet for study material, didn’t know what to do with it and closed it: “now wants to delete it … there is no delete button. Like even when the sheet is empty.” The original had closing only. It adds to 21.51, point 3.*
+
+1. **Whoever got a sheet can delete it**, open or closed, after one question that says what goes: its rows, people, marked days and widgets, also the widgets others had from it. It can’t be undone.
+2. **What others signed in it themselves is theirs.** With one such row, also a crossed-out one, the sheet can’t be deleted, only closed. What the owner of the sheet marked about others is the owner’s own writing and goes too; the question says how many people that touches. *(reading)*
+3. What was paid for the sheet doesn’t come back. The Admin who sold it keeps the sale in the INR wallet, without the name of the sheet or anything that was in it.
+4. If the sheet went with something on sale (21.104), it no longer does.
+5. **Where it stands.** “Open it again” and “Delete” stand on top of a closed sheet. “Close it” and “Delete” stand under Manage of an open one, and on top of one that has no columns, no people and no rows. Closed sheets stand last in the list.
+6. **The form shows the table as it will be**, with the chosen columns and a made-up row. Without a column it says that a row is then only the day, the time and a short note.
+7. The form also says that notes, videos or links for others are an article, and leads there, wherever this person may write one.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
