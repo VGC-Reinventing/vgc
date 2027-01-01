@@ -270,6 +270,7 @@
 | 2.328 | 2027-01-01 | §21.117 (new) **An article made only of HTML is an article**: a block of HTML, a picture, a video, a table or a button alone fills the field, on the page and on the server; typed code is kept without “Apply”; the words inside count for the first lines and the reading time; HTML without a background of its own is shown in light words |
 | 2.329 | 2027-01-02 | §21.118 (new) **Marks or points, chosen for each question**: a right answer always counts as marks; where there are points, its maker chooses for each question whether it also gives as many points; in a rupees-only community, and on one’s own, only marks are spoken of; the review for points is not offered there any more; a paper written in the wrong account of the same person was handed over once |
 | 2.330 | 2027-01-02 | §21.119 (new) **A log sheet can be deleted** by the one who got it, open or closed; only what others signed in it themselves keeps it; the form for a new sheet shows the table with a made-up row, and says what a sheet without columns can’t do and that study material belongs in an article |
+| 2.331 | 2027-01-02 | §21.120 (new) **Columns are easy to add, and charts can be chosen**: ready columns to tap, the example “My work” for what one has prepared, up to 10 columns, how long in one tap, “Begin with my last row”; widgets as a pie, columns or bars |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -6111,6 +6112,20 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 5. **Where it stands.** “Open it again” and “Delete” stand on top of a closed sheet. “Close it” and “Delete” stand under Manage of an open one, and on top of one that has no columns, no people and no rows. Closed sheets stand last in the list.
 6. **The form shows the table as it will be**, with the chosen columns and a made-up row. Without a column it says that a row is then only the day, the time and a short note.
 7. The form also says that notes, videos or links for others are an article, and leads there, wherever this person may write one.
+
+### 21.120 Columns That Are Ready, a Record of One’s Own Work, and a Choice of Charts
+
+*Added 2027-01-02 (2.331). Two things from the owner. “Yes, add pie chart and let people choose the chart type.” And about Vishal, who prepares articles, tests and sessions by chapter, standard, board and medium: “he just wants to keep a track on which day he created and finalized what … he couldn’t figure out how to add column, how to name those columns.” It adds to 21.51 and 21.119.*
+
+1. **Ready columns.** The form offers Subject, Standard, Chapter, Board, Medium, Stage, Hours, Marks, and Photo or link. One tap adds the column with its name and its choices; both can be changed. “A column of your own” comes after them: first its name, then what goes into it.
+2. **“My work”** is a new example beside Study hours, Attendance, Cleaning and A habit: What (Article, Test, Session), Standard, Board, Medium, Chapter, Stage (Created, Finalized). Each step is a row of its own, so the day of both is there. It runs for a year.
+3. **Up to 10 columns** instead of 6.
+4. **How long in one tap:** 30 days, 90 days, a year. The form says that the days and the columns can’t be changed later.
+5. **“Begin with my last row”** fills in what the same person wrote last, except photos and files, so that only what is different is changed.
+6. **Which chart.** What is counted by choice, a number split by a choice, and who signed can each be shown as a pie, as columns or as bars. Widgets from before stay bars until they are changed.
+7. **The pie** has up to six slices in the order of the choices, the smallest together as “All others”. Each slice has its name, its number and its share beside it, never colour alone; the six colours were checked for colour-blind people. Shares are whole numbers that make 100. Minus numbers are shown as bars instead, with a line that says why.
+8. **Columns** stand in the order of the choices (Std 5, Std 6, Std 7), at most ten; where there are more than eight choices, empty ones are left out.
+9. Day by day stays a column chart, a goal stays a ring.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
