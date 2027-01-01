@@ -263,6 +263,7 @@
 | 2.321 | 2027-01-01 | §21.110 (new) **The seller stands above “You get it from …”** on the page of an item. Replaces point 1 of §21.109. |
 | 2.322 | 2027-01-01 | §21.111 (new) **What is good to know stands only on the page of the order, before one pays; “Who does what?” and “What if something is wrong?” are two buttons side by side and open over the page.** Replaces §21.109 and point 1 of §21.110. |
 | 2.323 | 2027-01-01 | §21.112 (new) **What needs an answer on the page of the order has a bright frame until it is answered**, “Who is it for?” first; the button to pay goes back to what is missing. |
+| 2.324 | 2027-01-01 | §21.113 (new) **Everything that opens and closes has the same round violet arrow**: it moves a few times when it comes into view, and turns when it is tapped. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -6023,6 +6024,16 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 1. On the page of the order, “Who is it for?” has **a bright yellow frame** and a small label that says what is missing: “Choose one”, “Write the name” or “Another name”. Once it is answered, the frame goes and a green tick stands there.
 2. The same frame stands around the day it begins, when the buyer has to choose it, and around the seller’s questions as long as one with a star has no answer. Questions without a star have no frame. So the frame always means the same: here an answer is needed.
 3. Whoever presses the button to pay too early is brought back to the first part that is missing, and its frame glows twice. Before, only a line next to the button said so.
+
+### 21.113 One Arrow for Everything That Opens and Closes
+
+*Added 2027-01-01 (2.324). The owner: “Can you highlight that expand and collapse button and animate it a bit. Also use this style on all such expandable and collapse buttons on the platform.”*
+
+1. Whatever opens and closes with the same tap has **a round violet button with a white arrow**, at the right end of its line. The arrow points down while it is closed and turns up when it is open. What was hidden comes down softly.
+2. The large one, next to a heading, moves **three times when it comes into view**, with a ring around it. Then it rests. In the lines of a list it is smaller and only turns, so that a page with many lines stays calm.
+3. It is violet on purpose: a yellow frame means that an answer is needed (§21.112).
+4. Where it stands: “Everything about it” and “About this shop”, the parts of an item and of an order, “What happens to the points”, “Make something of your own”, publishing an article, the lines of the INR wallet, of the expense log and of the ledger, “People and payments”, the people of a session, the papers of a test, “Day by day”, “What does joining mean?”, “What if the Admin goes silent?”, the fixed rules while starting a community, the columns of a log sheet, long messages, and “more” on Home and in the chat.
+5. Whoever has switched off movement on their phone sees the same arrow without movement.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
