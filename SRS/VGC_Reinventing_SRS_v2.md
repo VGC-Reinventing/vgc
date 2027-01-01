@@ -266,6 +266,7 @@
 | 2.324 | 2027-01-01 | §21.113 (new) **Everything that opens and closes has the same round violet arrow**: it moves a few times when it comes into view, and turns when it is tapped. |
 | 2.325 | 2027-01-01 | §21.114 (new) **The button that leads to an order or pays is bright green with a round arrow that moves**, one on each page; on the order page it moves only once everything is answered. |
 | 2.326 | 2027-01-01 | §21.115 (new) **A log sheet can be bought in rupees**, as practice until real payments start; the way to it stands on Home and in the Marketplace, and the sale in the Admin’s INR wallet. |
+| 2.327 | 2027-01-01 | §21.116 (new) **Articles, seats in live sessions and tests can be paid in rupees**, as practice until real payments start, by everyone who can see them; the sale stands in the INR wallet of the seller and of the Admin. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -6058,6 +6059,20 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 4. The whole price is the Admin’s, because it is their own item. The sale stands in their INR wallet as “Log sheet”, without an order and without saying who bought it. What the sheet is about stays with its owner.
 5. **Where one finds it:** the tile “Log sheets” on Home says “Get one, and keep track” to whoever has none; the Marketplace of the community shows it under “Log sheets” with its price, also in the search; on its own page the green button “Get yours for ₹50” stands right under the price, above the examples to try.
 6. Articles, sessions and tests with a price in rupees can’t be paid yet.
+
+### 21.116 Articles, Live Sessions and Tests for Rupees
+
+*Added 2027-01-01 (2.327). The owner, after the log sheet (§21.115): “Yes, open articles, live sessions and tests for rupees too.” A price in rupees could be written on all three, but only points could pay it, so in a community with rupees only nobody could get them.*
+
+1. **Who pays how.** What has a price in rupees can be paid in rupees by everyone who can see it, member or not (§21.92). With a price in points too, a member chooses between the two; whoever has too few points can still take the rupees. There is one green pay button in each place, with the price on it.
+2. **Practice until real payments start**, like every order: the person gets what they paid for, and no rupees move. Once real payments run, these three wait until paying at the payment company is built for them too.
+3. **An article** opens at once, all of it, and stays the reader’s. So it can’t be given back. This stands above the button.
+4. **A seat in a session** is held until 2 days after the session took place; then it is the host’s. If it doesn’t take place, everyone gets all of it back. Where the host is asked first, the person gets it back when the host says no or nothing within 24 hours. With a seat that was confirmed one asks for the money back, and the host decides.
+5. **A test** is held until the person begins it. Until then they can have it back.
+6. A test that gives points to win gives them also to a member who paid in rupees, in a community where rupees count and a place is free. Otherwise it is for marks only, and this is said before paying.
+7. **How it is split:** between the seller and the Admin as agreed for the community where it is paid. As in the Marketplace, whoever gives a confirmed seat back gives back the whole price, and the Admin’s part stays (§21.43).
+8. **INR wallet:** the sale stands there with the name of the work, for the seller and for the Admin, without saying who bought it. What can still be taken back freely is no sale yet: a seat counts once it is confirmed, a test once it was begun. The pages of the host and of the maker show what came to them and what is held, their own part only.
+9. There is no discount with points on these three when they are paid in rupees.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
