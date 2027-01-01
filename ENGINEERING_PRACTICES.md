@@ -1914,3 +1914,13 @@ service. Verify with `git check-ignore -v .local-archive/SESSION_START.md`.
 - `my_deal` is the newest order, `my_deals` all that run. Old code that reads only `my_deal` opens the newest.
 - A server test that lets a group meet must buy a subscription that starts today; with a later start its first paid period has not begun and nobody can enter.
 - When a front-end build fails, `dist-blocks` keeps the earlier build and the picture run still succeeds. Read the build’s last line (“VGC ready in dist-blocks”) before looking at pictures.
+
+## Batches and sessions (SRS 2.314–2.315)
+
+- Names: a batch is `batch.ts`, `BatchScreen.tsx`, `BatchFields.tsx`; `GroupScreen.tsx` and `groups` are the chats. Look with `git ls-files` before creating a file: one was overwritten and had to be restored.
+- The leaving sums are written twice, in `leaving()` of `batch.ts` and in `trade_bill_part.xs`. Change both, and the public page `/refunds` (`site/pages-vgc.mjs`).
+- `trade_group_in.xs` is the one place that decides who may see the link, the sessions and what is shared. `trade_view`, `work_look` and `trade_lines` send only `has_link`, never `link`. A new endpoint must do the same.
+- A session has no row until something is written down: the timetable (`slots`) or the named days (`dates`) make it, `trade_session_row` adds the row. Times are by the clock of India.
+- All marks go through `trade_session_mark`, which also fills the log sheet (`trade_sheet_mark`). Never write attendance anywhere else.
+- `trade_bills.pay` is "" until a bill is paid; take the price from `price_inr`.
+- Compare the fields of a page’s type with a real answer of the server before publishing (a test that lists missing keys). Made-up picture data hides a field the server never sends; `dated` was found this way.
