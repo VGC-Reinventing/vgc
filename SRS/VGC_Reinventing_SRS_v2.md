@@ -262,6 +262,7 @@
 | 2.320 | 2027-01-01 | §21.109 (new) **“Good to know” stands right under the button to pay**, above the tiles of the shop, the seller and the community. Replaces point 3 of §21.108. |
 | 2.321 | 2027-01-01 | §21.110 (new) **The seller stands above “You get it from …”** on the page of an item. Replaces point 1 of §21.109. |
 | 2.322 | 2027-01-01 | §21.111 (new) **What is good to know stands only on the page of the order, before one pays; “Who does what?” and “What if something is wrong?” are two buttons side by side and open over the page.** Replaces §21.109 and point 1 of §21.110. |
+| 2.323 | 2027-01-01 | §21.112 (new) **What needs an answer on the page of the order has a bright frame until it is answered**, “Who is it for?” first; the button to pay goes back to what is missing. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -6014,6 +6015,14 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 3. Each button opens **a pop-up over the page**. What was typed stays. The cross, a tap outside and the back button of the phone close only the pop-up.
 4. A pop-up says **only what fits this thing**. A subscription speaks of what runs and how one leaves it, a session of its day, a product of the promised day and of sending it back. Where there are no points, no word is about points; where somebody sells on their own, there is no Admin.
 5. After paying, the page of the order opens the same fixed days as a pop-up. “Who does what?” is a pop-up also where articles, sessions and tests are on sale. The full pages with all rules stay, opened from the Marketplace.
+
+### 21.112 What Needs an Answer Has a Bright Frame
+
+*Added 2027-01-01 (2.323). The owner: “Who is it for may get skipped or overlooked, some border may help it to get noticed as it needs an input.”*
+
+1. On the page of the order, “Who is it for?” has **a bright yellow frame** and a small label that says what is missing: “Choose one”, “Write the name” or “Another name”. Once it is answered, the frame goes and a green tick stands there.
+2. The same frame stands around the day it begins, when the buyer has to choose it, and around the seller’s questions as long as one with a star has no answer. Questions without a star have no frame. So the frame always means the same: here an answer is needed.
+3. Whoever presses the button to pay too early is brought back to the first part that is missing, and its frame glows twice. Before, only a line next to the button said so.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
