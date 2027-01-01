@@ -1906,3 +1906,11 @@ service. Verify with `git check-ignore -v .local-archive/SESSION_START.md`.
 - Every page and form that leads further must carry it: `withPlace(path, at)`. A form that loses it falls back to the community chosen last, where its member may not be allowed to do anything.
 - `FrontTiles` draws the tiles for both Home of someone alone and Explore. A new feature for individuals is one entry in `FRONTS`.
 - In the picture scripts, BSD `sed` knows no `\\b`; use `perl -pi -e` to rename a helper.
+
+## Joining days, and the same subscription twice (SRS 2.313)
+
+- `joining(thing)` in `trade.ts` is the one place that knows the days to join of a fixed start (null = always open); `joiningOwn` says the same to the seller, `JoinDays` draws both. The server refuses by itself in `trade_buy`; a change of the 7 days must be made in both.
+- `trade_deals.whom` tells orders of one buyer for one thing apart. Show a deal’s title with `titled(deal)`, never `deal.title` alone, or a parent with two children sees two equal lines. It is private between buyer and seller: never send it to an Admin.
+- `my_deal` is the newest order, `my_deals` all that run. Old code that reads only `my_deal` opens the newest.
+- A server test that lets a group meet must buy a subscription that starts today; with a later start its first paid period has not begun and nobody can enter.
+- When a front-end build fails, `dist-blocks` keeps the earlier build and the picture run still succeeds. Read the build’s last line (“VGC ready in dist-blocks”) before looking at pictures.
