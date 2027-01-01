@@ -257,6 +257,7 @@
 | 2.315 | 2027-01-01 | §21.104 (new) **The page of a session, and what one gets after paying.** Sessions on named days are booked and paid one by one. The link to join opens only for who has paid. Every session keeps its notes, links, questions and answers on VGC. Who was there is marked once, by name, by the number on a pass or by a number shown in the session, and goes into a log sheet by itself. Articles and tests are shared with everyone who paid. |
 | 2.316 | 2027-01-01 | §21.105 (new) **The page of a shop: what it is about stands above what it sells.** First the tile with the name, the short summary, the place and the hours, then “About this shop”, which opens and closes with a tap, then the things or services. |
 | 2.317 | 2027-01-01 | §21.106 (new) **The link of a shop: “About” opens and closes there too.** On the page that opens with the link, the long description is closed until someone taps it, as inside the shop. This replaces point 4 of §21.105. |
+| 2.318 | 2027-01-01 | §21.107 (new) **Pictures keep their shape.** On the page of a thing, on the page of its link and on the landing page of a community, a picture is shown whole, in the shape it was made in: 1:1, 16:9 or another. The banner of a shop is always 3:1, a logo always 1:1. Lists show squares. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5965,6 +5966,16 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 1. On the page that opens with the link of a shop, “About this shop” is closed at first and opens and closes with a tap. So what the shop sells is near, also when the description is long.
 2. Everything else on that page stays as it was: the name, the short summary and the pictures above it, what it sells below it.
 3. The page of a single thing is not changed: there the description stands open.
+
+### 21.107 Pictures Keep Their Shape
+
+*Added 2027-01-01 (2.318). The owner looked at the page of the 5th Standard: the picture was made as a square, but the page cut it. “If it’s a banner, it’s 3:1. If it’s an image, logo, whatever, it’s 1:1. Or if it’s a rectangular thing, then it’s 16:9.”*
+
+1. **On its own page a picture is never cut.** A square stays a square, a wide one stays 16:9. This holds for the page of a thing or service, for the page that opens with its link, and for the picture on top of a community’s landing page.
+2. **The banner of a shop is always 3:1**, in the shop and on the page of its link. The form says so before one uploads it. **A logo is always 1:1.**
+3. **Several pictures in a row** are all shown whole, and the row is never higher than a square. A very tall picture gets a quiet edge at its sides instead of being cut.
+4. **Lists and tiles show squares (1:1)**, so that they stand evenly. A square picture is seen whole there; of a wide or tall one the middle is seen. The form tells this next to the button for pictures.
+5. On the page of a link no picture appears twice.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
