@@ -261,6 +261,7 @@
 | 2.319 | 2027-01-01 | §21.108 (new) **The page of an item: first what it is, then the button to pay.** Picture, name, short summary, price, “Everything about it” (opens with a tap), the details, and only then “Subscribe”, “Buy it” or the choice of sessions. Replaces point 8 of §21.92 and point 3 of §21.106. |
 | 2.320 | 2027-01-01 | §21.109 (new) **“Good to know” stands right under the button to pay**, above the tiles of the shop, the seller and the community. Replaces point 3 of §21.108. |
 | 2.321 | 2027-01-01 | §21.110 (new) **The seller stands above “You get it from …”** on the page of an item. Replaces point 1 of §21.109. |
+| 2.322 | 2027-01-01 | §21.111 (new) **What is good to know stands only on the page of the order, before one pays; “Who does what?” and “What if something is wrong?” are two buttons side by side and open over the page.** Replaces §21.109 and point 1 of §21.110. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -6003,6 +6004,16 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 
 1. Under the button on the page of an item, from top to bottom: “Good to know”; **the seller**, with their picture, their stars and how often they sold well; “You get it from …”, what the seller answers for; “What if something is wrong?”; the shop it comes from; what buyers say; “Save” and “Copy link”; the community it stands in.
 2. On the page of a shop the seller stays under what the shop sells.
+
+### 21.111 The Buyer’s Rights: on the Page of the Order, as Two Buttons
+
+*Added 2027-01-01 (2.322). The owner: “They know their rights before they place an order if they want to read it. But I think those should be like side by side, like two buttons”; “So they can stay on that same page”; and then: “this thing exists even on the order page … so I think it’s just repetitive on the actual product page.” Replaces §21.109 and point 1 of §21.110.*
+
+1. **The page of an item** no longer has “Good to know”, “You get it from …” and the two links. Under the button to pay comes the seller, then the shop it comes from, what buyers say, “Save” and “Copy link”, and the community.
+2. **The page of the order** (“Order it”), which everyone passes before they pay, has them under the button: “Good to know”, then “You get it from …” with two buttons side by side: **“Who does what?”** and **“What if something is wrong?”**. A cart with different things has the last part too; before, it had none of this.
+3. Each button opens **a pop-up over the page**. What was typed stays. The cross, a tap outside and the back button of the phone close only the pop-up.
+4. A pop-up says **only what fits this thing**. A subscription speaks of what runs and how one leaves it, a session of its day, a product of the promised day and of sending it back. Where there are no points, no word is about points; where somebody sells on their own, there is no Admin.
+5. After paying, the page of the order opens the same fixed days as a pop-up. “Who does what?” is a pop-up also where articles, sessions and tests are on sale. The full pages with all rules stay, opened from the Marketplace.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
