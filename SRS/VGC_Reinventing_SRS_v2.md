@@ -258,6 +258,7 @@
 | 2.316 | 2027-01-01 | §21.105 (new) **The page of a shop: what it is about stands above what it sells.** First the tile with the name, the short summary, the place and the hours, then “About this shop”, which opens and closes with a tap, then the things or services. |
 | 2.317 | 2027-01-01 | §21.106 (new) **The link of a shop: “About” opens and closes there too.** On the page that opens with the link, the long description is closed until someone taps it, as inside the shop. This replaces point 4 of §21.105. |
 | 2.318 | 2027-01-01 | §21.107 (new) **Pictures keep their shape.** On the page of a thing, on the page of its link and on the landing page of a community, a picture is shown whole, in the shape it was made in: 1:1, 16:9 or another. The banner of a shop is always 3:1, a logo always 1:1. Lists show squares. |
+| 2.319 | 2027-01-01 | §21.108 (new) **The page of an item: first what it is, then the button to pay.** Picture, name, short summary, price, “Everything about it” (opens with a tap), the details, and only then “Subscribe”, “Buy it” or the choice of sessions. Replaces point 8 of §21.92 and point 3 of §21.106. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5976,6 +5977,16 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 3. **Several pictures in a row** are all shown whole, and the row is never higher than a square. A very tall picture gets a quiet edge at its sides instead of being cut.
 4. **Lists and tiles show squares (1:1)**, so that they stand evenly. A square picture is seen whole there; of a wide or tall one the middle is seen. The form tells this next to the button for pictures.
 5. On the page of a link no picture appears twice.
+
+### 21.108 The Page of an Item: First What It Is, Then the Button to Pay
+
+*Added 2027-01-01 (2.319). The owner looked at the page of the 5th Standard: the button “is coming way earlier in the sequence”. After the picture, the short description and the amount, “the collapsible … about the item should be there. And then the tile that shows details … And then it should be the subscribe or the action button. Actually, that is a pay button.” The original VGC had it in this order too. Replaces point 8 of §21.92 (buying right under the price, the description open) and point 3 of §21.106.*
+
+1. From top to bottom: the pictures; the name and the short summary; the price; **“Everything about it”**, closed until someone taps it; **the details** (how one pays, when, where, how many places); what the seller will ask; then **the button**, with the day it begins, “How many?” or the choice of sessions in the same card.
+2. This holds for everything that is sold: things, services, subscriptions, agreements and sessions. Whoever has it already finds “You have this already” in the same place.
+3. Under the button: the shop it comes from, what buyers say, what is good to know, and who the seller is.
+4. The seller sees the same order on their own page and while they write it.
+5. On the page of the link, before signing in, “Everything about it” opens and closes with a tap too. The buttons for an account stay at the foot of that page.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
