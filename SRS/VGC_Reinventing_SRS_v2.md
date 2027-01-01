@@ -256,6 +256,7 @@
 | 2.314 | 2027-01-01 | §21.103 (new) **Batches, signing up long before the start, and several ways to pay in one item.** A batch has its days, its hours and its places. People sign up and pay the first period at any time before the fixed start; the next payments fall in the 7 days before each new period. One item can be paid by the month or for 3 months, 6 months or a year, at once or in parts. Each payment says for whom and for which time it is, with a remark of the buyer. The seller has one list of everyone: who it is, what was answered, who has paid. Replaces the 7-day joining window of §21.102. |
 | 2.315 | 2027-01-01 | §21.104 (new) **The page of a session, and what one gets after paying.** Sessions on named days are booked and paid one by one. The link to join opens only for who has paid. Every session keeps its notes, links, questions and answers on VGC. Who was there is marked once, by name, by the number on a pass or by a number shown in the session, and goes into a log sheet by itself. Articles and tests are shared with everyone who paid. |
 | 2.316 | 2027-01-01 | §21.105 (new) **The page of a shop: what it is about stands above what it sells.** First the tile with the name, the short summary, the place and the hours, then “About this shop”, which opens and closes with a tap, then the things or services. |
+| 2.317 | 2027-01-01 | §21.106 (new) **The link of a shop: “About” opens and closes there too.** On the page that opens with the link, the long description is closed until someone taps it, as inside the shop. This replaces point 4 of §21.105. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -5956,6 +5957,14 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 2. The word follows the kind: “About this bakery”. Without a longer description there is no such part.
 3. The seller sees the same order, with their own tools between “About” and the items.
 4. The page that opens with the link, before signing in, already had this order. There the description stands open.
+
+### 21.106 The Link of a Shop: “About” Opens and Closes There Too
+
+*Added 2027-01-01 (2.317). The owner: “Yes, make About open and close there too.” Replaces point 4 of §21.105.*
+
+1. On the page that opens with the link of a shop, “About this shop” is closed at first and opens and closes with a tap. So what the shop sells is near, also when the description is long.
+2. Everything else on that page stays as it was: the name, the short summary and the pictures above it, what it sells below it.
+3. The page of a single thing is not changed: there the description stands open.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
