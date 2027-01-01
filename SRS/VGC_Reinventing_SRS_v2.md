@@ -271,6 +271,8 @@
 | 2.329 | 2027-01-02 | §21.118 (new) **Marks or points, chosen for each question**: a right answer always counts as marks; where there are points, its maker chooses for each question whether it also gives as many points; in a rupees-only community, and on one’s own, only marks are spoken of; the review for points is not offered there any more; a paper written in the wrong account of the same person was handed over once |
 | 2.330 | 2027-01-02 | §21.119 (new) **A log sheet can be deleted** by the one who got it, open or closed; only what others signed in it themselves keeps it; the form for a new sheet shows the table with a made-up row, and says what a sheet without columns can’t do and that study material belongs in an article |
 | 2.331 | 2027-01-02 | §21.120 (new) **Columns are easy to add, and charts can be chosen**: ready columns to tap, the example “My work” for what one has prepared, up to 10 columns, how long in one tap, “Begin with my last row”; widgets as a pie, columns or bars |
+| 2.332 | 2027-01-02 | §21.121 (new) **A log sheet can be changed after it was made, and a widget can be made one’s own**: Edit, Close it and Delete stand in the open sheet; name, about, columns and last day can be changed; a widget has its own name, colours, size and more kinds of charts. Changes points 4 of 21.120 and the days and columns of 21.51 |
+| 2.333 | 2027-01-02 | §21.122 (new) **A column has a format: a unit, a total or a range, and a widget uses both**: time spent, stars, a time of day and columns that work themselves out; a total for each standard and board; the widget “How far” with a square for each chapter |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -6126,6 +6128,34 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 7. **The pie** has up to six slices in the order of the choices, the smallest together as “All others”. Each slice has its name, its number and its share beside it, never colour alone; the six colours were checked for colour-blind people. Shares are whole numbers that make 100. Minus numbers are shown as bars instead, with a line that says why.
 8. **Columns** stand in the order of the choices (Std 5, Std 6, Std 7), at most ten; where there are more than eight choices, empty ones are left out.
 9. Day by day stays a column chart, a goal stays a ring.
+
+### 21.121 Changing a Log Sheet, and Making a Widget One’s Own
+
+*Added 2027-01-02 (2.332). The owner, looking at Vishal’s sheet: “he is seeing only add row. There is no option to like delete the sheet … then manage the sheet.” And: “more customizing features should be given for widgets, like color, type, and so on.” It changes two earlier sentences: that days, rounds and columns stay as bought (21.51), and that days and columns can’t be changed later (21.120, 4). Rounds still stay.*
+
+1. **In the open sheet** whoever got it sees a card “This sheet is yours” with Edit, Close it and Delete. Before, they were in a menu that was easy to miss. What Delete does and when it is not possible stays as in 21.119.
+2. **Edit** is a page of its own: the name, what it is about, the columns and the last day, up to a year from the first day. A sheet that is made longer does not cost again.
+3. **What has rows is protected.** A column with something written in it can be renamed, but it stays and keeps its kind. A choice that was used stays. New columns can be added, up to 10; older rows are empty there.
+4. **What others signed stays what they signed.** Once somebody else has written in the sheet themselves, the names of its columns and choices stay.
+5. **A widget can be made one’s own:** its name, the colour of its card, the colour of its chart, and its size, half or full. All colours were checked so that they can be read.
+6. **More charts:** day by day as columns or as a line, a goal as a ring or as a bar, and one widget that shows all yes or no columns together.
+
+### 21.122 The Format of a Column: a Unit, a Total or a Range
+
+*Added 2027-01-02 (2.333). The owner’s idea: “when a log sheet is being prepared … there are a certain number of columns that member can add … Similarly, there should be certain number of datums … a range starting and ending … or alternate to that is the total … the widget that is created uses datum and data both.” And: “what we need is a framework, formats that can cater many wide range of data type … what we are building is a platform.” All of it is free and can be left out; a column without a format works as before.*
+
+1. **Kinds of columns, in four groups.** To count and measure: a number, time spent (hours and minutes), stars from 1 to 5, yes or no, and a column that works itself out. To choose: one choice, several. To write down: words, a day, a time of day, a photo or file. Only to show: a heading, a picture.
+2. **A unit** of up to 12 letters (km, kg, pages, %) stands beside every number of that column.
+3. **How rows go together:** added up (hours), on average (marks), the last one counts (weight), or it is only a name (chapter 5, standard 8), which is never added up.
+4. **What it is measured against**, one of these: nothing; a total (400 pages); a range, of which one side is enough (36 to 37.5); or a total for each value of up to three other columns.
+   *Example: Chapter has a total for each Standard and Board. Standard 5, Gujarat Board: 15. Standard 6, CBSE: 14.*
+5. **Names that are counted** go from one number to another (1 to 15). A number outside is refused before the row is written, with a sentence that says what is possible. Where no total was given for a standard and board, every number is taken.
+6. **Yes or no beside a counted column** counts for it by itself. “Explained: yes” in the row of chapter 3 means that chapter 3 is explained. A chapter that is written down twice counts once.
+7. **The widget “How far”** shows, for each total, how many are done, such as 3 of 15: with a square for every number, as a ring, or as a bar. One can choose a single total or all of them. Rows that belong to no total are not counted, and the widget says how many they are.
+8. **A range** is drawn behind the line of a day-by-day chart, and a value outside gets ▲ or ▼ with words, never colour alone. Such a value is taken all the same: a range there says where it should be, not what may be written.
+9. **A column that works itself out** takes two columns of numbers: plus, minus, times, divided by, or per cent of. It is worked out each time it is shown and never stored. Time counts in hours. Nothing is divided by zero; the place stays empty.
+10. **A day without a value** has no point in the line of a weight or an average. It is not shown as 0.
+11. Limits: 40 totals in a column, 200 numbers in a counted column.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
