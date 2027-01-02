@@ -273,6 +273,7 @@
 | 2.331 | 2027-01-02 | §21.120 (new) **Columns are easy to add, and charts can be chosen**: ready columns to tap, the example “My work” for what one has prepared, up to 10 columns, how long in one tap, “Begin with my last row”; widgets as a pie, columns or bars |
 | 2.332 | 2027-01-02 | §21.121 (new) **A log sheet can be changed after it was made, and a widget can be made one’s own**: Edit, Close it and Delete stand in the open sheet; name, about, columns and last day can be changed; a widget has its own name, colours, size and more kinds of charts. Changes points 4 of 21.120 and the days and columns of 21.51 |
 | 2.333 | 2027-01-02 | §21.122 (new) **A column has a format: a unit, a total or a range, and a widget uses both**: time spent, stars, a time of day and columns that work themselves out; a total for each standard and board; the widget “How far” with a square for each chapter |
+| 2.334 | 2027-01-02 | §21.123 (new) **One Save, at the very end, when a log sheet is edited**: it counts for the whole page, also for who writes in it, who is on it and who sees it, which used to be saved with every tap. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -6156,6 +6157,15 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 9. **A column that works itself out** takes two columns of numbers: plus, minus, times, divided by, or per cent of. It is worked out each time it is shown and never stored. Time counts in hours. Nothing is divided by zero; the place stays empty.
 10. **A day without a value** has no point in the line of a weight or an average. It is not shown as 0.
 11. Limits: 40 totals in a column, 200 numbers in a counted column.
+
+### 21.123 One Save at the End of the Page
+
+*Added 2027-01-02 (2.334). The owner: “On edit your log sheet save button should be at end and not above who write in it.” This takes the place of saving with every tap for those three parts.*
+
+1. **The order of the page:** name, columns, last day, who writes in it, the people on it, who can see it. Then Save, as the last thing on the page.
+2. **Save counts for everything on the page.** Until then nothing changes, neither a name nor a person taken off the sheet. Whoever goes back without saving leaves the sheet as it was.
+3. **What stops a save** is said right above the button, for example that the sheet has no name.
+4. The rules themselves stay as they were (21.121): what is in the rows is safe, and lines that only the one who got the sheet can see are not opened to others, not even when such a line comes in while the page is open.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
