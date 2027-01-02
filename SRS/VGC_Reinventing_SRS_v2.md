@@ -275,6 +275,8 @@
 | 2.333 | 2027-01-02 | §21.122 (new) **A column has a format: a unit, a total or a range, and a widget uses both**: time spent, stars, a time of day and columns that work themselves out; a total for each standard and board; the widget “How far” with a square for each chapter |
 | 2.334 | 2027-01-02 | §21.123 (new) **One Save, at the very end, when a log sheet is edited**: it counts for the whole page, also for who writes in it, who is on it and who sees it, which used to be saved with every tap. |
 | 2.335 | 2027-01-02 | §21.124 (new) **Who writes in a log sheet: the same four choices when it is made and when it is edited**, so that “Only me” for one’s own record can also be chosen later; a sheet that waits for people says so and has a button that leads to that choice. |
+| 2.336 | 2027-01-02 | §21.125 (new) **A box that has to be ticked can’t be missed any more**: a yellow frame with the words “Tick this box”, a large empty box that glows, right above the button; whoever goes on without it is taken straight to it, and the sentence names the box. The same box everywhere something has to be confirmed. |
+| 2.337 | 2027-01-02 | §21.126 (new) **A chart that says how many of all are done**: the form for a widget asks “How many are there in all?” itself; a pie shows what is done and what is still to do (1 of 13, 12 left); a yes counts chapters, never standards; a pie that only counts rows offers “Show how many are done”. |
 | 2.131 | 2026-10-21 | §10 **Contracts: took vs agreed** (owner): the budget and proposal are what the work should take (hours, 2.129); at completion the Taker also says **how long it actually took** (hours and minutes, required). The Giver, the Taker's own record and VGC Admin's dispute view show "It actually took 3 h 30 min · agreed as 2 h of work (24,000 pts)". For the record only — the agreed points don't change. Stored on contract_completion_submissions.hours_spent. |
 | 2.130 | 2026-10-21 | §8 **Hours a blog took, and should take** (owner): people differ in speed, so sending a blog for review asks two questions, each in hours and minutes: **1. How long did it take you?** and **2. What do you think it should take?** (the fair time for the work, whoever does it). VGC Admin's review shows both with their points (1 hour = 12,000) and a **Use** for each; the fair time is the one to judge by; the points awarded stay Admin's decision. Stored as blogs.hours_spent and blogs.hours_fair. |
 | 2.129 | 2026-10-21 | §2/§10 **Contracts in hours** (owner): 12,000 points is one man-hour, but contracts ask simply for **hours of work** — no people or team breakdown (owner: too complicated before a contract starts). The Giver's budget and a Taker's proposal are set **By hours** (default; halves allowed) or **By points**, each showing the other; lists and the review show hours first. Escrow and payout stay in points (hours × 12,000). The effort label also shows on wallets, passbook credits, tests, the Exam Hall, events and points-priced listings; token prices are left alone. |
@@ -6177,6 +6179,28 @@ A correction to 2.264 on the way: an order that didn’t come goes back by itsel
 3. **“Only me” on a sheet with people on it** takes them off when it is saved. The page says so before. What is written stays.
 4. **“Every member”** can’t be kept from the members: a sheet that only its people saw is then seen by every member, and “Who can see it?” right below shows that before saving.
 5. **A sheet that waits for people** says on its own page that nobody is on it and why, with one button that leads straight to this choice.
+
+### 21.125 A Box That Has to Be Ticked
+
+*Added 2027-01-02 (2.336). On the page for selling something, the owner found that “It is true, and I answer for it” “can easily be missed”, that people only learn of it from the message after pressing the button, and that “even with that message it is difficult to spot that required tick box”. The box looked like any other card, another card stood between it and the button, and the message used other words than the box.*
+
+1. **Yellow, like everything that needs an answer (§21.112, SRS 2.323):** a yellow frame with the label “Tick this box”, and a large empty box that glows three times when it comes into view. Ticked, the frame and the box turn green and the label goes.
+2. **It stands right above the button** it belongs to. On the page for selling, “What if something is wrong?” now comes before it: first one reads what happens, then one says yes to it.
+3. **Left empty:** whoever presses the button is taken straight to the box, its frame lights up twice, and the keyboard is on it too. The sentence carries the words of the box: *Tick the box “It is true, and I answer for it”.*
+4. **If something else is missing, that comes first.** The page leads to the box only when nothing but the tick is missing.
+5. **The same box everywhere:** selling something, opening a shop, publishing an article (both pages), a live session, a test, the fixed rules and the rupees of the discount pool when a community is started, signing up, and asking for one’s account to be deleted. What is promised with the tick has not changed.
+
+### 21.126 Done, Out of All
+
+*Added 2027-01-02 (2.337). Vishal wanted to see how many of the 13 chapters of standard 5 he has explained, and made a pie called “Std 5 chapters explanation status”. One chapter was done, and the pie was full: “if you look at the pie chart, it says a different story”. The pie counted how often each chapter number was written, 1 time out of 1. The 13 stood nowhere in the sheet, and the form for the widget did not ask for it.*
+
+1. **The form asks.** “Done, out of all” comes first for a chapter number and for a yes or no. When the sheet doesn’t know how many there are, a yellow frame asks for it right there: *How many are there in all?* What the rows say already is filled in: for standard 5, only the 13 is missing. It can be the same for all, or different for each standard, board or other choice. The number goes into the sheet with the same Save (§21.122), so it is said only once. Only the owner of a sheet that is open can do this.
+2. **The pie tells what is done and what is left:** “Done, 1 of 13 · 7%” in the chosen colour, “Still to do, 12 · 93%” in grey. 100% is said only when all of it is done. Squares, ring and bar stay. A pie is offered where things add up, never for an average.
+3. **What counts as done** is a choice: any row about a chapter, or only a yes at one column, such as “Chapter Explanation”.
+4. **One standard stays one standard.** A pie is about one total. When standard 6 gets its own later (“One more”), the pie of standard 5 stays as it is.
+5. **A yes counts chapters, never standards.** The number of a standard, class, grade, year, roll or age says for whom a row is. Next to a chapter number it is never what a yes is counted against. Before, a sheet with standard 5 to 10 would have said “1 of 6”. Where such a number stands alone, like roll number 1 to 40, a yes still counts against it.
+6. **A pie that only counts rows says so and helps.** “How often each” is now called “How often each was written” for a chapter number, and under such a chart its owner finds “Show how many are done”. Nothing that was made before is changed by itself.
+7. **Nothing gets lost:** a total that was typed without its standard is no longer dropped without a word; the page asks for which standard it is.
 
 ## Appendix A — Standard Activity Table (Version 1.0)
 
